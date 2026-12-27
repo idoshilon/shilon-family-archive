@@ -86,7 +86,7 @@ $('#brandmenu').innerHTML=[['proofs','Proof briefs','Why each proven link is pro
 const panel=$('#panel');let lastFocus;
 function show(html){if(panel.hidden)lastFocus=document.activeElement;panel.innerHTML=`<button class="x" aria-label="${t('Close')}" id="px">✕</button>`+html;panel.hidden=false;panel.scrollTop=0;$('#px').onclick=closePanel;$('#px').focus({preventScroll:true})}
 function closePanel(){panel.hidden=true;d3.selectAll('.seg.on,.mk.on').classed('on',false);lastFocus?.focus?.({preventScroll:true})}
-function person(id,tab='Story'){const p=P[id];
+function person(id,tab='Story'){const p=P[id];stamp(id);
  const arts=ARTS.filter(a=>a.people.includes(id)),ev=events.filter(e=>e.people.includes(id));
  const kids=D.people.filter(x=>x.father===id||x.mother===id),sibs=D.people.filter(x=>x.id!==id&&((x.father&&x.father===p.father)||(x.mother&&x.mother===p.mother)));
  const row=x=>`<button class="row" data-p="${x.id}">${ava(x)}<span><b>${esc(x.name)}</b><span class="meta">${rel(x)}${yrs(x)?' · '+yrs(x):''}</span></span></button>`;
@@ -175,7 +175,7 @@ function vArt(){subnav(['Gallery','Index'],artMode,m=>{artMode=m;vArt()});
  $('#view').querySelectorAll('tr.k').forEach(r=>r.onkeydown=e=>e.key==='Enter'&&openArt(r.dataset.a));
  $('#tools').innerHTML=(artMode==='Gallery'?zoomPill:'')+fsBtn;if($('#zi')){$('#zn').textContent=Math.round(gz*100)+'%';$('#zi').onclick=()=>{gz=Math.min(2.4,gz*1.25);vArt()};$('#zo').onclick=()=>{gz=Math.max(.7,gz/1.25);vArt()}}}
 const vw=$('#viewer');let set=[],ix=0,prevF;
-function openArt(id,s){prevF=vw.hidden?document.activeElement:prevF;set=A[id].inquiry?D.inquiry.docs.map(d=>A[d]):s?.startsWith('p:')?artSort.filter(a=>a.people.includes(s.slice(2))):artSort;ix=set.findIndex(a=>a.id===id);if(ix<0){set=artSort;ix=set.findIndex(a=>a.id===id)}drawArt()}
+function openArt(id,s){stamp(id);prevF=vw.hidden?document.activeElement:prevF;set=A[id].inquiry?D.inquiry.docs.map(d=>A[d]):s?.startsWith('p:')?artSort.filter(a=>a.people.includes(s.slice(2))):artSort;ix=set.findIndex(a=>a.id===id);if(ix<0){set=artSort;ix=set.findIndex(a=>a.id===id)}drawArt()}
 function drawArt(){const a=set[ix],pool=a.inquiry?set:artSort,all=pool.indexOf(a)+1,T=[['Original',a.text],['English',a.translation]].filter(x=>x[1]);
  vw.hidden=false;document.body.classList.add('lock');
  vw.innerHTML=`<div class="pic"><div class="cnt">${String(all).padStart(3,'0')} / ${pool.length}</div><div class="im"><img src="${img(a)}" alt="${esc(a.title)}" draggable="false"></div><div class="cap"><b>${esc(a.title)}</b><span>${esc(dt(a.date))} · ${esc(a.ref)}</span></div>${ix?`<button class="nx p" aria-label="${t('Previous')}">${he?'›':'‹'}</button>`:''}${ix<set.length-1?`<button class="nx n" aria-label="${t('Next')}">${he?'‹':'›'}</button>`:''}</div>
@@ -297,6 +297,7 @@ q.oninput=hits;$('#searchbtn').onclick=openPal;pal.onclick=e=>e.target===pal&&cl
 q.onkeydown=e=>{const b=[...$('#hits').querySelectorAll('button')];if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();b[sel]?.classList.remove('sel');sel=Math.max(0,Math.min(b.length-1,sel+(e.key==='ArrowDown'?1:-1)));b[sel]?.classList.add('sel');b[sel]?.scrollIntoView({block:'nearest'})}if(e.key==='Enter')b[sel]?.click()};
 addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.hidden?openPal():closePal()}else if(e.key==='Escape'){if(!pal.hidden)closePal();else if(!vw.hidden)closeViewer();else if(!panel.hidden)closePanel();else $('#brandmenu').hidden=true}else if(!vw.hidden&&pal.hidden){if(e.key==='ArrowRight')vw.step(he?-1:1);if(e.key==='ArrowLeft')vw.step(he?1:-1)}});
 
-function route(){const v=(location.hash.slice(1)||'tree');cur=v==='simcha'||VIEWS.map(x=>x.toLowerCase()).includes(v)?v:'tree';document.querySelectorAll('#nav button').forEach(b=>b.dataset.v===cur?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));$('#sub').innerHTML='';$('#tip').hidden=true;if(!focusN)panel.hidden=true;closeViewer();scrollTo(0,0);({tree:vTree,artifacts:vArt,timeline:vTime,places:vPlaces,summary:vSum,simcha:vInq})[cur]()}
+const stamp=id=>{try{history.replaceState(null,'','#'+id)}catch(e){}};
+function route(){const v=(location.hash.slice(1)||'tree');const isView=v==='simcha'||VIEWS.map(x=>x.toLowerCase()).includes(v);const deep=isView?'':v;cur=isView?v:'tree';document.querySelectorAll('#nav button').forEach(b=>b.dataset.v===cur?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));$('#sub').innerHTML='';$('#tip').hidden=true;if(!focusN)panel.hidden=true;closeViewer();scrollTo(0,0);({tree:vTree,artifacts:vArt,timeline:vTime,places:vPlaces,summary:vSum,simcha:vInq})[cur]();if(deep){if(P[deep])person(deep);else if(A[deep]&&!A[deep].inquiry)openArt(deep)}}
 addEventListener('hashchange',route);(document.fonts?.load?Promise.race([Promise.all([document.fonts.load('16px News'),document.fonts.load('14px Int')]),new Promise(r=>setTimeout(r,1500))]):Promise.resolve()).then(route,route);
 })();
