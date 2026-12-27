@@ -1,0 +1,929 @@
+[
+ {
+  "y": 1908,
+  "date": "Dec 1908",
+  "title": "A boy above the Dniester",
+  "type": "Birth",
+  "text": "Markus Haselnuss is born in Austrian Galicia. The marriage register of 1936 says 9 December, at Słone. A certificate rebuilt in 1950 says 16 December, at Michalcze.",
+  "people": [
+   "mordechai",
+   "josef-g",
+   "frima"
+  ],
+  "place": "michalcze",
+  "sources": [
+   "mark-birth",
+   "marriage-1936"
+  ],
+  "grade": "Probable"
+ },
+ {
+  "y": 1913,
+  "date": "14 Apr 1913",
+  "title": "Gustav Weil dies",
+  "type": "Death",
+  "text": "Martha Weil is ten when her father dies in Vienna. Two years later she leaves school and goes to work beside her mother, Olga, in a fur shop.",
+  "people": [
+   "gustav",
+   "martha",
+   "olga"
+  ],
+  "place": "vienna",
+  "sources": [
+   "gustav-death-1913",
+   "cm1-lebenslauf",
+   "gustav-burial"
+  ]
+ },
+ {
+  "y": 1917,
+  "date": "23 Oct 1917",
+  "title": "Aharon Schulman is born",
+  "type": "Birth",
+  "people": [
+   "aharon",
+   "binyamin",
+   "rivka"
+  ],
+  "sources": [
+   "aharon-death",
+   "residents-1934"
+  ],
+  "place": "mazeikiai"
+ },
+ {
+  "y": 1918,
+  "date": "29 Feb or Nov, 1913 or 1918",
+  "title": "A photograph for Bluma",
+  "text": "Binyamin and Rivka Schulman sign the back of a photograph for a dear friend. The month and the last digit of the year are hard to read. The front may show Rivka with two daughters.",
+  "people": [
+   "binyamin",
+   "rivka"
+  ],
+  "sources": [
+   "postcard-schulman"
+  ],
+  "grade": "Probable"
+ },
+ {
+  "y": 1922,
+  "date": "1922",
+  "title": "Martha marries Oskar",
+  "text": "At twenty, Martha leaves the fur shop and marries Oskar Choment. Their first daughter, Alice, is born on the last day of September.",
+  "people": [
+   "martha",
+   "oskar",
+   "alisa"
+  ],
+  "place": "vienna",
+  "sources": [
+   "cm1-lebenslauf",
+   "krankenkasse-family"
+  ]
+ },
+ {
+  "y": 1922,
+  "o": 1,
+  "date": "30 Sep 1922",
+  "title": "Birth of Alice Choment",
+  "type": "Birth",
+  "people": [
+   "alisa"
+  ],
+  "place": "vienna",
+  "sources": [
+   "krankenkasse-family",
+   "alisa-death"
+  ]
+ },
+ {
+  "y": 1924,
+  "date": "1924",
+  "title": "Birth of Dina Zilberman",
+  "type": "Birth",
+  "text": "Zinaida Zilberman is born in Kolomyia, then in Poland. One set of papers says December, another says June. Only the year is certain.",
+  "people": [
+   "dina",
+   "mark-z",
+   "golda"
+  ],
+  "place": "kolomyia",
+  "sources": [
+   "dina-birth",
+   "dina-id"
+  ]
+ },
+ {
+  "y": 1938,
+  "date": "16 Mar 1938",
+  "title": "A new job in a lost country",
+  "text": "Four days after German troops enter Austria, Oskar starts work at the clothing firm Kleiderhahn. His insurance booklet is stamped from March to June. After that the squares are empty.",
+  "people": [
+   "oskar",
+   "martha",
+   "alisa"
+  ],
+  "place": "vienna",
+  "sources": [
+   "krankenkasse-card",
+   "krankenkasse-family"
+  ]
+ },
+ {
+  "y": 1938,
+  "o": 2,
+  "date": "1938",
+  "title": "The family divides",
+  "text": "Alice, who turns sixteen that September, goes to Palestine. In November the rest of the family is driven out of its flat, by her sister's account. Friends hide them and find forged papers. Oskar and Martha cross into Switzerland separately, and Rena, thirteen, waits alone for two weeks at an inn near the border.",
+  "people": [
+   "oskar",
+   "martha",
+   "alisa",
+   "renee"
+  ],
+  "place": "basel",
+  "sources": [
+   "cm1-lebenslauf",
+   "photo-rena-oskar",
+   "family-note"
+  ],
+  "image": "photo-rena-oskar"
+ },
+ {
+  "y": 1941,
+  "date": "5 Jul 1941",
+  "title": "A wedding in Ramat Gan",
+  "text": "Aharon Schulman, a labourer from Lithuania, marries Alisa Choment. His parents are both dead. Hers are in Basel, out of reach.",
+  "people": [
+   "aharon",
+   "alisa"
+  ],
+  "place": "ramatgan",
+  "sources": [
+   "marriage-1941"
+  ]
+ },
+ {
+  "y": 1941,
+  "o": 1,
+  "date": "Summer 1941",
+  "title": "Pesia and Frida are killed",
+  "type": "Death",
+  "text": "Aharon marries in Ramat Gan on 5 July 1941. That summer his sisters Pesia and Frida are killed in Mažeikiai. On their pages he gives the month as June. Town histories date the murder of the women to 9 August.",
+  "people": [
+   "pesia",
+   "frida",
+   "aharon"
+  ],
+  "place": "mazeikiai",
+  "sources": [
+   "testimony-pesia",
+   "testimony-frida"
+  ],
+  "image": "photo-pesia"
+ },
+ {
+  "y": 1941,
+  "o": 3,
+  "date": "3 Oct 1941",
+  "title": "Dina enters the Red Army",
+  "people": [
+   "dina"
+  ],
+  "place": "dnipro",
+  "type": "Service",
+  "sources": [
+   "award-index"
+  ],
+  "grade": "Probable"
+ },
+ {
+  "y": 1945,
+  "date": "3 Jan 1945",
+  "title": "About 150 wounded",
+  "text": "Dina, aged twenty, collects wounded men during a breakthrough and sends them back to the medical battalion. She puts the number at about 150. She is concussed in the same battle and discharged as an invalid.",
+  "people": [
+   "dina"
+  ],
+  "sources": [
+   "award-sheet",
+   "hospital-index"
+  ],
+  "grade": "Probable"
+ },
+ {
+  "y": 1946,
+  "date": "6 Aug 1946",
+  "title": "Medal For Military Merit",
+  "type": "Award",
+  "people": [
+   "dina"
+  ],
+  "sources": [
+   "award-list",
+   "award-sheet"
+  ]
+ },
+ {
+  "y": 1949,
+  "date": "Feb – Apr 1949",
+  "title": "'I do not want to return'",
+  "text": "In Basel, now a widow and stateless, Martha applies to leave for Israel. She writes her life down in fifteen lines and explains why she will not go back to Vienna: her whole family was deported. In April she is recognised as a refugee.",
+  "people": [
+   "martha",
+   "renee",
+   "oskar"
+  ],
+  "place": "basel",
+  "sources": [
+   "cm1-eligibility",
+   "cm1-lebenslauf",
+   "iro-decision"
+  ]
+ },
+ {
+  "y": 1950,
+  "date": "25 Mar 1950",
+  "title": "Mark gets his birth back",
+  "text": "A registry office in Saratov province restores Mark's birth record. Two months later he starts work in Kolomyia as a loader and night watchman. Why he was on the Volga, no paper explains.",
+  "people": [
+   "mordechai"
+  ],
+  "place": "krasnoarmeysk",
+  "sources": [
+   "mark-birth",
+   "mark-work"
+  ]
+ },
+ {
+  "y": 1950,
+  "o": 1,
+  "date": "25 May 1950 – 19 Jun 1957",
+  "title": "Mark works for the Kolomyia trade organisation",
+  "type": "Work",
+  "people": [
+   "mordechai"
+  ],
+  "place": "kolomyia",
+  "sources": [
+   "mark-work"
+  ]
+ },
+ {
+  "y": 1957,
+  "date": "8 Jul 1957",
+  "title": "Over the border",
+  "text": "Nineteen days after Mark's last shift, a Polish repatriation office gives Dina a card and sends her to Zgorzelec with one of her girls. The family name is spelled Hazelnus.",
+  "people": [
+   "dina"
+  ],
+  "place": "przemysl",
+  "sources": [
+   "repatriation-1957"
+  ]
+ },
+ {
+  "y": 1957,
+  "o": 1,
+  "date": "Jul 1957",
+  "title": "Sent on to Zgorzelec",
+  "type": "Residence",
+  "people": [
+   "dina"
+  ],
+  "place": "zgorzelec",
+  "sources": [
+   "repatriation-1957"
+  ],
+  "grade": "Possible"
+ },
+ {
+  "y": 1959,
+  "date": "19 Oct 1959",
+  "title": "Hazelnut becomes Egozi",
+  "text": "In Netanya, four people named Hazelnus become four people named Egozi. The meaning stays the same: a nut.",
+  "people": [
+   "mordechai",
+   "dina",
+   "batya"
+  ],
+  "place": "netanya",
+  "sources": [
+   "name-change-1959"
+  ]
+ },
+ {
+  "y": 1960,
+  "date": "26 Jan 1960",
+  "title": "Dina receives an identity booklet",
+  "type": "Residence",
+  "people": [
+   "dina"
+  ],
+  "place": "netanya",
+  "sources": [
+   "dina-id"
+  ]
+ },
+ {
+  "y": 1978,
+  "date": "27 Sep 1978",
+  "title": "Death of Martha Choment",
+  "type": "Death",
+  "people": [
+   "martha"
+  ],
+  "place": "ramatgan",
+  "sources": [
+   "martha-death"
+  ]
+ },
+ {
+  "y": 1994,
+  "date": "7 Sep 1994",
+  "title": "Death of Alisa Schulman-Grinberger",
+  "type": "Death",
+  "people": [
+   "alisa"
+  ],
+  "place": "ramatgan",
+  "sources": [
+   "alisa-death"
+  ]
+ },
+ {
+  "y": 1999,
+  "date": "12 Apr 1999",
+  "title": "Two pages for his sisters",
+  "text": "Aharon fills in Pages of Testimony for Pesia and Frida, in block letters. Next to 'relationship to victim' he writes: brother. He dies three months later.",
+  "people": [
+   "aharon",
+   "pesia",
+   "frida"
+  ],
+  "place": "ramatgan",
+  "sources": [
+   "testimony-pesia",
+   "testimony-frida",
+   "photo-pesia"
+  ]
+ },
+ {
+  "y": 1999,
+  "o": 1,
+  "date": "17 Jul 1999",
+  "title": "Death of Aharon Schulman-Grinberger",
+  "type": "Death",
+  "people": [
+   "aharon"
+  ],
+  "place": "ramatgan",
+  "sources": [
+   "aharon-death"
+  ]
+ },
+ {
+  "y": 1995,
+  "date": "15 Sep 1995",
+  "title": "Death of Mordechai Egozi",
+  "type": "Death",
+  "people": [
+   "mordechai"
+  ],
+  "place": "netanya",
+  "sources": [
+   "burials-netanya"
+  ]
+ },
+ {
+  "y": 1997,
+  "date": "21 Sep 1997",
+  "title": "Death of Dina Egozi",
+  "type": "Death",
+  "people": [
+   "dina"
+  ],
+  "place": "netanya",
+  "sources": [
+   "burials-netanya"
+  ],
+  "grade": "Proven"
+ },
+ {
+  "y": 1920,
+  "date": "about 1920",
+  "title": "Binyamin and Rivka in Mažeikiai",
+  "people": [
+   "binyamin",
+   "rivka"
+  ],
+  "place": "mazeikiai",
+  "sources": [
+   "mazeikiai-list"
+  ]
+ },
+ {
+  "y": 1926,
+  "date": "13 Feb 1926",
+  "title": "Olga's fur business settles with its creditors",
+  "people": [
+   "olga"
+  ],
+  "place": "vienna",
+  "sources": [
+   "olga-fur-1926"
+  ]
+ },
+ {
+  "y": 1942,
+  "date": "12 Nov 1942",
+  "title": "Olga is deported to Theresienstadt",
+  "people": [
+   "olga"
+  ],
+  "place": "terezin",
+  "sources": [
+   "testimony-olga"
+  ]
+ },
+ {
+  "y": 1944,
+  "date": "15 May 1944",
+  "title": "Olga is sent to Auschwitz",
+  "text": "Olga Bunzl, born Herrmann, Gustav's widow and Martha's mother, is sent from Theresienstadt to Auschwitz. She is sixty-nine. She does not come back.",
+  "people": [
+   "olga"
+  ],
+  "place": "auschwitz",
+  "sources": [
+   "testimony-olga"
+  ],
+  "image": "photo-olga"
+ },
+ {
+  "y": 1916,
+  "date": "26 Jan 1916",
+  "title": "Josef and Frime register their marriage",
+  "people": [
+   "josef-g",
+   "frima"
+  ],
+  "place": "horodenka",
+  "sources": [
+   "marriage-1916"
+  ],
+  "type": "Marriage"
+ },
+ {
+  "y": 1927,
+  "date": "28 Jun 1927",
+  "title": "Isak marries Rifke Gründlinger",
+  "people": [
+   "isak"
+  ],
+  "place": "horodenka",
+  "sources": [
+   "marriage-1927"
+  ],
+  "type": "Marriage"
+ },
+ {
+  "y": 1936,
+  "date": "20 Dec 1936",
+  "title": "Markus marries Estera",
+  "people": [
+   "mordechai",
+   "estera"
+  ],
+  "place": "siemakowce",
+  "sources": [
+   "marriage-1936"
+  ],
+  "type": "Marriage"
+ },
+ {
+  "y": 1941,
+  "o": 2,
+  "date": "about 1941",
+  "title": "Estera, Lea and Miriam",
+  "text": "Estera and her daughters, Lea, born in 1935, and Miriam, born in 1937, are murdered at Horodenka. Markus survives. He will have another family, and another surname.",
+  "people": [
+   "estera",
+   "lea-h",
+   "miriam-h",
+   "mordechai"
+  ],
+  "place": "horodenka",
+  "sources": [
+   "testimony-estera"
+  ],
+  "grade": "Probable"
+ },
+ {
+  "y": 1938,
+  "o": 1,
+  "date": "5 Apr 1938",
+  "title": "Olga crosses into Czechoslovakia",
+  "text": "Three weeks after the Anschluss, Olga, sixty-three, reports to the gendarmerie in Pardubice. By July she is in Prague.",
+  "people": [
+   "olga"
+  ],
+  "place": "pardubice",
+  "sources": [
+   "olga-police-1938"
+  ]
+ },
+ {
+  "y": 1942,
+  "date": "Mar 1942",
+  "title": "Olga is listed as wanted",
+  "text": "Olga has not come to be registered as a Jew. The Prague police enter her in the register of wanted persons. Eight months later she is on a transport.",
+  "people": [
+   "olga"
+  ],
+  "place": "prague",
+  "sources": [
+   "olga-police-1942"
+  ]
+ },
+ {
+  "y": 1889,
+  "date": "24 Jul 1889",
+  "title": "Sidonie Choment is born",
+  "type": "Birth",
+  "people": [
+   "sidonie",
+   "regina"
+  ],
+  "place": "vienna",
+  "sources": [
+   "sidonie-birth-1889"
+  ]
+ },
+ {
+  "y": 1891,
+  "date": "13 Sep 1891",
+  "title": "Hermann Choment is born",
+  "type": "Birth",
+  "people": [
+   "hermann-c",
+   "regina"
+  ],
+  "place": "vienna",
+  "sources": [
+   "hermann-birth-1891"
+  ]
+ },
+ {
+  "y": 1894,
+  "date": "17 Sep 1894",
+  "title": "Johanna Choment is born",
+  "type": "Birth",
+  "people": [
+   "johanna",
+   "regina"
+  ],
+  "place": "vienna",
+  "sources": [
+   "oskar-notice-1897"
+  ]
+ },
+ {
+  "y": 1897,
+  "date": "18 May 1897",
+  "title": "Oskar takes his mother's name",
+  "type": "Birth",
+  "text": "Oskar is born to Regina Choment, a housekeeper from Tarnów. The register leaves his father blank. The form behind it names Mendel Samuel, who lives in the same house, and strikes him out.",
+  "people": [
+   "oskar",
+   "regina",
+   "samuel-m"
+  ],
+  "place": "vienna",
+  "sources": [
+   "oskar-notice-1897",
+   "oskar-birth-1897"
+  ]
+ },
+ {
+  "y": 1897,
+  "o": 1,
+  "date": "12 Oct 1897",
+  "title": "Mendel Samuel dies",
+  "type": "Death",
+  "text": "A former porter from Magyar Lápos in Hungary dies of heart disease at forty-two. He is probably Oskar's father. Oskar is not yet five months old.",
+  "people": [
+   "samuel-m",
+   "oskar",
+   "regina"
+  ],
+  "place": "vienna",
+  "sources": [
+   "samuel-death-1897"
+  ],
+  "grade": "Probable"
+ },
+ {
+  "y": 1900,
+  "date": "12 Aug 1900",
+  "title": "Gustav and Olga marry in Pardubice",
+  "type": "Marriage",
+  "people": [
+   "gustav",
+   "olga",
+   "adolf-h",
+   "amalie-l"
+  ],
+  "place": "pardubice",
+  "sources": [
+   "marriage-1900",
+   "martha-birth-1902"
+  ],
+  "text": "Gustav comes from Vienna to marry Olga in the town where her parents live. A jeweller from Vienna, Filipp Weil, is one of the two witnesses."
+ },
+ {
+  "y": 1902,
+  "date": "2 Jun 1902",
+  "title": "Martha is born in Blindengasse",
+  "type": "Birth",
+  "text": "Gustav Weil, an employee from southern Bohemia, reports the birth of his daughter Martha. He and Olga had married in Pardubice two years before.",
+  "people": [
+   "martha",
+   "gustav",
+   "olga"
+  ],
+  "place": "vienna",
+  "sources": [
+   "martha-birth-1902"
+  ]
+ },
+ {
+  "y": 1922,
+  "o": -2,
+  "date": "22 Feb 1922",
+  "title": "A police case involves the Bunzls",
+  "people": [
+   "georg-h",
+   "olga",
+   "isidor"
+  ],
+  "place": "vienna",
+  "sources": [
+   "court-report-1922"
+  ]
+ },
+ {
+  "y": 1922,
+  "o": -1,
+  "date": "4 Apr 1922",
+  "title": "Pesia Schulman is born",
+  "type": "Birth",
+  "people": [
+   "pesia",
+   "binyamin",
+   "rivka"
+  ],
+  "place": "mazeikiai",
+  "sources": [
+   "mazeikiai-index"
+  ]
+ },
+ {
+  "y": 1924,
+  "o": 1,
+  "date": "Dec 1924",
+  "title": "Hermann Choment is found in a Baden hotel",
+  "people": [
+   "hermann-c"
+  ],
+  "place": "baden",
+  "sources": [
+   "baden-1924"
+  ],
+  "grade": "Probable"
+ },
+ {
+  "y": 1925,
+  "date": "5 May 1925",
+  "title": "Rena Choment is born",
+  "type": "Birth",
+  "people": [
+   "renee",
+   "oskar",
+   "martha"
+  ],
+  "place": "vienna",
+  "sources": [
+   "krankenkasse-family"
+  ]
+ },
+ {
+  "y": 1932,
+  "date": "10 Jul 1932",
+  "title": "Nachman drowns",
+  "type": "Death",
+  "text": "Nachman Yosl Schulman, Aharon's younger brother, drowns at about thirteen. The family's own papers do not mention him.",
+  "people": [
+   "nachman-y",
+   "binyamin",
+   "rivka"
+  ],
+  "place": "mazeikiai",
+  "sources": [
+   "nachman-death-1932"
+  ]
+ },
+ {
+  "y": 1937,
+  "date": "18 Feb 1937",
+  "title": "Rivka Schulman dies",
+  "type": "Death",
+  "text": "Rivka dies of tuberculosis in Mažeikiai. Binyamin follows on 4 April 1939. Neither lives to see what happens to their daughters.",
+  "people": [
+   "rivka",
+   "binyamin"
+  ],
+  "place": "mazeikiai",
+  "sources": [
+   "rivka-death-1937"
+  ]
+ },
+ {
+  "y": 1939,
+  "date": "4 Apr 1939",
+  "title": "Binyamin Schulman dies",
+  "type": "Death",
+  "people": [
+   "binyamin"
+  ],
+  "place": "mazeikiai",
+  "sources": [
+   "binyamin-death-1939"
+  ]
+ },
+ {
+  "y": 1946,
+  "o": -1,
+  "date": "1946",
+  "title": "Oskar dies in Basel",
+  "type": "Death",
+  "people": [
+   "oskar"
+  ],
+  "place": "basel",
+  "sources": [
+   "cm1-lebenslauf"
+  ],
+  "grade": "Probable"
+ },
+ {
+  "y": 1949,
+  "o": 1,
+  "date": "1949",
+  "title": "Martha and Rena leave for Israel",
+  "people": [
+   "martha",
+   "renee"
+  ],
+  "place": "basel",
+  "sources": [
+   "cm1-eligibility",
+   "iro-decision"
+  ]
+ },
+ {
+  "y": 1869,
+  "date": "29 Mar 1869",
+  "title": "Gustav Weil is born in Neuhaus",
+  "type": "Birth",
+  "text": "His grandfather Simon Jolesch, a goldsmith, is the sandek a week later.",
+  "people": [
+   "gustav",
+   "isak-weil",
+   "elisabeth-j",
+   "simon-j"
+  ],
+  "place": "neuhaus",
+  "sources": [
+   "gustav-birth-1869"
+  ]
+ },
+ {
+  "y": 1819,
+  "date": "12 Apr 1819",
+  "title": "The Jewish register of Kamenitz burns",
+  "text": "Births before that day are lost. What is known of the Weils before 1824 comes from what neighbours remembered in 1833.",
+  "people": [
+   "wolf-w"
+  ],
+  "place": "kamenitz",
+  "sources": [
+   "weil-statement-1833"
+  ]
+ },
+ {
+  "y": 1824,
+  "date": "7 May 1824",
+  "title": "Isak Weil is born in Kamenitz",
+  "type": "Birth",
+  "people": [
+   "isak-weil",
+   "wolf-w",
+   "katharina-e"
+  ],
+  "place": "kamenitz",
+  "sources": [
+   "isak-birth-1824"
+  ]
+ },
+ {
+  "y": 1853,
+  "date": "12 Jan 1853",
+  "title": "Isak Weil marries Elisabeth Jolesch",
+  "type": "Marriage",
+  "text": "He was a widower of twenty-eight. His first wife and their newborn twins had died a year before.",
+  "people": [
+   "isak-weil",
+   "elisabeth-j",
+   "wolf-w",
+   "simon-j"
+  ],
+  "place": "kamenitz",
+  "sources": [
+   "isak-marriage-1853",
+   "antonia-death-1852"
+  ]
+ },
+ {
+  "y": 1935,
+  "date": "16 Apr 1935",
+  "title": "Nechama leaves for Palestine",
+  "people": [
+   "nechama-s"
+  ],
+  "place": "mazeikiai",
+  "sources": [
+   "residents-1934"
+  ]
+ },
+ {
+  "y": 1936,
+  "date": "12 Feb 1936",
+  "title": "Aharon leaves for Italy",
+  "text": "The list of residents of Mažeikiai records that Aharon Schulman, a worker, has emigrated to Italy. How he went on from there to Palestine is not known.",
+  "people": [
+   "aharon"
+  ],
+  "place": "mazeikiai",
+  "sources": [
+   "residents-1934"
+  ]
+ },
+ {
+  "y": 1900,
+  "date": "2 Aug 1900",
+  "title": "Moses Haselnuss is a witness",
+  "text": "In Boryczówka a Mojżesz Haselnuss stands as witness for the newborn son of Brana, daughter of Moses and Feiga. He is probably the grandfather.",
+  "people": [
+   "moses-g",
+   "brana-h",
+   "fani"
+  ],
+  "place": "boryczowka",
+  "sources": [
+   "haselnuss-1900"
+  ],
+  "grade": "Probable"
+ },
+ {
+  "y": 1868,
+  "date": "15 Dec 1868",
+  "title": "Adolf and Amalie marry",
+  "text": "Adolf Herrmann is nearly twenty-five and Amalie Landauer is nineteen. They marry in Kohljanowitz and settle in Blato, the next village.",
+  "people": [
+   "adolf-h",
+   "amalie-l"
+  ],
+  "place": "janovice",
+  "sources": [
+   "marriage-1868"
+  ]
+ },
+ {
+  "y": 1951,
+  "date": "4 Feb 1951",
+  "title": "Avraham Egozi is killed",
+  "type": "Death",
+  "text": "Two vehicles collide on the road from Acre to Safed. Isak's son Avraham is one of the three dead.",
+  "people": [
+   "avraham-e",
+   "isak",
+   "rifke-g"
+  ],
+  "place": "rame",
+  "sources": [
+   "accident-1951",
+   "burials-isak"
+  ]
+ }
+]

@@ -1,0 +1,2144 @@
+[
+ {
+  "id": "neuhaus",
+  "he": [
+   "נויהאוס",
+   "ינדז׳יחוב הראדץ"
+  ],
+  "en": [
+   "Neuhaus",
+   "Jindřichův Hradec"
+  ],
+  "now": {
+   "he": "ינדז׳יחוב הראדץ (Jindřichův Hradec), צ׳כיה",
+   "en": "Jindřichův Hradec, Czech Republic"
+  },
+  "q": "Jindřichův Hradec, Czechia",
+  "place": "neuhaus"
+ },
+ {
+  "id": "kamenitz",
+  "he": [
+   "קמניץ אן דר לינדה",
+   "קמניצה נאד ליפו",
+   "קמניץ"
+  ],
+  "en": [
+   "Kamenitz an der Linde",
+   "Kamenice nad Lipou",
+   "Kamenitz"
+  ],
+  "now": {
+   "he": "קמניצה נאד ליפו (Kamenice nad Lipou), צ׳כיה",
+   "en": "Kamenice nad Lipou, Czech Republic"
+  },
+  "q": "Kamenice nad Lipou, Czechia",
+  "place": "kamenitz"
+ },
+ {
+  "id": "pacov",
+  "he": [
+   "פצוב"
+  ],
+  "en": [
+   "Patzau",
+   "Pacov"
+  ],
+  "now": {
+   "he": "פצוב (Pacov), צ׳כיה",
+   "en": "Pacov, Czech Republic"
+  },
+  "q": "Pacov, okres Pelhřimov, Czechia",
+  "place": "pacov"
+ },
+ {
+  "id": "blato",
+  "he": [
+   "בלאטו"
+  ],
+  "en": [
+   "Blato",
+   "Blatto",
+   "Bláto"
+  ],
+  "now": {
+   "he": "בלאטו, חלק מאוהלירסקה ינוביצה (Bláto, Uhlířské Janovice), צ׳כיה",
+   "en": "Bláto, Uhlířské Janovice, Czech Republic"
+  },
+  "q": "49.8898,15.0294",
+  "place": "blato"
+ },
+ {
+  "id": "janovice",
+  "he": [
+   "אוהלירסקה ינוביצה",
+   "קולינוביץ"
+  ],
+  "en": [
+   "Uhlířské Janovice",
+   "Kohljanowitz",
+   "Koljanowitz"
+  ],
+  "now": {
+   "he": "אוהלירסקה ינוביצה (Uhlířské Janovice), צ׳כיה",
+   "en": "Uhlířské Janovice, Czech Republic"
+  },
+  "q": "Uhlířské Janovice, Czechia",
+  "place": "janovice"
+ },
+ {
+  "id": "rattay",
+  "he": [
+   "רטאיה נאד סאזאבו",
+   "רטאי"
+  ],
+  "en": [
+   "Rataje nad Sázavou",
+   "Rattay"
+  ],
+  "now": {
+   "he": "רטאיה נאד סאזאבו (Rataje nad Sázavou), צ׳כיה",
+   "en": "Rataje nad Sázavou, Czech Republic"
+  },
+  "q": "Rataje nad Sázavou, Czechia",
+  "ll": [
+   49.842,
+   14.956
+  ]
+ },
+ {
+  "id": "pardubice",
+  "he": [
+   "פרדוביצה",
+   "פרדוביץ"
+  ],
+  "en": [
+   "Pardubice",
+   "Pardubitz"
+  ],
+  "now": {
+   "he": "פרדוביצה (Pardubice), צ׳כיה",
+   "en": "Pardubice, Czech Republic"
+  },
+  "q": "Pardubice, Czechia",
+  "place": "pardubice"
+ },
+ {
+  "id": "prague",
+  "he": [
+   "פראג"
+  ],
+  "en": [
+   "Prague",
+   "Praha",
+   "Prag"
+  ],
+  "now": {
+   "he": "פראג (Praha), צ׳כיה",
+   "en": "Praha, Czech Republic"
+  },
+  "q": "Praha, Czechia",
+  "place": "prague"
+ },
+ {
+  "id": "terezin",
+  "he": [
+   "טרזיינשטט",
+   "טרזין"
+  ],
+  "en": [
+   "Theresienstadt",
+   "Terezín"
+  ],
+  "now": {
+   "he": "טרזין (Terezín), צ׳כיה",
+   "en": "Terezín, Czech Republic"
+  },
+  "q": "Terezín Memorial, Czechia",
+  "place": "terezin"
+ },
+ {
+  "id": "humpolec",
+  "he": [
+   "הומפולץ"
+  ],
+  "en": [
+   "Humpoletz",
+   "Humpolec"
+  ],
+  "now": {
+   "he": "הומפולץ (Humpolec), צ׳כיה",
+   "en": "Humpolec, Czech Republic"
+  },
+  "q": "Humpolec, okres Pelhřimov, Czechia",
+  "ll": [
+   49.5419,
+   15.3587
+  ]
+ },
+ {
+  "id": "jenikov",
+  "he": [
+   "גולטש יניקאו",
+   "גולצ׳וב יניקוב"
+  ],
+  "en": [
+   "Goltsch-Jenikau",
+   "Golčův Jeníkov"
+  ],
+  "now": {
+   "he": "גולצ׳וב יניקוב (Golčův Jeníkov), צ׳כיה",
+   "en": "Golčův Jeníkov, Czech Republic"
+  },
+  "q": "Golčův Jeníkov, Czechia",
+  "ll": [
+   49.816,
+   15.4773
+  ]
+ },
+ {
+  "id": "kolodeje",
+  "he": [
+   "קלאדיי",
+   "קולודייה נאד לוז׳ניצי"
+  ],
+  "en": [
+   "Kalladei",
+   "Koloděje nad Lužnicí"
+  ],
+  "now": {
+   "he": "קולודייה נאד לוז׳ניצי (Koloděje nad Lužnicí), צ׳כיה",
+   "en": "Koloděje nad Lužnicí, Czech Republic"
+  },
+  "q": "Koloděje nad Lužnicí, Czechia",
+  "note": {
+   "he": "זיהוי סביר, לא ודאי.",
+   "en": "A probable identification, not a certain one."
+  },
+  "ll": [
+   49.251,
+   14.4204
+  ]
+ },
+ {
+  "id": "zlonice",
+  "he": [
+   "זלוניץ",
+   "זלוניצה"
+  ],
+  "en": [
+   "Zlonitz",
+   "Zlonice"
+  ],
+  "now": {
+   "he": "זלוניצה (Zlonice), צ׳כיה",
+   "en": "Zlonice, Czech Republic"
+  },
+  "q": "Zlonice, Czechia",
+  "ll": [
+   50.2875,
+   14.0921
+  ]
+ },
+ {
+  "id": "rakovnik",
+  "he": [
+   "רקוניץ"
+  ],
+  "en": [
+   "Rakonitz",
+   "Rakovník"
+  ],
+  "now": {
+   "he": "רקובניק (Rakovník), צ׳כיה",
+   "en": "Rakovník, Czech Republic"
+  },
+  "q": "Rakovník, Czechia",
+  "ll": [
+   50.1041,
+   13.731
+  ]
+ },
+ {
+  "id": "kourim",
+  "he": [
+   "קאורז׳ים"
+  ],
+  "en": [
+   "Kauřim",
+   "Kouřim"
+  ],
+  "now": {
+   "he": "קוז׳ים (Kouřim), צ׳כיה",
+   "en": "Kouřim, Czech Republic"
+  },
+  "q": "Kouřim, Czechia",
+  "ll": [
+   50.0034,
+   14.977
+  ]
+ },
+ {
+  "id": "kutna",
+  "he": [
+   "קוטנברג",
+   "קוטנה הורה"
+  ],
+  "en": [
+   "Kuttenberg",
+   "Kutná Hora"
+  ],
+  "now": {
+   "he": "קוטנה הורה (Kutná Hora), צ׳כיה",
+   "en": "Kutná Hora, Czech Republic"
+  },
+  "q": "Kutná Hora, Czechia",
+  "ll": [
+   49.9487,
+   15.2681
+  ]
+ },
+ {
+  "id": "zamberk",
+  "he": [
+   "זנפטנברג",
+   "ז׳אמברק"
+  ],
+  "en": [
+   "Senftenberg",
+   "Žamberk"
+  ],
+  "now": {
+   "he": "ז׳אמברק (Žamberk), צ׳כיה",
+   "en": "Žamberk, Czech Republic"
+  },
+  "q": "Žamberk, Czechia",
+  "note": {
+   "he": "זיהוי סביר, לא ודאי.",
+   "en": "A probable identification, not a certain one."
+  },
+  "ll": [
+   50.0871,
+   16.4651
+  ]
+ },
+ {
+  "id": "vcelnice",
+  "he": [
+   "נוי אטינג"
+  ],
+  "en": [
+   "Neu Oetting"
+  ],
+  "now": {
+   "he": "נובה וצ׳לניצה (Nová Včelnice), צ׳כיה",
+   "en": "Nová Včelnice, Czech Republic"
+  },
+  "q": "Nová Včelnice, Czechia",
+  "note": {
+   "he": "בגרמנית נקראה Neuötting. שמה הצ׳כי הקודם היה נובי אטינק־וצ׳לניצה, עד 1950.",
+   "en": "Its German name was Neuötting. In Czech it was Nový Etynk-Včelnice until 1950."
+  },
+  "ll": [
+   49.2393,
+   15.0726
+  ]
+ },
+ {
+  "id": "sudomerice",
+  "he": [
+   "סודומייז׳יצה"
+  ],
+  "en": [
+   "Sudoměřice"
+  ],
+  "now": {
+   "he": "סודומייז׳יצה או טאבורה (Sudoměřice u Tábora), צ׳כיה",
+   "en": "Sudoměřice u Tábora, Czech Republic"
+  },
+  "q": "Sudoměřice u Tábora, Czechia",
+  "ll": [
+   49.5104,
+   14.6583
+  ]
+ },
+ {
+  "id": "nemysl",
+  "he": [
+   "נמישל"
+  ],
+  "en": [
+   "Nemyšl"
+  ],
+  "now": {
+   "he": "נמישל (Nemyšl), צ׳כיה",
+   "en": "Nemyšl, Czech Republic"
+  },
+  "q": "Nemyšl, Czechia",
+  "ll": [
+   49.5136,
+   14.6927
+  ]
+ },
+ {
+  "id": "tabor",
+  "he": [
+   "טאבור"
+  ],
+  "en": [
+   "Tábor"
+  ],
+  "now": {
+   "he": "טאבור (Tábor), צ׳כיה",
+   "en": "Tábor, Czech Republic"
+  },
+  "q": "Tábor, Czechia",
+  "ll": [
+   49.4142,
+   14.6587
+  ]
+ },
+ {
+  "id": "benesov",
+  "he": [
+   "בנשוב"
+  ],
+  "en": [
+   "Benešov"
+  ],
+  "now": {
+   "he": "בנשוב (Benešov), צ׳כיה",
+   "en": "Benešov, Czech Republic"
+  },
+  "q": "Benešov, okres Benešov, Czechia",
+  "ll": [
+   49.7829,
+   14.6876
+  ]
+ },
+ {
+  "id": "kwiztusch",
+  "he": [
+   "קוויזטוש"
+  ],
+  "en": [
+   "Kwiztusch"
+  ],
+  "now": {
+   "he": "לא זוהה",
+   "en": "Not identified"
+  },
+  "note": {
+   "he": "כפר במחוז טאבור. הקריאה עצמה לא בטוחה.",
+   "en": "A village in the Tábor district. The reading itself is uncertain."
+  }
+ },
+ {
+  "id": "rodov",
+  "he": [
+   "רודוב־מריאמפול"
+  ],
+  "en": [
+   "Rodov-Mariampol"
+  ],
+  "now": {
+   "he": "לא זוהה",
+   "en": "Not identified"
+  },
+  "note": {
+   "he": "הקריאה במסמך לא בטוחה.",
+   "en": "The reading in the document is uncertain."
+  }
+ },
+ {
+  "id": "lublanska",
+  "he": [
+   "רחוב לובלאנסקה",
+   "לייבאכר גאסה"
+  ],
+  "en": [
+   "Lublaňská",
+   "Laibacher Gasse"
+  ],
+  "now": {
+   "he": "רחוב לובלאנסקה, פראג 2, צ׳כיה",
+   "en": "Lublaňská, Prague 2, Czech Republic"
+  },
+  "q": "Lublaňská, Praha 2",
+  "note": {
+   "he": "לייבאכר גאסה הוא השם הגרמני של אותו רחוב.",
+   "en": "Laibacher Gasse is the German name of the same street."
+  },
+  "street": "Lublaňská",
+  "city": "Praha 2",
+  "in": "prague"
+ },
+ {
+  "id": "fochova",
+  "he": [
+   "פוחובה"
+  ],
+  "en": [
+   "Fochova"
+  ],
+  "now": {
+   "he": "כנראה רחוב וינוהרדסקה (Vinohradská), פראג, צ׳כיה",
+   "en": "Probably Vinohradská street, Prague, Czech Republic"
+  },
+  "q": "Vinohradská, Praha",
+  "note": {
+   "he": "הרחוב נקרא פוחובה עד 1940. לא נבדק אם מספרי הבתים נשארו.",
+   "en": "The street was called Fochova until 1940. Whether the house numbers stayed the same was not checked."
+  },
+  "in": "prague"
+ },
+ {
+  "id": "westbahn",
+  "he": [
+   "רחוב וסטבאן",
+   "וסטבאן"
+  ],
+  "en": [
+   "Westbahnstrasse",
+   "Westbahnstraße"
+  ],
+  "now": {
+   "he": "Westbahnstraße, הרובע ה־7, וינה, אוסטריה",
+   "en": "Westbahnstraße, 7th district, Vienna, Austria"
+  },
+  "q": "Westbahnstraße, 1070 Wien",
+  "street": "Westbahnstraße",
+  "city": "1070 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "ayrenhof",
+  "he": [
+   "רחוב איירנהוף",
+   "איירנהוף"
+  ],
+  "en": [
+   "Ayrenhofgasse",
+   "Ayrenhoffgasse"
+  ],
+  "now": {
+   "he": "Ayrenhoffgasse, הרובע ה־9, וינה, אוסטריה",
+   "en": "Ayrenhoffgasse, 9th district, Vienna, Austria"
+  },
+  "q": "Ayrenhoffgasse, 1090 Wien",
+  "note": {
+   "he": "ברישומים כתוב הרובע ה־18. היום הרחוב ברובע ה־9.",
+   "en": "The records say the 18th district. Today the street is in the 9th."
+  },
+  "street": "Ayrenhoffgasse",
+  "city": "1090 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "guertel",
+  "he": [
+   "רחוב גירטל"
+  ],
+  "en": [
+   "Gürtelstrasse",
+   "Gürtelstraße"
+  ],
+  "now": {
+   "he": "כנראה Währinger Gürtel, הרובע ה־18, וינה, אוסטריה",
+   "en": "Probably Währinger Gürtel, 18th district, Vienna, Austria"
+  },
+  "q": "Währinger Gürtel, 1180 Wien",
+  "note": {
+   "he": "זיהוי סביר, לפי הרובע.",
+   "en": "A probable identification, from the district."
+  },
+  "street": "Währinger Gürtel",
+  "city": "1180 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "blinden",
+  "he": [
+   "רחוב בלינדן"
+  ],
+  "en": [
+   "Blindengasse"
+  ],
+  "now": {
+   "he": "Blindengasse, הרובע ה־8, וינה, אוסטריה",
+   "en": "Blindengasse, 8th district, Vienna, Austria"
+  },
+  "q": "Blindengasse, 1080 Wien",
+  "street": "Blindengasse",
+  "city": "1080 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "loritz",
+  "he": [
+   "אורבן־לוריץ פלאץ"
+  ],
+  "en": [
+   "Urban-Loritz-Platz"
+  ],
+  "now": {
+   "he": "Urban-Loritz-Platz, הרובע ה־7, וינה, אוסטריה",
+   "en": "Urban-Loritz-Platz, 7th district, Vienna, Austria"
+  },
+  "q": "Urban-Loritz-Platz, 1070 Wien",
+  "note": {
+   "he": "ברישום מ־1913 כתוב הרובע ה־15. היום מספר 5 שייך לרובע ה־7.",
+   "en": "The 1913 record says the 15th district. Today number 5 belongs to the 7th."
+  },
+  "street": "Urban-Loritz-Platz",
+  "city": "1070 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "volkert",
+  "he": [
+   "רחוב פולקרט"
+  ],
+  "en": [
+   "Volkertstrasse",
+   "Volkertstraße"
+  ],
+  "now": {
+   "he": "Volkertstraße, הרובע ה־2, וינה, אוסטריה",
+   "en": "Volkertstraße, 2nd district, Vienna, Austria"
+  },
+  "q": "Volkertstraße, 1020 Wien",
+  "street": "Volkertstraße",
+  "city": "1020 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "springer",
+  "he": [
+   "רחוב שפרינגר"
+  ],
+  "en": [
+   "Springergasse"
+  ],
+  "now": {
+   "he": "Springergasse, הרובע ה־2, וינה, אוסטריה",
+   "en": "Springergasse, 2nd district, Vienna, Austria"
+  },
+  "q": "Springergasse, 1020 Wien",
+  "street": "Springergasse",
+  "city": "1020 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "sparkassa",
+  "he": [
+   "שפרקאסה־פלאץ"
+  ],
+  "en": [
+   "Sparkasseplatz",
+   "Sparkassaplatz"
+  ],
+  "now": {
+   "he": "Sparkassaplatz, הרובע ה־15, וינה, אוסטריה",
+   "en": "Sparkassaplatz, 15th district, Vienna, Austria"
+  },
+  "q": "Sparkassaplatz, 1150 Wien",
+  "note": {
+   "he": "בכרטיס מ־1938 כתוב הרובע ה־14. היום הכיכר ברובע ה־15.",
+   "en": "The 1938 card says the 14th district. Today the square is in the 15th."
+  },
+  "street": "Sparkassaplatz",
+  "city": "1150 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "steinhof",
+  "he": [
+   "שטיינהוף"
+  ],
+  "en": [
+   "Steinhof"
+  ],
+  "now": {
+   "he": "מתחם אוטו וגנר (Otto-Wagner-Areal), הרובע ה־14, וינה, אוסטריה",
+   "en": "Otto-Wagner-Areal, 14th district, Vienna, Austria"
+  },
+  "q": "Otto-Wagner-Areal, Baumgartner Höhe 1, 1140 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "huetteldorf",
+  "he": [
+   "היטלדורף"
+  ],
+  "en": [
+   "Hütteldorf"
+  ],
+  "now": {
+   "he": "היטלדורף, הרובע ה־14, וינה, אוסטריה",
+   "en": "Hütteldorf, 14th district, Vienna, Austria"
+  },
+  "q": "Hütteldorf, 1140 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "leopoldstadt",
+  "he": [
+   "לאופולדשטאט"
+  ],
+  "en": [
+   "Leopoldstadt"
+  ],
+  "now": {
+   "he": "לאופולדשטאט, הרובע ה־2, וינה, אוסטריה",
+   "en": "Leopoldstadt, 2nd district, Vienna, Austria"
+  },
+  "q": "Leopoldstadt, 1020 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "zentral",
+  "he": [
+   "בית הקברות המרכזי",
+   "צנטרלפרידהוף"
+  ],
+  "en": [
+   "Central Cemetery",
+   "central cemetery",
+   "Zentralfriedhof"
+  ],
+  "now": {
+   "he": "בית הקברות המרכזי (Zentralfriedhof), הרובע ה־11, וינה, אוסטריה",
+   "en": "Zentralfriedhof, 11th district, Vienna, Austria"
+  },
+  "q": "Wiener Zentralfriedhof, 1110 Wien",
+  "in": "vienna"
+ },
+ {
+  "id": "vienna",
+  "he": [
+   "וינה"
+  ],
+  "en": [
+   "Vienna",
+   "Wien"
+  ],
+  "now": {
+   "he": "וינה, אוסטריה",
+   "en": "Vienna, Austria"
+  },
+  "q": "Wien, Austria",
+  "place": "vienna"
+ },
+ {
+  "id": "baden",
+  "he": [
+   "באדן שליד וינה",
+   "באדן"
+  ],
+  "en": [
+   "Baden near Vienna",
+   "Baden"
+  ],
+  "now": {
+   "he": "באדן (Baden bei Wien), אוסטריה",
+   "en": "Baden bei Wien, Austria"
+  },
+  "q": "Baden bei Wien, Austria",
+  "place": "baden"
+ },
+ {
+  "id": "spalenberg",
+  "he": [
+   "רחוב שפאלנברג"
+  ],
+  "en": [
+   "Spalenberg"
+  ],
+  "now": {
+   "he": "Spalenberg, בזל, שווייץ",
+   "en": "Spalenberg, Basel, Switzerland"
+  },
+  "q": "Spalenberg, 4051 Basel",
+  "street": "Spalenberg",
+  "city": "4051 Basel",
+  "in": "basel"
+ },
+ {
+  "id": "basel",
+  "he": [
+   "בזל"
+  ],
+  "en": [
+   "Basel"
+  ],
+  "now": {
+   "he": "בזל, שווייץ",
+   "en": "Basel, Switzerland"
+  },
+  "q": "Basel, Switzerland",
+  "place": "basel"
+ },
+ {
+  "id": "zurich",
+  "he": [
+   "ציריך"
+  ],
+  "en": [
+   "Zürich"
+  ],
+  "now": {
+   "he": "ציריך, שווייץ",
+   "en": "Zürich, Switzerland"
+  },
+  "q": "Zürich, Switzerland",
+  "ll": [
+   47.3744,
+   8.541
+  ]
+ },
+ {
+  "id": "geneva",
+  "he": [
+   "ז׳נבה"
+  ],
+  "en": [
+   "Geneva"
+  ],
+  "now": {
+   "he": "ז׳נבה, שווייץ",
+   "en": "Geneva, Switzerland"
+  },
+  "q": "Genève, Switzerland",
+  "ll": [
+   46.2018,
+   6.1466
+  ]
+ },
+ {
+  "id": "bern",
+  "he": [
+   "ברן"
+  ],
+  "en": [
+   "Bern"
+  ],
+  "now": {
+   "he": "ברן, שווייץ",
+   "en": "Bern, Switzerland"
+  },
+  "q": "Bern, Switzerland",
+  "ll": [
+   46.9485,
+   7.4522
+  ]
+ },
+ {
+  "id": "laizuvos",
+  "he": [
+   "רחוב לאיז׳ובוס"
+  ],
+  "en": [
+   "Laižuvos Street"
+  ],
+  "now": {
+   "he": "רחוב לאיז׳ובוס, מז׳ייקיאי, ליטא",
+   "en": "Laižuvos gatvė, Mažeikiai, Lithuania"
+  },
+  "q": "Laižuvos g., Mažeikiai, Lithuania",
+  "note": {
+   "he": "לא נבדק אם מספרי הבתים נשארו כמו ב־1933.",
+   "en": "Whether the house numbers are the same as in 1933 was not checked."
+  },
+  "street": "Laižuvos g.",
+  "city": "Mažeikiai, Lithuania",
+  "in": "mazeikiai"
+ },
+ {
+  "id": "mazeikiai",
+  "he": [
+   "מז׳ייקיאי"
+  ],
+  "en": [
+   "Mažeikiai"
+  ],
+  "now": {
+   "he": "מז׳ייקיאי (Mažeikiai), ליטא",
+   "en": "Mažeikiai, Lithuania"
+  },
+  "q": "Mažeikiai, Lithuania",
+  "place": "mazeikiai"
+ },
+ {
+  "id": "vieksniai",
+  "he": [
+   "ויקשניאי"
+  ],
+  "en": [
+   "Viekšniai"
+  ],
+  "now": {
+   "he": "ויקשניאי (Viekšniai), ליטא",
+   "en": "Viekšniai, Lithuania"
+  },
+  "q": "Viekšniai, Lithuania",
+  "ll": [
+   56.2357,
+   22.5126
+  ]
+ },
+ {
+  "id": "zagare",
+  "he": [
+   "ז׳אגארה"
+  ],
+  "en": [
+   "Žagarė"
+  ],
+  "now": {
+   "he": "ז׳אגארה (Žagarė), ליטא",
+   "en": "Žagarė, Lithuania"
+  },
+  "q": "Žagarė, Lithuania",
+  "ll": [
+   56.3584,
+   23.2551
+  ]
+ },
+ {
+  "id": "kupiskis",
+  "he": [
+   "קופישקיס"
+  ],
+  "en": [
+   "Kupiškis"
+  ],
+  "now": {
+   "he": "קופישקיס (Kupiškis), ליטא",
+   "en": "Kupiškis, Lithuania"
+  },
+  "q": "Kupiškis, Lithuania",
+  "ll": [
+   55.8389,
+   24.976
+  ]
+ },
+ {
+  "id": "luoke",
+  "he": [
+   "לוקניק",
+   "לוקה"
+  ],
+  "en": [
+   "Lukniki",
+   "Luokė"
+  ],
+  "now": {
+   "he": "לוקה (Luokė), ליטא",
+   "en": "Luokė, Lithuania"
+  },
+  "q": "Luokė, Lithuania",
+  "ll": [
+   55.8932,
+   22.5248
+  ]
+ },
+ {
+  "id": "plunge",
+  "he": [
+   "פלונגה"
+  ],
+  "en": [
+   "Plungė"
+  ],
+  "now": {
+   "he": "פלונגה (Plungė), ליטא",
+   "en": "Plungė, Lithuania"
+  },
+  "q": "Plungė, Lithuania",
+  "ll": [
+   55.9139,
+   21.8534
+  ]
+ },
+ {
+  "id": "kretinga",
+  "he": [
+   "קרטינגה"
+  ],
+  "en": [
+   "Kretinga"
+  ],
+  "now": {
+   "he": "קרטינגה (Kretinga), ליטא",
+   "en": "Kretinga, Lithuania"
+  },
+  "q": "Kretinga, Lithuania",
+  "ll": [
+   55.8901,
+   21.2424
+  ]
+ },
+ {
+  "id": "vilnius",
+  "he": [
+   "וילנה"
+  ],
+  "en": [
+   "Vilnius"
+  ],
+  "now": {
+   "he": "וילנה (Vilnius), ליטא",
+   "en": "Vilnius, Lithuania"
+  },
+  "q": "Vilnius, Lithuania",
+  "ll": [
+   54.687,
+   25.2829
+  ]
+ },
+ {
+  "id": "kaunas",
+  "he": [
+   "קובנה"
+  ],
+  "en": [
+   "Kaunas"
+  ],
+  "now": {
+   "he": "קובנה (Kaunas), ליטא",
+   "en": "Kaunas, Lithuania"
+  },
+  "q": "Kaunas, Lithuania",
+  "ll": [
+   54.8982,
+   23.9045
+  ]
+ },
+ {
+  "id": "michalcze",
+  "he": [
+   "מיכלצ׳ה"
+  ],
+  "en": [
+   "Michalcze",
+   "Mykhalche"
+  ],
+  "now": {
+   "he": "מיכלצ׳ה (Mykhalche), אוקראינה",
+   "en": "Mykhalche, Ukraine"
+  },
+  "q": "48.7814,25.5528",
+  "place": "michalcze"
+ },
+ {
+  "id": "kolomyia",
+  "he": [
+   "קולומיאה"
+  ],
+  "en": [
+   "Kolomyia",
+   "Kołomyja"
+  ],
+  "now": {
+   "he": "קולומיאה (Kolomyia), אוקראינה",
+   "en": "Kolomyia, Ukraine"
+  },
+  "q": "Коломия, Україна",
+  "place": "kolomyia"
+ },
+ {
+  "id": "horodenka",
+  "he": [
+   "הורודנקה"
+  ],
+  "en": [
+   "Horodenka"
+  ],
+  "now": {
+   "he": "הורודנקה (Horodenka), אוקראינה",
+   "en": "Horodenka, Ukraine"
+  },
+  "q": "Городенка, Івано-Франківська область, Україна",
+  "place": "horodenka"
+ },
+ {
+  "id": "siemakowce",
+  "he": [
+   "שמקובצה"
+  ],
+  "en": [
+   "Siemakowce",
+   "Semakivtsi"
+  ],
+  "now": {
+   "he": "סמקיבצי (Semakivtsi), אוקראינה",
+   "en": "Semakivtsi, Ukraine"
+  },
+  "q": "48.7610,25.5309",
+  "place": "siemakowce",
+  "note": {
+   "he": "יש באזור שני כפרים בשם הזה. הקישור מוביל לזה שליד הורודנקה.",
+   "en": "Two villages in the area have this name. The link leads to the one near Horodenka."
+  }
+ },
+ {
+  "id": "trembowla",
+  "he": [
+   "טרמבובלה"
+  ],
+  "en": [
+   "Trembowla",
+   "Terebovlia"
+  ],
+  "now": {
+   "he": "טרבובליה (Terebovlia), אוקראינה",
+   "en": "Terebovlia, Ukraine"
+  },
+  "q": "Теребовля, Україна",
+  "place": "trembowla"
+ },
+ {
+  "id": "boryczowka",
+  "he": [
+   "בוריצ׳ובקה",
+   "בריצ׳ובקה"
+  ],
+  "en": [
+   "Boryczówka",
+   "Boryczówce",
+   "Boroczówka",
+   "Boraczówce",
+   "Bryczowka",
+   "Borychivka"
+  ],
+  "now": {
+   "he": "בוריצ׳יבקה (Borychivka), אוקראינה",
+   "en": "Borychivka, Ukraine"
+  },
+  "q": "49.3317,25.7678",
+  "place": "boryczowka"
+ },
+ {
+  "id": "strusow",
+  "he": [
+   "סטרוסוב"
+  ],
+  "en": [
+   "Strusów"
+  ],
+  "now": {
+   "he": "סטרוסיב (Strusiv), אוקראינה",
+   "en": "Strusiv, Ukraine"
+  },
+  "q": "Струсів, Тернопільська область, Україна",
+  "ll": [
+   49.3424,
+   25.6201
+  ]
+ },
+ {
+  "id": "zaleszczyki",
+  "he": [
+   "זלשצ׳יקי"
+  ],
+  "en": [
+   "Zaleszczyki"
+  ],
+  "now": {
+   "he": "זלישצ׳יקי (Zalishchyky), אוקראינה",
+   "en": "Zalishchyky, Ukraine"
+  },
+  "q": "48.6536,25.7311",
+  "ll": [
+   48.6536,
+   25.7311
+  ]
+ },
+ {
+  "id": "holihrady",
+  "he": [
+   "אוליהראד"
+  ],
+  "en": [
+   "Olihrad",
+   "Holihrady"
+  ],
+  "now": {
+   "he": "כנראה הוליהראדי (Holihrady), אוקראינה",
+   "en": "Holihrady, Ukraine"
+  },
+  "q": "48.6986,25.8653",
+  "note": {
+   "he": "זיהוי סביר, לפי השם והמחוז.",
+   "en": "A probable identification, from the name and the district."
+  },
+  "ll": [
+   48.6986,
+   25.8653
+  ]
+ },
+ {
+  "id": "slone",
+  "he": [
+   "סלונה"
+  ],
+  "en": [
+   "Słone"
+  ],
+  "now": {
+   "he": "כנראה סולונה (Solone), אוקראינה",
+   "en": "Solone, Ukraine"
+  },
+  "q": "48.8256,25.6778",
+  "note": {
+   "he": "זיהוי סביר, לפי השם והאזור.",
+   "en": "A probable identification, from the name and the area."
+  },
+  "ll": [
+   48.8256,
+   25.6778
+  ]
+ },
+ {
+  "id": "czarnokonce",
+  "he": [
+   "צ׳רנוקונצה"
+  ],
+  "en": [
+   "Czarnokońce"
+  ],
+  "now": {
+   "he": "צ׳ורנוקינצי (Chornokintsi), אוקראינה",
+   "en": "Chornokintsi, Ukraine"
+  },
+  "q": "48.9712,26.0319",
+  "note": {
+   "he": "שני כפרים סמוכים, הגדול והקטן. הרישום לא אומר באיזה מהם מדובר.",
+   "en": "Two neighbouring villages, Velyki and Mali. The record does not say which one."
+  },
+  "ll": [
+   48.9712,
+   26.0319
+  ]
+ },
+ {
+  "id": "holowczynce",
+  "he": [
+   "הולובצ׳ינצה"
+  ],
+  "en": [
+   "Hołowczyńce",
+   "Hołowczyniec"
+  ],
+  "now": {
+   "he": "כנראה הולובצ׳ינצי (Holovchyntsi), אוקראינה",
+   "en": "Holovchyntsi, Ukraine"
+  },
+  "q": "48.8315,25.7307",
+  "note": {
+   "he": "זיהוי סביר, לפי השם והאזור.",
+   "en": "A probable identification, from the name and the area."
+  },
+  "ll": [
+   48.8315,
+   25.7307
+  ]
+ },
+ {
+  "id": "czernelica",
+  "he": [
+   "צ׳רנליצה"
+  ],
+  "en": [
+   "Czernelica"
+  ],
+  "now": {
+   "he": "צ׳רנליציה (Chernelytsia), אוקראינה",
+   "en": "Chernelytsia, Ukraine"
+  },
+  "q": "48.8129,25.4257",
+  "ll": [
+   48.8129,
+   25.4257
+  ]
+ },
+ {
+  "id": "stanislawow",
+  "he": [
+   "סטניסלבוב",
+   "סטניסלב",
+   "איוונו־פרנקיבסק"
+  ],
+  "en": [
+   "Stanisławów",
+   "Stanislav",
+   "Ivano-Frankivsk"
+  ],
+  "now": {
+   "he": "איוונו־פרנקיבסק (Ivano-Frankivsk), אוקראינה",
+   "en": "Ivano-Frankivsk, Ukraine"
+  },
+  "q": "Івано-Франківськ, Україна",
+  "ll": [
+   48.9224,
+   24.7103
+  ]
+ },
+ {
+  "id": "tarnopol",
+  "he": [
+   "טרנופול",
+   "טרנופיל"
+  ],
+  "en": [
+   "Tarnopol",
+   "Ternopil"
+  ],
+  "now": {
+   "he": "טרנופיל (Ternopil), אוקראינה",
+   "en": "Ternopil, Ukraine"
+  },
+  "q": "Тернопіль, Україна",
+  "ll": [
+   49.5558,
+   25.5924
+  ]
+ },
+ {
+  "id": "lviv",
+  "he": [
+   "לבוב"
+  ],
+  "en": [
+   "Lwów",
+   "Lviv",
+   "Lemberg"
+  ],
+  "now": {
+   "he": "לביב (Lviv), אוקראינה",
+   "en": "Lviv, Ukraine"
+  },
+  "q": "Львів, Україна",
+  "ll": [
+   49.842,
+   24.0316
+  ]
+ },
+ {
+  "id": "chernivtsi",
+  "he": [
+   "צ׳רנוביץ"
+  ],
+  "en": [
+   "Czernowitz",
+   "Chernivtsi"
+  ],
+  "now": {
+   "he": "צ׳רניבצי (Chernivtsi), אוקראינה",
+   "en": "Chernivtsi, Ukraine"
+  },
+  "q": "Чернівці, Україна",
+  "ll": [
+   48.2865,
+   25.9377
+  ]
+ },
+ {
+  "id": "storozhynets",
+  "he": [
+   "סטורוז׳ינץ",
+   "סטרוז׳ונץ"
+  ],
+  "en": [
+   "Storozynetz",
+   "Sterozonetz"
+  ],
+  "now": {
+   "he": "סטורוז׳ינץ (Storozhynets), אוקראינה",
+   "en": "Storozhynets, Ukraine"
+  },
+  "q": "Сторожинець, Україна",
+  "ll": [
+   48.1629,
+   25.7208
+  ]
+ },
+ {
+  "id": "dnipro",
+  "he": [
+   "דנייפרופטרובסק",
+   "דניפרו"
+  ],
+  "en": [
+   "Dnepropetrovsk",
+   "Dnipro"
+  ],
+  "now": {
+   "he": "דניפרו (Dnipro), אוקראינה",
+   "en": "Dnipro, Ukraine"
+  },
+  "q": "Дніпро, Україна",
+  "place": "dnipro",
+  "note": {
+   "he": "העיר נקראה דנייפרופטרובסק עד 2016.",
+   "en": "The city was called Dnipropetrovsk until 2016."
+  }
+ },
+ {
+  "id": "maglapos",
+  "he": [
+   "מגיאר לאפוש",
+   "טרגו לאפוש"
+  ],
+  "en": [
+   "Magyar Lápos",
+   "Magyarlápos",
+   "Târgu Lăpuș"
+  ],
+  "now": {
+   "he": "טרגו לאפוש (Târgu Lăpuș), רומניה",
+   "en": "Târgu Lăpuș, Romania"
+  },
+  "q": "Târgu Lăpuș, Romania",
+  "place": "maglapos"
+ },
+ {
+  "id": "baiamare",
+  "he": [
+   "באיה מארה"
+  ],
+  "en": [
+   "Baia Mare"
+  ],
+  "now": {
+   "he": "באיה מארה (Baia Mare), רומניה",
+   "en": "Baia Mare, Romania"
+  },
+  "q": "Baia Mare, Romania",
+  "ll": [
+   47.6566,
+   23.572
+  ]
+ },
+ {
+  "id": "radautz",
+  "he": [
+   "רדאוץ"
+  ],
+  "en": [
+   "Radautz"
+  ],
+  "now": {
+   "he": "רדאוץ (Rădăuți), רומניה",
+   "en": "Rădăuți, Romania"
+  },
+  "q": "Rădăuți, Romania",
+  "place": "radautz"
+ },
+ {
+  "id": "suceava",
+  "he": [
+   "סוצ׳אבה"
+  ],
+  "en": [
+   "Suceava"
+  ],
+  "now": {
+   "he": "סוצ׳אבה (Suceava), רומניה",
+   "en": "Suceava, Romania"
+  },
+  "q": "Suceava, Romania",
+  "ll": [
+   47.647,
+   26.2522
+  ]
+ },
+ {
+  "id": "siret",
+  "he": [
+   "סירט"
+  ],
+  "en": [
+   "Siret"
+  ],
+  "now": {
+   "he": "סירט (Siret), רומניה",
+   "en": "Siret, Romania"
+  },
+  "q": "Siret, Suceava, Romania",
+  "ll": [
+   47.9516,
+   26.0693
+  ]
+ },
+ {
+  "id": "humora",
+  "he": [
+   "גורה הומורה"
+  ],
+  "en": [
+   "Gura Humora"
+  ],
+  "now": {
+   "he": "גורה הומורולוי (Gura Humorului), רומניה",
+   "en": "Gura Humorului, Romania"
+  },
+  "q": "Gura Humorului, Romania",
+  "ll": [
+   47.5537,
+   25.889
+  ]
+ },
+ {
+  "id": "maramaros",
+  "he": [
+   "מרמרוש"
+  ],
+  "en": [
+   "Máramaros"
+  ],
+  "now": {
+   "he": "מרמורש, צפון רומניה, וחלקה הצפוני באוקראינה",
+   "en": "Maramureș in northern Romania; the northern part is in Ukraine"
+  },
+  "q": "Maramureș, Romania",
+  "area": true
+ },
+ {
+  "id": "tarnow",
+  "he": [
+   "טרנוב"
+  ],
+  "en": [
+   "Tarnów"
+  ],
+  "now": {
+   "he": "טרנוב (Tarnów), פולין",
+   "en": "Tarnów, Poland"
+  },
+  "q": "Tarnów, Poland",
+  "place": "tarnow"
+ },
+ {
+  "id": "przemysl",
+  "he": [
+   "פשמישל"
+  ],
+  "en": [
+   "Przemyśl"
+  ],
+  "now": {
+   "he": "פשמישל (Przemyśl), פולין",
+   "en": "Przemyśl, Poland"
+  },
+  "q": "Przemyśl, Poland",
+  "place": "przemysl"
+ },
+ {
+  "id": "zgorzelec",
+  "he": [
+   "זגוז׳לץ"
+  ],
+  "en": [
+   "Zgorzelec"
+  ],
+  "now": {
+   "he": "זגוז׳לץ (Zgorzelec), פולין",
+   "en": "Zgorzelec, Poland"
+  },
+  "q": "Zgorzelec, Poland",
+  "place": "zgorzelec"
+ },
+ {
+  "id": "auschwitz",
+  "he": [
+   "אושוויץ"
+  ],
+  "en": [
+   "Auschwitz"
+  ],
+  "now": {
+   "he": "אתר הזיכרון אושוויץ־בירקנאו, אושוויינצ׳ים (Oświęcim), פולין",
+   "en": "Oświęcim, Poland"
+  },
+  "q": "Auschwitz-Birkenau Memorial and Museum, Oświęcim, Poland",
+  "place": "auschwitz"
+ },
+ {
+  "id": "lesko",
+  "he": [
+   "לסקו"
+  ],
+  "en": [
+   "Lesko"
+  ],
+  "now": {
+   "he": "לסקו (Lesko), פולין",
+   "en": "Lesko, Poland"
+  },
+  "q": "Lesko, Poland",
+  "ll": [
+   49.4689,
+   22.3304
+  ]
+ },
+ {
+  "id": "krakow",
+  "he": [
+   "קרקוב"
+  ],
+  "en": [
+   "Kraków"
+  ],
+  "now": {
+   "he": "קרקוב (Kraków), פולין",
+   "en": "Kraków, Poland"
+  },
+  "q": "Kraków, Poland",
+  "ll": [
+   50.0619,
+   19.9369
+  ]
+ },
+ {
+  "id": "warsaw",
+  "he": [
+   "ורשה"
+  ],
+  "en": [
+   "Warsaw"
+  ],
+  "now": {
+   "he": "ורשה (Warszawa), פולין",
+   "en": "Warszawa, Poland"
+  },
+  "q": "Warszawa, Poland",
+  "ll": [
+   52.2334,
+   21.0711
+  ]
+ },
+ {
+  "id": "krasnoarmeysk",
+  "he": [
+   "קרסנוארמייסק"
+  ],
+  "en": [
+   "Krasnoarmeysk"
+  ],
+  "now": {
+   "he": "קרסנוארמייסק (Красноармейск), מחוז סרטוב, רוסיה",
+   "en": "Krasnoarmeysk, Saratov oblast, Russia"
+  },
+  "q": "Красноармейск, Саратовская область, Россия",
+  "place": "krasnoarmeysk"
+ },
+ {
+  "id": "saratov",
+  "he": [
+   "סרטוב"
+  ],
+  "en": [
+   "Saratov"
+  ],
+  "now": {
+   "he": "סרטוב, רוסיה",
+   "en": "Saratov, Russia"
+  },
+  "q": "Саратов, Россия",
+  "ll": [
+   51.53,
+   46.0347
+  ]
+ },
+ {
+  "id": "moscow",
+  "he": [
+   "מוסקבה"
+  ],
+  "en": [
+   "Moscow"
+  ],
+  "now": {
+   "he": "מוסקבה, רוסיה",
+   "en": "Moscow, Russia"
+  },
+  "q": "Москва, Россия",
+  "ll": [
+   55.7516,
+   37.6181
+  ]
+ },
+ {
+  "id": "kursk",
+  "he": [
+   "קורסק"
+  ],
+  "en": [
+   "Kursk"
+  ],
+  "now": {
+   "he": "קורסק, רוסיה",
+   "en": "Kursk, Russia"
+  },
+  "q": "Курск, Россия",
+  "ll": [
+   51.7309,
+   36.1923
+  ]
+ },
+ {
+  "id": "riga",
+  "he": [
+   "ריגה"
+  ],
+  "en": [
+   "Riga"
+  ],
+  "now": {
+   "he": "ריגה, לטביה",
+   "en": "Riga, Latvia"
+  },
+  "q": "Rīga, Latvia",
+  "ll": [
+   56.9494,
+   24.1052
+  ]
+ },
+ {
+  "id": "galicia",
+  "he": [
+   "גליציה"
+  ],
+  "en": [
+   "Galicia"
+  ],
+  "now": {
+   "he": "מערב אוקראינה ודרום־מזרח פולין",
+   "en": "Western Ukraine and south-eastern Poland"
+  },
+  "q": "Galicia, Eastern Europe",
+  "area": true
+ },
+ {
+  "id": "bohemia",
+  "he": [
+   "בוהמיה"
+  ],
+  "en": [
+   "Bohemia"
+  ],
+  "now": {
+   "he": "מערב צ׳כיה ומרכזה",
+   "en": "The western and central Czech Republic"
+  },
+  "q": "Bohemia, Czechia",
+  "area": true
+ },
+ {
+  "id": "bukovina",
+  "he": [
+   "בוקובינה"
+  ],
+  "en": [
+   "Bukovina",
+   "Bucovina"
+  ],
+  "now": {
+   "he": "צפונה באוקראינה, דרומה ברומניה",
+   "en": "The north is in Ukraine, the south in Romania"
+  },
+  "q": "Bukovina",
+  "area": true
+ },
+ {
+  "id": "transylvania",
+  "he": [
+   "טרנסילבניה"
+  ],
+  "en": [
+   "Transylvania"
+  ],
+  "now": {
+   "he": "מרכז רומניה",
+   "en": "Central Romania"
+  },
+  "q": "Transylvania, Romania",
+  "area": true
+ },
+ {
+  "id": "dniester",
+  "he": [
+   "הדנייסטר"
+  ],
+  "en": [
+   "Dniester"
+  ],
+  "now": {
+   "he": "נהר הדנייסטר, אוקראינה ומולדובה",
+   "en": "The river Dniester, Ukraine and Moldova"
+  },
+  "q": "Dniester River",
+  "area": true
+ },
+ {
+  "id": "volga",
+  "he": [
+   "הוולגה",
+   "וולגה"
+  ],
+  "en": [
+   "Volga"
+  ],
+  "now": {
+   "he": "נהר הוולגה, רוסיה",
+   "en": "The river Volga, Russia"
+  },
+  "q": "Volga River, Russia",
+  "area": true
+ },
+ {
+  "id": "ramatgan",
+  "he": [
+   "רמת גן"
+  ],
+  "en": [
+   "Ramat Gan"
+  ],
+  "now": {
+   "he": "רמת גן, ישראל",
+   "en": "Ramat Gan, Israel"
+  },
+  "q": "רמת גן, ישראל",
+  "place": "ramatgan"
+ },
+ {
+  "id": "netanya",
+  "he": [
+   "נתניה"
+  ],
+  "en": [
+   "Netanya"
+  ],
+  "now": {
+   "he": "נתניה, ישראל",
+   "en": "Netanya, Israel"
+  },
+  "q": "נתניה, ישראל",
+  "place": "netanya"
+ },
+ {
+  "id": "kfaryona",
+  "he": [
+   "כפר יונה"
+  ],
+  "en": [
+   "Kfar Yona"
+  ],
+  "now": {
+   "he": "כפר יונה, ישראל",
+   "en": "Kfar Yona, Israel"
+  },
+  "q": "כפר יונה, ישראל",
+  "place": "kfaryona"
+ },
+ {
+  "id": "rame",
+  "he": [
+   "ראמה"
+  ],
+  "en": [
+   "Rame"
+  ],
+  "now": {
+   "he": "ראמה, הגליל, ישראל",
+   "en": "Rameh, Galilee, Israel"
+  },
+  "q": "32.9380,35.3676",
+  "place": "rame"
+ },
+ {
+  "id": "sheba",
+  "he": [
+   "תל השומר",
+   "בית החולים שיבא"
+  ],
+  "en": [
+   "Tel Hashomer",
+   "Sheba hospital"
+  ],
+  "now": {
+   "he": "המרכז הרפואי שיבא, תל השומר, רמת גן, ישראל",
+   "en": "Sheba Medical Center, Tel Hashomer, Ramat Gan, Israel"
+  },
+  "q": "המרכז הרפואי שיבא, תל השומר, רמת גן, ישראל",
+  "in": "ramatgan"
+ },
+ {
+  "id": "givatherzl",
+  "he": [
+   "גבעת הרצל"
+  ],
+  "en": [
+   "Givat Herzl"
+  ],
+  "now": {
+   "he": "שכונת גבעת הרצל, נתניה, ישראל",
+   "en": "Givat Herzl, Netanya, Israel"
+  },
+  "q": "שכונת גבעת הרצל, נתניה, ישראל",
+  "in": "netanya"
+ },
+ {
+  "id": "nahalat",
+  "he": [
+   "בית העלמין נחלת יצחק",
+   "נחלת יצחק"
+  ],
+  "en": [
+   "Nahalat Yitzhak cemetery",
+   "Nahalat Yitzhak"
+  ],
+  "now": {
+   "he": "בית העלמין נחלת יצחק, תל אביב, ישראל",
+   "en": "Nahalat Yitzhak cemetery, Tel Aviv, Israel"
+  },
+  "q": "בית העלמין נחלת יצחק, תל אביב, ישראל",
+  "in": "telaviv"
+ },
+ {
+  "id": "kiryatekron",
+  "he": [
+   "קריית עקרון"
+  ],
+  "en": [
+   "Kiryat Ekron"
+  ],
+  "now": {
+   "he": "קריית עקרון, ישראל",
+   "en": "Kiryat Ekron, Israel"
+  },
+  "q": "קריית עקרון, ישראל",
+  "ll": [
+   31.8607,
+   34.8233
+  ]
+ },
+ {
+  "id": "mazkeret",
+  "he": [
+   "מזכרת בתיה",
+   "עקרון"
+  ],
+  "en": [
+   "Mazkeret Batya",
+   "Ekron"
+  ],
+  "now": {
+   "he": "מזכרת בתיה, ישראל",
+   "en": "Mazkeret Batya, Israel"
+  },
+  "q": "מזכרת בתיה, ישראל",
+  "note": {
+   "he": "המושבה נקראה תחילה עקרון. היא סמוכה לקריית עקרון של היום.",
+   "en": "The colony was first called Ekron. It is next to today’s Kiryat Ekron."
+  },
+  "ll": [
+   31.8514,
+   34.8411
+  ]
+ },
+ {
+  "id": "telaviv",
+  "he": [
+   "תל אביב"
+  ],
+  "en": [
+   "Tel Aviv"
+  ],
+  "now": {
+   "he": "תל אביב, ישראל",
+   "en": "Tel Aviv, Israel"
+  },
+  "q": "תל אביב, ישראל",
+  "ll": [
+   32.0853,
+   34.7818
+  ]
+ },
+ {
+  "id": "jerusalem",
+  "he": [
+   "ירושלים"
+  ],
+  "en": [
+   "Jerusalem"
+  ],
+  "now": {
+   "he": "ירושלים, ישראל",
+   "en": "Jerusalem, Israel"
+  },
+  "q": "ירושלים, ישראל",
+  "ll": [
+   31.7788,
+   35.2258
+  ]
+ },
+ {
+  "id": "haifa",
+  "he": [
+   "חיפה"
+  ],
+  "en": [
+   "Haifa"
+  ],
+  "now": {
+   "he": "חיפה, ישראל",
+   "en": "Haifa, Israel"
+  },
+  "q": "חיפה, ישראל",
+  "ll": [
+   32.8191,
+   34.9984
+  ]
+ },
+ {
+  "id": "tiberias",
+  "he": [
+   "טבריה"
+  ],
+  "en": [
+   "Tiberias"
+  ],
+  "now": {
+   "he": "טבריה, ישראל",
+   "en": "Tiberias, Israel"
+  },
+  "q": "טבריה, ישראל",
+  "ll": [
+   32.7939,
+   35.5329
+  ]
+ },
+ {
+  "id": "safed",
+  "he": [
+   "צפת"
+  ],
+  "en": [
+   "Safed",
+   "Safad"
+  ],
+  "now": {
+   "he": "צפת, ישראל",
+   "en": "Safed, Israel"
+  },
+  "q": "צפת, ישראל",
+  "ll": [
+   32.9646,
+   35.5025
+  ]
+ },
+ {
+  "id": "acre",
+  "he": [
+   "עכו"
+  ],
+  "en": [
+   "Acre"
+  ],
+  "now": {
+   "he": "עכו, ישראל",
+   "en": "Acre, Israel"
+  },
+  "q": "עכו, ישראל",
+  "ll": [
+   32.9282,
+   35.0756
+  ]
+ },
+ {
+  "id": "lod",
+  "he": [
+   "לוד"
+  ],
+  "en": [
+   "Lod"
+  ],
+  "now": {
+   "he": "לוד, ישראל",
+   "en": "Lod, Israel"
+  },
+  "q": "לוד, ישראל",
+  "ll": [
+   31.9489,
+   34.8885
+  ]
+ },
+ {
+  "id": "sf",
+  "he": [
+   "סן פרנסיסקו"
+  ],
+  "en": [
+   "San Francisco"
+  ],
+  "now": {
+   "he": "סן פרנסיסקו, קליפורניה, ארצות הברית",
+   "en": "San Francisco, California, United States"
+  },
+  "q": "San Francisco, CA",
+  "place": "sf"
+ },
+ {
+  "id": "fillmore",
+  "he": [
+   "רחוב פילמור"
+  ],
+  "en": [
+   "Fillmore Street"
+  ],
+  "now": {
+   "he": "Fillmore Street, סן פרנסיסקו, ארצות הברית",
+   "en": "Fillmore Street, San Francisco, United States"
+  },
+  "q": "Fillmore Street, San Francisco, CA",
+  "street": "Fillmore Street",
+  "city": "San Francisco, CA",
+  "in": "sf"
+ },
+ {
+  "id": "stpaul",
+  "he": [
+   "סנט פול"
+  ],
+  "en": [
+   "Saint Paul"
+  ],
+  "now": {
+   "he": "סנט פול, מינסוטה, ארצות הברית",
+   "en": "Saint Paul, Minnesota, United States"
+  },
+  "q": "Saint Paul, MN",
+  "ll": [
+   44.9497,
+   -93.0931
+  ]
+ },
+ {
+  "id": "minnesota",
+  "he": [
+   "מינסוטה"
+  ],
+  "en": [
+   "Minnesota"
+  ],
+  "now": {
+   "he": "מינסוטה, ארצות הברית",
+   "en": "Minnesota, United States"
+  },
+  "q": "Minnesota, USA",
+  "area": true
+ }
+]

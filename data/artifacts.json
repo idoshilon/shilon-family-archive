@@ -1,0 +1,2511 @@
+[
+ {
+  "id": "postcard-schulman",
+  "title": "To our dear friend Bluma",
+  "date": "29 Feb or Nov, 1913 or 1918",
+  "year": 1918,
+  "kind": "Photograph, reverse",
+  "ref": "Family papers. Back of a photo postcard, front not photographed",
+  "people": [
+   "binyamin",
+   "rivka"
+  ],
+  "branch": "schulman",
+  "summary": "The back of a photograph that Binyamin and Rivka Schulman gave a friend. It is the only thing in the archive in what may be their own hand. A later note in German says the front shows 'Mother with Bela and Nechama'.",
+  "facts": [
+   "Couple named together: Binyamin and Rivka Schulman",
+   "Written in Russian with pre-reform spelling",
+   "Date hard to read: month 2 or 11, year 1913 or 1918",
+   "Bela and Nechama may be Aharon's sisters: a lead, not a fact"
+  ],
+  "lang": "Russian, German",
+  "text": "На память дорогому другу Блюмѣ ⟨Рабиновой?⟩ отъ Беньямина и Ривекки Шульманъ. 29/⟨II?⟩ 191⟨8?⟩.\n\nMutter m. Bela u. Nechama",
+  "translation": "In memory, to our dear friend Bluma ⟨Rabinova?⟩ from Binyamin and Rivekka Schulman. 29/⟨2 or 11?⟩ 191⟨8?⟩.\n\nMother with Bela and Nechama",
+  "related": [
+   "marriage-1941",
+   "testimony-pesia"
+  ]
+ },
+ {
+  "id": "krankenkasse-cover",
+  "title": "A clerk's insurance booklet",
+  "date": "Mar 1938",
+  "year": 1938,
+  "kind": "Insurance booklet",
+  "ref": "Family papers. Angestelltenkrankenkasse für Handel, Verkehr und öffentlichen Dienst, Vienna. Image 1 of 3",
+  "people": [
+   "oskar"
+  ],
+  "place": "vienna",
+  "branch": "choment",
+  "summary": "The green cover of Oskar's health-insurance booklet, issued in Vienna in the month Austria was annexed.",
+  "facts": [
+   "Issued by the employees' health fund for trade, transport and public service"
+  ],
+  "lang": "German",
+  "text": "Mitgliedsausweis",
+  "translation": "Membership card",
+  "related": [
+   "krankenkasse-card",
+   "krankenkasse-family"
+  ]
+ },
+ {
+  "id": "krankenkasse-card",
+  "title": "A new job, four days after the Anschluss",
+  "date": "16 Mar 1938",
+  "year": 1938,
+  "kind": "Insurance booklet",
+  "ref": "Family papers. Angestelltenkrankenkasse membership card. Image 2 of 3",
+  "people": [
+   "oskar"
+  ],
+  "place": "vienna",
+  "branch": "choment",
+  "summary": "Oskar Choment was registered as an employee of the clothing firm H. Hahn from 16 March 1938. German troops had crossed the border on the 12th. The stamps inside stop after June.",
+  "facts": [
+   "Born 18 May 1897",
+   "Home: Vienna VII, Westbahnstrasse 41",
+   "Employer: H. Hahn ('Kleiderhahn'), Vienna 14, Sparkasseplatz 6",
+   "Corrects the family document, which places them in Leopoldstadt"
+  ],
+  "lang": "German",
+  "text": "Versicherte(r): Choment Oskar, VII. Westbahnstrasse 41, geb. 18.V.1897. Ist ab 16.III.1938 … Dienstgeber: H. Hahn (Kleiderhahn), Wien 14., Sparkasseplatz 6",
+  "translation": "Insured: Oskar Choment, 7th district, Westbahnstrasse 41, born 18 May 1897. As of 16 March 1938 … Employer: H. Hahn (Kleiderhahn), Vienna 14, Sparkasseplatz 6",
+  "related": [
+   "krankenkasse-family",
+   "family-note"
+  ]
+ },
+ {
+  "id": "krankenkasse-family",
+  "title": "Wife and two girls",
+  "date": "1938",
+  "year": 1938,
+  "kind": "Insurance booklet",
+  "ref": "Family papers. Family insert of the same booklet. Image 3 of 3",
+  "people": [
+   "oskar",
+   "martha",
+   "alisa",
+   "renee"
+  ],
+  "place": "vienna",
+  "branch": "choment",
+  "summary": "The insert lists the relatives covered by Oskar's insurance. It ties the family together in one document made at the time.",
+  "facts": [
+   "Wife Martha, born 2.6.02",
+   "Child Alice, born 30.9.22",
+   "Child Renée (birth date withheld)"
+  ],
+  "lang": "German",
+  "text": "Gattin: Martha 2.6.02. Kind: Alice 30.9.22. ″ Renée [withheld]",
+  "translation": "Wife: Martha, 2 June 1902. Child: Alice, 30 September 1922. Child: Renée [withheld]",
+  "related": [
+   "krankenkasse-card",
+   "cm1-lebenslauf"
+  ]
+ },
+ {
+  "id": "pass-feinleib",
+  "title": "Bernard Feinleib's road pass",
+  "date": "May 1939",
+  "year": 1939,
+  "kind": "Travel pass",
+  "ref": "Family papers. Defence Regulations 1939, temporary road/rail pass, Forces in Palestine. Image 1 of 2",
+  "people": [],
+  "branch": "root",
+  "summary": "A British military travel pass made out to a Bernard Feinleib of Jerusalem. Nothing in the papers explains who he was or why the family kept it.",
+  "facts": [
+   "Holder: Bernard Feinleib (signs 'B. Fainleib')",
+   "Address: Jerusalem",
+   "Relationship to the family: unknown"
+  ],
+  "lang": "English",
+  "text": "Holder: Bernard Feinleib. Address: Jerusalem",
+  "related": [
+   "pass-feinleib-route"
+  ]
+ },
+ {
+  "id": "pass-feinleib-route",
+  "title": "Safad to Jerusalem",
+  "date": "28 May 1939",
+  "year": 1939,
+  "kind": "Travel pass",
+  "ref": "Family papers. Inside of the same pass. Image 2 of 2",
+  "people": [],
+  "branch": "root",
+  "summary": "The pass allowed one journey from Safad to Jerusalem by way of Tiberias, Haifa and Tel Aviv, stamped by the 1st Battalion, the Welch Regiment.",
+  "facts": [
+   "Issued 27 May 1939, valid 28 to 30 May"
+  ],
+  "lang": "English",
+  "text": "Starting point: Safad. Destination: Jerusalem. Route: via Tiberias, Haifa, Tel Aviv. Valid from 28/5/39 to 30/5/39. B. Fainleib",
+  "related": [
+   "pass-feinleib"
+  ]
+ },
+ {
+  "id": "marriage-1941",
+  "title": "A wedding in Ramat Gan",
+  "date": "5 Jul 1941",
+  "year": 1941,
+  "kind": "Marriage certificate",
+  "ref": "Family papers. Mandate Palestine certificate of marriage, Lod district (photocopy)",
+  "people": [
+   "aharon",
+   "alisa",
+   "binyamin",
+   "rivka",
+   "oskar",
+   "martha"
+  ],
+  "place": "ramatgan",
+  "branch": "schulman",
+  "summary": "Aharon Schulman married Alisa Choment in Ramat Gan. Under his parents the rabbi wrote that both had died. Under hers he wrote Basel, Switzerland.",
+  "facts": [
+   "Groom: Aharon Schulman, 24, labourer, Ramat Gan",
+   "Bride: Alisa Choment, 19, labourer, Shekhunat ⟨Gefen?⟩",
+   "His parents: Binyamin ⟨Naftali?⟩ and Rivka Schulman, deceased",
+   "Her parents: Oskar, a clerk, and Martha Choment of Basel",
+   "Four witnesses, among them ⟨Alfons?⟩ and Raphael, surnames unclear"
+  ],
+  "lang": "Hebrew, English",
+  "text": "הבעל: אהרן שולמן, 24, פועל, אשכנזית, רמת גן. ⟨בנימין נפתלי?⟩ רבקה שולמן, נפטרו.\nהאשה: עליזה חומנט, 19, פועלת, אשכנזית, שכונת ⟨גפן?⟩. אוסקר ומרתה חומנט, פקיד, בזל שווייצריה.",
+  "translation": "Husband: Aharon Schulman, 24, labourer, Ashkenazi, Ramat Gan. ⟨Binyamin Naftali?⟩, Rivka Schulman, deceased.\nWife: Alisa Choment, 19, labourer, Ashkenazi, Shekhunat ⟨Gefen?⟩. Oskar and Martha Choment, clerk, Basel, Switzerland.",
+  "related": [
+   "aharon-death",
+   "alisa-death"
+  ]
+ },
+ {
+  "id": "award-sheet",
+  "title": "About 150 wounded",
+  "date": "1945–46",
+  "year": 1946,
+  "kind": "Award file",
+  "ref": "Pamyat Naroda (Russian Ministry of Defence archive, TsAMO), award file for Z. M. Zilberman; excerpt saved by the family",
+  "people": [
+   "dina"
+  ],
+  "branch": "zilberman",
+  "summary": "The page that explains Dina's medal. It credits her with getting about 150 wounded soldiers to the medical battalion in one battle, and adds honestly that this is by her own account.",
+  "facts": [
+   "Medical orderly, 139th reserve anti-aircraft artillery regiment, 4 Aug 1943 to 3 Jan 1945",
+   "Concussed on 3 January 1945 and ruled unfit; invalid, 3rd group",
+   "Afterwards: orderly at the sanitary station in Kolomyia",
+   "The file says '4th Belorussian Front', which did not exist, so the unit needs checking"
+  ],
+  "lang": "Russian",
+  "text": "Будучи красноармейцем санинструктором 139 зап. зенит. арт. полка 2 армии 4 Белорусского фронта с 4.8.1943 года по 3.1.1945 года Зильберман Зинаида Марковна при прорыве фронта под гор. ⟨Родов-Мариамполь?⟩ 3.1.1945 года в бою подобрала и направила в санбатальон раненых около 150 чел. бойцов /со слов/. В это время была контужена … негодна с исключением с учета с переосвидетельствованием через 6 месяцев. Инвалид 3 группы. В настоящее время работает в Коломийском Райисполкоме санинструктором санитарной станции, с работой справляется.",
+  "translation": "As a Red Army private, medical orderly of the 139th reserve anti-aircraft artillery regiment, 2nd Army, 4th Belorussian Front, from 4 Aug 1943 to 3 Jan 1945, Zinaida Markovna Zilberman, during the breakthrough near ⟨Rodov-Mariampol?⟩ on 3 Jan 1945, picked up in battle and sent to the medical battalion about 150 wounded soldiers /by her own account/. At this time she was concussed … unfit, struck off the register, re-examination in 6 months. Invalid of the 3rd group. Now works for the Kolomyia district executive as orderly of the sanitary station, and copes with the work.",
+  "related": [
+   "award-list",
+   "award-index",
+   "hospital-index",
+   "war-invalid-card"
+  ]
+ },
+ {
+  "id": "award-list",
+  "title": "Number 138",
+  "date": "6 Aug 1946",
+  "year": 1946,
+  "kind": "Award decree",
+  "ref": "Pamyat Naroda, decree of the Presidium of the Supreme Soviet no. 204/63, p. 45 (as saved by the family)",
+  "people": [
+   "dina"
+  ],
+  "branch": "zilberman",
+  "summary": "The decree lists the soldiers awarded the medal For Military Merit. Dina is line 138, the only woman's name on the page.",
+  "facts": [
+   "Line 138: Private Zinaida Markovna Zilberman"
+  ],
+  "lang": "Russian",
+  "text": "138 Красноармейца ЗИЛЬБЕРМАН Зинаиду Марковну",
+  "translation": "138. Red Army private Zinaida Markovna ZILBERMAN",
+  "related": [
+   "award-sheet",
+   "award-index"
+  ]
+ },
+ {
+  "id": "award-index",
+  "title": "Medal For Military Merit",
+  "date": "6 Aug 1946",
+  "year": 1946,
+  "kind": "Database entry",
+  "ref": "Pamyat Naroda, machine-translated index page (as saved by the family)",
+  "people": [
+   "dina"
+  ],
+  "place": "dnipro",
+  "branch": "zilberman",
+  "summary": "The website's index of the same award. It is a guide to the decree, not a separate source.",
+  "facts": [
+   "Born 1924",
+   "Entered service 3 October 1941",
+   "Called up by the Leninsky office, Dnepropetrovsk"
+  ],
+  "lang": "English",
+  "related": [
+   "award-list"
+  ]
+ },
+ {
+  "id": "hospital-index",
+  "title": "Discharged from hospital",
+  "date": "14 Jan 1945",
+  "year": 1945,
+  "kind": "Database entry",
+  "ref": "Pamyat Naroda, certificates of illness, index (as saved by the family)",
+  "people": [
+   "dina"
+  ],
+  "branch": "zilberman",
+  "summary": "An index card for a medical certificate. The date falls eleven days after the battle in which she was concussed.",
+  "facts": [
+   "Left the hospital 14 January 1945",
+   "Called up 1941 in Dnepropetrovsk",
+   "Last unit 26162, military hospital 24724",
+   "The certificate itself is in the military-medical branch of the Russian Defence Ministry archive (TsAMO). The website shows no scan"
+  ],
+  "lang": "English",
+  "related": [
+   "award-sheet"
+  ],
+  "url": "https://pamyat-naroda.ru/heroes/kld-card_bolezn108981135/"
+ },
+ {
+  "id": "travel-permit-1949",
+  "title": "Destination Palestine, fee: none",
+  "date": "24 Feb 1949",
+  "year": 1949,
+  "kind": "Police letter",
+  "ref": "International Tracing Service, CM/1 file of Martha Choment. Police Division, Bern",
+  "people": [
+   "martha",
+   "renee"
+  ],
+  "place": "basel",
+  "branch": "choment",
+  "summary": "The Swiss police division sends Basel the travel papers for Martha and her daughter. The return guarantee runs three months.",
+  "facts": [
+   "Living at Spalenberg 62, Basel",
+   "Purpose: emigration to Palestine"
+  ],
+  "lang": "German",
+  "text": "Reiseziel: Auswanderung nach Palästina. Gebühr: Gratis",
+  "translation": "Destination: emigration to Palestine. Fee: free of charge",
+  "related": [
+   "cm1-p1",
+   "vsjf-letter"
+  ]
+ },
+ {
+  "id": "its-cover",
+  "title": "The refugee file",
+  "date": "1949",
+  "year": 1949,
+  "kind": "File cover",
+  "ref": "International Tracing Service, CM/1 file of Martha Choment, Switzerland. Cover",
+  "people": [
+   "martha",
+   "renee"
+  ],
+  "place": "basel",
+  "branch": "choment",
+  "summary": "The cover of the file that settles Martha's maiden name.",
+  "facts": [
+   "Choment, née Weil, Martha, born 2.6.02 in Vienna"
+  ],
+  "lang": "German",
+  "text": "CHOMENT geb. WEIL Martha. 2.6.02 Wien",
+  "translation": "CHOMENT née WEIL, Martha. 2 June 1902, Vienna",
+  "related": [
+   "cm1-lebenslauf"
+  ]
+ },
+ {
+  "id": "cm1-p1",
+  "title": "Request for assistance",
+  "date": "24 Feb 1949",
+  "year": 1949,
+  "kind": "Refugee application",
+  "ref": "International Tracing Service, CM/1 file of Martha Choment, p. I",
+  "people": [
+   "martha",
+   "renee"
+  ],
+  "place": "basel",
+  "branch": "choment",
+  "summary": "Martha's application to the International Refugee Organization. Where it asks for nationality, she is stateless.",
+  "facts": [
+   "Widow, Jewish, stateless",
+   "Vienna until 1938, Basel 1938 to 1949"
+  ],
+  "lang": "French, German",
+  "text": "Staatsangehörigkeit: staatenlos",
+  "translation": "Nationality: stateless",
+  "related": [
+   "cm1-p2-3",
+   "cm1-p4"
+  ]
+ },
+ {
+  "id": "cm1-p2-3",
+  "title": "Housewife, mender, housewife",
+  "date": "1949",
+  "year": 1949,
+  "kind": "Refugee application",
+  "ref": "International Tracing Service, CM/1 file of Martha Choment, pp. II–III",
+  "people": [
+   "martha",
+   "alisa",
+   "renee"
+  ],
+  "place": "basel",
+  "branch": "choment",
+  "summary": "Work, school, languages and relatives. She mended clothes for the Jewish refugee aid at eight francs a day. Her one listed relative is her elder daughter in Ramat Gan.",
+  "facts": [
+   "Mender for the Jewish refugee aid in Basel, early 1940s to 1945",
+   "School in Vienna 1908 to 1915",
+   "Daughter: Alice Grünberger, Ramat Gan, Haus Schapira",
+   "84 months of support"
+  ],
+  "lang": "German",
+  "text": "Grünberger Alice, Tochter, Ramat Gan, Haus Schapira (Israel)",
+  "translation": "Alice Grünberger, daughter, Ramat Gan, Shapira House (Israel)",
+  "related": [
+   "cm1-p1"
+  ]
+ },
+ {
+  "id": "cm1-p4",
+  "title": "Martha's signature",
+  "date": "24 Mar 1949",
+  "year": 1949,
+  "kind": "Refugee application",
+  "ref": "International Tracing Service, CM/1 file of Martha Choment, p. IV",
+  "people": [
+   "martha"
+  ],
+  "place": "basel",
+  "branch": "choment",
+  "summary": "The last page of the form, with her address and her signature.",
+  "facts": [
+   "Spalenberg 62, Basel"
+  ],
+  "lang": "German",
+  "text": "Martha Choment",
+  "related": [
+   "cm1-p1"
+  ]
+ },
+ {
+  "id": "cm1-lebenslauf",
+  "title": "A life in fifteen lines",
+  "date": "1949",
+  "year": 1949,
+  "kind": "Statement",
+  "ref": "International Tracing Service, CM/1 file of Martha Choment, Lebenslauf",
+  "people": [
+   "martha",
+   "gustav",
+   "olga",
+   "oskar",
+   "alisa",
+   "renee"
+  ],
+  "place": "basel",
+  "branch": "weil",
+  "summary": "Martha's own account of her life. It names her parents, Gustav Weil and Olga Hermann, and takes the family back one generation further than the family document did.",
+  "facts": [
+   "Father Gustav Weil, died 1913",
+   "Mother Olga Hermann",
+   "Fur shop with her mother, 1915 to 1922",
+   "Husband died during the emigration"
+  ],
+  "lang": "German",
+  "text": "Ich wurde am 2.6.1902 in Wien geboren, als Tochter des Gustav Weil und der Olga Hermann. Ich bin in Wien aufgewachsen und besuchte dort die Schulen bis 1915. Da mein Vater 1913 gestorben ist, führte ich von 1915 bis zu meiner Heirat 1922 mit meiner Mutter ein Pelzgeschäft. Bis zum Jahre 1938 lebte ich mit meinem Mann in Wien. … 1938 ging ich mit meinem Mann und meiner jüngeren Tochter in die Schweiz in die Emigration. Mein[e] ältere Tochter ging 1938 von Wien nach Israel. Während der Emigration ist mein Mann gestorben und jetzt stehe ich vor der Ausreise nach Israel. …",
+  "translation": "I was born on 2 June 1902 in Vienna, the daughter of Gustav Weil and Olga Hermann. I grew up in Vienna and went to school there until 1915. As my father died in 1913, I ran a fur shop with my mother from 1915 until my marriage in 1922. Until 1938 I lived with my husband in Vienna. … In 1938 I went into emigration in Switzerland with my husband and my younger daughter. My elder daughter went from Vienna to Israel in 1938. During the emigration my husband died, and now I am about to leave for Israel. …",
+  "related": [
+   "cm1-eligibility",
+   "martha-death",
+   "its-cover"
+  ]
+ },
+ {
+  "id": "cm1-eligibility",
+  "title": "'I do not want to return'",
+  "date": "7 Apr 1949",
+  "year": 1949,
+  "kind": "Statement and decision",
+  "ref": "International Tracing Service, CM/1 file of Martha Choment, eligibility sheet",
+  "people": [
+   "martha",
+   "renee"
+  ],
+  "place": "basel",
+  "branch": "weil",
+  "summary": "Asked why she would not go back to Austria, Martha gave one reason. The officer's note below reads: eligible.",
+  "facts": [
+   "Reason for leaving: persecution of the Jews",
+   "Whole family deported",
+   "Found eligible 7 April 1949"
+  ],
+  "lang": "German, French",
+  "text": "Ich will nicht nach Oesterreich zurückkehren, da meine ganze Familie deportiert wurde. Ich werde mit meiner jüngeren Tochter zusammen nach Israel auswandern, um dort mit der Familie meiner älteren Tochter zusammen zu leben.",
+  "translation": "I do not want to return to Austria, because my whole family was deported. I will emigrate to Israel together with my younger daughter, to live there with the family of my elder daughter.",
+  "related": [
+   "cm1-lebenslauf",
+   "iro-decision"
+  ]
+ },
+ {
+  "id": "vsjf-letter",
+  "title": "As soon as possible",
+  "date": "29 Mar 1949",
+  "year": 1949,
+  "kind": "Letter",
+  "ref": "International Tracing Service, CM/1 file of Martha Choment. VSJF and HIAS, Zürich",
+  "people": [
+   "martha",
+   "renee"
+  ],
+  "place": "basel",
+  "branch": "choment",
+  "summary": "The Swiss Jewish refugee agency forwards Martha's application to Geneva. She wants to leave as soon as possible.",
+  "facts": [
+   "Names her again as Choment, née Weil"
+  ],
+  "lang": "German",
+  "text": "… welche raschmöglichst nach ISRAEL auswandern wollen.",
+  "translation": "… who wish to emigrate to ISRAEL as soon as possible.",
+  "related": [
+   "iro-decision"
+  ]
+ },
+ {
+  "id": "iro-decision",
+  "title": "Under the mandate",
+  "date": "7 Apr 1949",
+  "year": 1949,
+  "kind": "Letter",
+  "ref": "International Tracing Service, CM/1 file of Martha Choment. IRO delegation, Switzerland",
+  "people": [
+   "martha",
+   "renee"
+  ],
+  "place": "basel",
+  "branch": "choment",
+  "summary": "Geneva answers within nine days: mother and daughter are recognised as refugees.",
+  "facts": [
+   "Recognised 7 April 1949"
+  ],
+  "lang": "French",
+  "text": "… sont considérées comme réfugiées tombant sous le mandat de l'O.I.R.",
+  "translation": "… are considered refugees falling under the mandate of the I.R.O.",
+  "related": [
+   "cm1-eligibility"
+  ]
+ },
+ {
+  "id": "mark-birth",
+  "title": "A birth recorded forty-two years late",
+  "date": "25 Mar 1950",
+  "year": 1950,
+  "kind": "Birth certificate, restored",
+  "ref": "Family papers. Registry office of Krasnoarmeysk, Saratov province; entry 96 of 25 March 1950",
+  "people": [
+   "mordechai",
+   "josef-g",
+   "frima",
+   "moses-g",
+   "david-f"
+  ],
+  "place": "krasnoarmeysk",
+  "branch": "gazelnus",
+  "summary": "A replacement certificate from a registry on the Volga, some fourteen hundred kilometres from where Mark was born. Its patronymics give the names of two grandfathers, and the 1916 register confirms both.",
+  "facts": [
+   "Born 16 December 1908 in the village of Michalcze",
+   "Father Iosif Moiseevich Gazelnus",
+   "Mother Frima Davidovna Gazelnus",
+   "Marked 'entry restored'",
+   "District reads ⟨Chernovitsky?⟩, probably Chernelitsky, the district of Czernelica"
+  ],
+  "lang": "Russian",
+  "text": "„Запись восст.“ Газельнус Марк Иосифович, родился 16/XII-08 г. Отец: Газельнус Иосиф Моисеевич, еврей. Мать: Газельнус Фрима Давыдовна, еврейка. Место рождения: селение Михальче, ⟨Черновицкий?⟩ район, Станиславская область. Место регистрации: Красноармейск, ЗАГС, Саратовской обл. 25 марта 1950.",
+  "translation": "'Entry restored.' Gazelnus, Mark Iosifovich, born 16 Dec 1908. Father: Gazelnus, Iosif Moiseevich, Jew. Mother: Gazelnus, Frima Davidovna, Jewess. Place of birth: village of Michalcze, ⟨Chernovitsky?⟩ district, Stanislav province. Registered at Krasnoarmeysk, Saratov province, 25 March 1950.",
+  "related": [
+   "mark-work",
+   "name-change-1959"
+  ]
+ },
+ {
+  "id": "dina-birth",
+  "title": "Dina's restored birth certificate",
+  "date": "11 Jul 1953",
+  "year": 1953,
+  "kind": "Birth certificate, restored",
+  "ref": "Family papers. City registry office, Kolomyia, entry of 11 July 1953",
+  "people": [
+   "dina",
+   "mark-z",
+   "golda",
+   "moses-z",
+   "david-r"
+  ],
+  "place": "kolomyia",
+  "branch": "zilberman",
+  "summary": "Issued in Kolomyia when Dina was twenty-eight. Like her husband's, it was rebuilt from testimony. The stamp reads: restored.",
+  "facts": [
+   "Born 19 December 1924 in Kolomyia",
+   "Father Mark Moiseevich Zilberman",
+   "Mother Golda Davidovna Zilberman"
+  ],
+  "lang": "Russian, Ukrainian",
+  "text": "Зильберман Зинаида Марковна, 19 декабря … тысяча девятьсот двадцать четвертого года. Коломыя. Отец: Зильберман ⟨Марк?⟩ Моисеевич, еврей. Мать: Зильберман Голда Давидовна, еврейка. ВОССТАНОВЛЕНА",
+  "translation": "Zilberman, Zinaida Markovna, 19 December nineteen twenty-four. Kolomyia. Father: Zilberman, ⟨Mark?⟩ Moiseevich, Jew. Mother: Zilberman, Golda Davidovna, Jewess. RESTORED",
+  "related": [
+   "dina-id",
+   "repatriation-1957"
+  ]
+ },
+ {
+  "id": "mark-work",
+  "title": "Loader and night watchman",
+  "date": "1950–57",
+  "year": 1957,
+  "kind": "Archive certificate",
+  "ref": "Family papers. Certificate of the Ivano-Frankivsk regional state archive (upper part visible)",
+  "people": [
+   "mordechai"
+  ],
+  "place": "kolomyia",
+  "branch": "gazelnus",
+  "summary": "An archive certified Mark's working years in Kolomyia. He carried goods at the central depot and guarded the premises at night.",
+  "facts": [
+   "Kolomyia city trade organisation",
+   "25 May 1950 to 19 June 1957"
+  ],
+  "lang": "Russian",
+  "text": "… гр-н Газельнус Марк Йосифович работал в Коломыйском горторге с 25 мая 1950 года по 19 июня 1957 года грузчиком центральной базы и ночным сторожем хозяйственной части горторга.",
+  "translation": "… citizen Gazelnus, Mark Iosifovich, worked in the Kolomyia city trade organisation from 25 May 1950 to 19 June 1957 as a loader at the central depot and night watchman of its maintenance section.",
+  "related": [
+   "mark-birth",
+   "repatriation-1957"
+  ]
+ },
+ {
+  "id": "repatriation-1957",
+  "title": "The way out",
+  "date": "8 Jul 1957",
+  "year": 1957,
+  "kind": "Repatriation card",
+  "ref": "Family papers. Polish People's Republic, repatriation point at ⟨Przemyśl?⟩",
+  "people": [
+   "dina",
+   "mark-z"
+  ],
+  "place": "przemysl",
+  "branch": "zilberman",
+  "summary": "Nineteen days after her husband's last shift in Kolomyia, Dina was processed at the Polish border with one of her daughters and sent on to Zgorzelec. The card spells the surname the Polish way: Hazelnus.",
+  "facts": [
+   "Zenaida Hazelnus, daughter of Marek",
+   "Born 15 June 1924 in Kolomyia",
+   "Sent to the repatriation point at Zgorzelec"
+  ],
+  "lang": "Polish",
+  "text": "Ob. Hazelnus Zenaida c. Marek, 15 czerwca 1924, Kołomyja … wraz z 1 nieletnim(i) dzieckiem: Hazelnus Golda, córka [withheld] … Obecnie udaje się do P. Rep. Zgorzelec",
+  "translation": "Citizen Hazelnus, Zenaida, daughter of Marek, 15 June 1924, Kolomyia … with 1 minor child: Hazelnus, Golda, daughter [withheld] … Now proceeding to the repatriation point at Zgorzelec",
+  "related": [
+   "mark-work",
+   "war-invalid-card",
+   "name-change-1959"
+  ]
+ },
+ {
+  "id": "war-invalid-card",
+  "title": "War invalid's card",
+  "date": "1957–60",
+  "year": 1959,
+  "kind": "Identity card",
+  "ref": "Family papers. Polish war and military invalid's rail card",
+  "people": [
+   "dina"
+  ],
+  "branch": "zilberman",
+  "summary": "A Polish card that gave war invalids cheaper train tickets. The photograph is Dina's.",
+  "facts": [
+   "Validity stamp appears to end 1960"
+  ],
+  "lang": "Polish",
+  "text": "Legitymacja inwalidy wojennego – wojskowego",
+  "translation": "Card of a war or military invalid",
+  "related": [
+   "award-sheet"
+  ]
+ },
+ {
+  "id": "name-change-1959",
+  "title": "Hazelnut becomes Egozi",
+  "date": "19 Oct 1959",
+  "year": 1959,
+  "kind": "Name-change certificate",
+  "ref": "Family papers. Ministry of the Interior, Netanya (photocopy)",
+  "people": [
+   "mordechai",
+   "dina",
+   "batya"
+  ],
+  "place": "netanya",
+  "branch": "gazelnus",
+  "summary": "One sheet changes eight names. Mark becomes Mordechai, Zenida becomes Dina, and for all four of them Hazelnus becomes Egozi, from egoz, a nut.",
+  "facts": [
+   "Mark, Zenida, Frida and Golda Hazelnus become Mordechai, Dina, Batya and Zehava Egozi",
+   "Address: Givat Herzl, Netanya"
+  ],
+  "lang": "Hebrew",
+  "text": "מרק הזלנוס – מרדכי אגוזי. זנידה הזלנוס – דינה אגוזי. פרידה הזלנוס – בתיה אגוזי. גולדה הזלנוס – זהבה אגוזי.",
+  "translation": "Mark Hazelnus: Mordechai Egozi. Zenida Hazelnus: Dina Egozi. Frida Hazelnus: Batya Egozi. Golda Hazelnus: Zehava Egozi.",
+  "related": [
+   "mark-birth",
+   "dina-id"
+  ]
+ },
+ {
+  "id": "dina-id",
+  "title": "Dina at thirty-five",
+  "date": "1960",
+  "year": 1960,
+  "kind": "Identity booklet",
+  "ref": "Family papers. Israeli identity booklet, pp. 4–5; perforated date 26.01.60",
+  "people": [
+   "dina",
+   "mark-z",
+   "golda"
+  ],
+  "place": "netanya",
+  "branch": "zilberman",
+  "summary": "Dina's first Israeli identity booklet. She is a metre fifty-six, with light brown eyes and black hair. Her parents are Mordechai and Golda.",
+  "facts": [
+   "Born 15.6.1924 in Kolomyia",
+   "Parents: Mordechai and Golda",
+   "Address: Givat Herzl, Netanya"
+  ],
+  "lang": "Hebrew",
+  "text": "אגוזי דינה. שמות ההורים: מרדכי; גולדה. תאריך הלידה: 15.6.1924. מקום הלידה: קולומיה; רוסיה. גבעת הרצל, נתניה",
+  "translation": "Egozi, Dina. Parents: Mordechai; Golda. Born 15.6.1924. Birthplace: Kolomyia; Russia. Givat Herzl, Netanya",
+  "related": [
+   "dina-birth"
+  ]
+ },
+ {
+  "id": "envelope-graubart",
+  "title": "Graubart Realty, San Francisco",
+  "date": "after 1966, probably the 1970s",
+  "year": 1974,
+  "kind": "Envelope",
+  "ref": "Family papers. Unposted envelope",
+  "people": [],
+  "branch": "gazelnus",
+  "summary": "An envelope addressed to an estate agent in San Francisco. The firm belonged to Harry N. Graubart, whose mother was born Herman, like Mordechai's mother. She may have been Frima's sister.",
+  "facts": [
+   "The firm is not in the city directory of 1966. In 1974 it is listed under Harry N. Graubart",
+   "The directory has the firm at 3620 Fillmore Street. The 2620 on the envelope is probably a typing mistake",
+   "Harry was born in Bukovina on 13 November 1903 and died in San Francisco on 14 April 1981",
+   "The family remembers a Haselnuss relative near San Francisco"
+  ],
+  "lang": "English",
+  "text": "Graubart Realty, 2620 Fillmore Street, San Fransisco, Calif. 94123"
+ },
+ {
+  "id": "martha-death",
+  "title": "Martha's death certificate",
+  "date": "27 Sep 1978",
+  "year": 1978,
+  "kind": "Death certificate",
+  "ref": "Family papers. Ministry of the Interior, Ramat Gan, issued 21 Nov 1978",
+  "people": [
+   "martha",
+   "gustav"
+  ],
+  "place": "ramatgan",
+  "branch": "weil",
+  "summary": "It confirms the two facts that matter: born 2 June 1902, father's name Gustav.",
+  "facts": [
+   "Died 27 September 1978 at Sheba hospital, Ramat Gan",
+   "Father: Gustav"
+  ],
+  "lang": "Hebrew",
+  "text": "קומנט מרטה. שם האב: גוסטב. לידה: 2/6/1902. אלמנה. פטירה: 27/9/1978, כ״ה אלול תשל״ח. רמת גן, שיבא",
+  "translation": "Komment, Marta. Father: Gustav. Born 2/6/1902. Widow. Died 27/9/1978, 25 Elul 5738. Ramat Gan, Sheba",
+  "related": [
+   "cm1-lebenslauf"
+  ]
+ },
+ {
+  "id": "alisa-death",
+  "title": "Alisa's death certificate",
+  "date": "7 Sep 1994",
+  "year": 1994,
+  "kind": "Death certificate",
+  "ref": "Family papers. Ministry of the Interior, Ramat Gan, issued 9 Oct 1994",
+  "people": [
+   "alisa",
+   "oskar"
+  ],
+  "place": "ramatgan",
+  "branch": "choment",
+  "summary": "Alisa Schulman-Grinberger died at Tel Hashomer three weeks before her seventy-second birthday.",
+  "facts": [
+   "Born 30 September 1922",
+   "Father: Oskar"
+  ],
+  "lang": "Hebrew",
+  "text": "שולמן גרינברגר עליזה. שם האב: אוסקר. ת. הלידה 30/09/1922. פטירה 07/09/1994, רמת־גן, תל השומר",
+  "translation": "Schulman-Grinberger, Alisa. Father: Oskar. Born 30/09/1922. Died 07/09/1994, Ramat Gan, Tel Hashomer",
+  "related": [
+   "krankenkasse-family",
+   "marriage-1941"
+  ]
+ },
+ {
+  "id": "dina-disability",
+  "title": "Recognition, fifty years on",
+  "date": "1 Jan 1995",
+  "year": 1995,
+  "kind": "Letter",
+  "ref": "Family papers. Israel Ministry of Finance, office for rehabilitation of the disabled",
+  "people": [
+   "dina"
+  ],
+  "branch": "zilberman",
+  "summary": "Israel recognised Dina as disabled in the war against the Nazis, under a law of 1954. A pin in the shape of a torch is fixed to the page.",
+  "facts": [
+   "Recognised under the Disabled in the War against the Nazis Law"
+  ],
+  "lang": "Hebrew",
+  "text": "הנני מאשר שמר/גב אגוזי דינה … הוכר/ה כנכה … בהתאם לחוק נכי המלחמה בנאצים תשי״ד – 1954.",
+  "translation": "I confirm that Mr/Mrs Egozi Dina … has been recognised as disabled … under the Disabled in the War against the Nazis Law, 1954.",
+  "related": [
+   "award-sheet"
+  ]
+ },
+ {
+  "id": "testimony-pesia",
+  "title": "'Relationship to victim: brother'",
+  "date": "12 Apr 1999",
+  "year": 1999,
+  "kind": "Page of Testimony",
+  "ref": "Yad Vashem, Hall of Names, Page of Testimony 959695; cluster 14060318. Image 1 of 2",
+  "people": [
+   "pesia",
+   "aharon",
+   "binyamin",
+   "rivka"
+  ],
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "summary": "Aharon filled this in for his sister three months before his own death.",
+  "facts": [
+   "Pesia Schulman, born 1923 in Mažeikiai by her brother's account. The birth index says 4 April 1922",
+   "Killed there in June 1941 by her brother's account, aged about 18",
+   "Father Binyamin, mother Rachel Rivka",
+   "Mother's maiden name overwritten here. Frida's page, signed the same day, has it clearly: Gafanovich"
+  ],
+  "lang": "Hebrew",
+  "text": "שולמן פסיה. 1923, מזייקאי MAZEIKIAI, ליטא. אב: בנימין שולמן. אם: רחל רבקה ⟨גפנוביץ?⟩. יוני 1941. … משה אהרון שולמן גרינברגר, אח",
+  "translation": "Schulman, Pesia. 1923, Mažeikiai, Lithuania. Father: Binyamin Schulman. Mother: Rachel Rivka ⟨Gafanovich?⟩. June 1941. … Moshe Aharon Schulman-Grinberger, brother",
+  "related": [
+   "photo-pesia",
+   "aharon-death",
+   "testimony-frida"
+  ]
+ },
+ {
+  "id": "photo-pesia",
+  "title": "Pesia",
+  "date": "before 1941",
+  "year": 1940,
+  "kind": "Photograph",
+  "ref": "Yad Vashem Photo Collections, file 14275767 as printed with the Page of Testimony. Image 2 of 2",
+  "people": [
+   "pesia"
+  ],
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "summary": "Pesia Schulman of Mažeikiai. Her brother gave this photograph to Yad Vashem with her page.",
+  "facts": [
+   "Not dated"
+  ],
+  "related": [
+   "testimony-pesia"
+  ]
+ },
+ {
+  "id": "aharon-death",
+  "title": "Aharon's death certificate",
+  "date": "17 Jul 1999",
+  "year": 1999,
+  "kind": "Death certificate",
+  "ref": "Family papers. Ministry of the Interior, Ramat Gan, issued 1 Aug 1999",
+  "people": [
+   "aharon",
+   "binyamin",
+   "rivka"
+  ],
+  "place": "ramatgan",
+  "branch": "schulman",
+  "summary": "The certificate joins his born name and his underground name with a hyphen that he carried for half a century.",
+  "facts": [
+   "Born 23 October 1917, 7 Heshvan 5678",
+   "Father Binyamin, mother Rivka",
+   "The line for his father's father is blank"
+  ],
+  "lang": "Hebrew",
+  "text": "שולמן גרינברגר אהרן משה. האב: בנימין. האם: רבקה. 23 באוקטובר 1917. 17 ביולי 1999. רמת גן, תל השומר. אלמן",
+  "translation": "Schulman Grinberger, Aharon Moshe. Father: Binyamin. Mother: Rivka. 23 October 1917. 17 July 1999. Ramat Gan, Tel Hashomer. Widower",
+  "related": [
+   "testimony-pesia",
+   "marriage-1941"
+  ]
+ },
+ {
+  "id": "family-note",
+  "title": "A note about Westbahnstrasse",
+  "date": "undated, recent",
+  "year": 2010,
+  "kind": "Family note",
+  "ref": "Family papers. Handwritten on a promotional notepad, partly covered",
+  "people": [
+   "oskar",
+   "martha",
+   "renee"
+  ],
+  "place": "vienna",
+  "branch": "choment",
+  "summary": "Someone in the family wrote down how Oskar and Martha got out: across the border to Switzerland, on a forged identity.",
+  "facts": [
+   "They lived on Westbahnstrasse in Vienna",
+   "Oskar, Martha and their daughter fled in 1938 'with a false identity'",
+   "The rest of the page is hidden. A full photo would help"
+  ],
+  "lang": "Hebrew",
+  "text": "הם גרו בוינה ברחוב ווסטבאנק שטרא[סה] … סבא אוסקר וסבתא מרטה ⟨וריינה הבת⟩ ברחו מוינה … לשוויץ בזהות ⟨בדויה?⟩",
+  "translation": "They lived in Vienna on Westbahnstrasse … Grandpa Oskar and Grandma Marta ⟨and Reina the daughter⟩ fled Vienna … to Switzerland with a ⟨false?⟩ identity",
+  "related": [
+   "krankenkasse-card"
+  ]
+ },
+ {
+  "id": "photo-elders",
+  "title": "Josef and Frima",
+  "date": "undated",
+  "year": 1920,
+  "undated": true,
+  "kind": "Photograph",
+  "ref": "Family papers. Mounted print",
+  "people": [
+   "josef-g",
+   "frima"
+  ],
+  "branch": "gazelnus",
+  "summary": "An old couple: she in a white headscarf and a lamb coat, he in a broad hat with a long white beard. They are Mordechai's parents.",
+  "facts": [
+   "Identified by their great-grandson Ido, 25 December 2026",
+   "The family's Geni tree uses crops of the same print for them",
+   "Nothing is written on the print"
+  ]
+ },
+ {
+  "id": "photo-wedding",
+  "title": "Mordechai and Dina's wedding",
+  "date": "undated",
+  "year": 1947,
+  "undated": true,
+  "kind": "Photograph",
+  "ref": "Family papers. Still from a phone video",
+  "people": [
+   "mordechai",
+   "dina"
+  ],
+  "branch": "gazelnus",
+  "summary": "A bride with a headband and a bouquet of roses, and a groom with a white pocket square. The family knows it as the wedding of Mordechai and Dina.",
+  "facts": [
+   "Identified by their grandson Ido, 25 December 2026",
+   "I had first taken the bride for Estera, Mordechai's first wife, from the way the family's Geni tree uses the picture. That was wrong, by the family's account",
+   "Nothing is written on it, and no record of the marriage has been seen. A better photograph, front and back, may show a date"
+  ]
+ },
+ {
+  "id": "burials-netanya",
+  "title": "Side by side in Netanya",
+  "date": "1995 and 1997",
+  "year": 1997,
+  "kind": "Burial register",
+  "ref": "Netanya burial society (Chevra Kadisha), public search of the deceased, block 53, section B, row 7, graves 4 and 3. Read 25 Dec 2026",
+  "url": "https://ck-natanya.co.il/search-deceased/",
+  "people": [
+   "mordechai",
+   "dina",
+   "josef-g",
+   "mark-z"
+  ],
+  "place": "netanya",
+  "branch": "gazelnus",
+  "summary": "The burial society's register puts Mordechai Egozi, son of Yosef, in grave 4 and his wife in grave 3.",
+  "facts": [
+   "Mordechai Egozi, son of Yosef, 20 Elul 5755, 15 September 1995",
+   "The neighbouring grave: daughter of Mordechai, 19 Elul 5757, 21 September 1997",
+   "The register writes her first name as Bina. Her family confirms it was Dina, one letter away in Hebrew, and the adjoining grave, the father's name and the year all fit",
+   "A photo of the two stones may add her mother's name"
+  ],
+  "lang": "Hebrew",
+  "text": "מרדכי אגוזי, בן יוסף, נפטר כ׳ אלול תשנ״ה, 15/09/1995. גוש 53 חלקה ב שורה 7 קבר 4.\n⟨בינה⟩ אגוזי, בת מרדכי, נפטרה י״ט אלול תשנ״ז, 21/09/1997. גוש 53 חלקה ב שורה 7 קבר 3.",
+  "translation": "Mordechai Egozi, son of Yosef, died 20 Elul 5755, 15/09/1995. Block 53, section B, row 7, grave 4.\n⟨Bina⟩ Egozi, daughter of Mordechai, died 19 Elul 5757, 21/09/1997. Block 53, section B, row 7, grave 3.",
+  "related": [
+   "mark-birth",
+   "dina-birth",
+   "name-change-1959"
+  ]
+ },
+ {
+  "id": "testimony-frida",
+  "title": "A second sister, Frida",
+  "date": "12 Apr 1999",
+  "year": 1999,
+  "kind": "Page of Testimony",
+  "ref": "Yad Vashem, Hall of Names, Page of Testimony 1126845; name record 13917362",
+  "url": "https://collections.yadvashem.org/en/names/13917362",
+  "people": [
+   "frida",
+   "aharon",
+   "binyamin",
+   "rivka"
+  ],
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "summary": "Aharon signed this on the same day as Pesia's page. It adds a sister who was not in the family's papers, and it gives their mother's maiden name in clear letters.",
+  "facts": [
+   "Frida Schulman, born 1915, aged about 26",
+   "Killed in Mažeikiai in June 1941",
+   "Mother's maiden name: Gafanovich",
+   "Place of birth left blank",
+   "Street address and phone number covered"
+  ],
+  "lang": "Hebrew",
+  "text": "שולמן פרידה. 1915. ליטא. אב: בנימין שולמן. אם: רחל רבקה, גפנוביץ. MAZEIKIAI. יוני 1941. רצח של כל יהודי העיר. משה אהרן שולמן-גרינברגר, אח",
+  "translation": "Schulman, Frida. 1915. Lithuania. Father: Binyamin Schulman. Mother: Rachel Rivka, Gafanovich. Mažeikiai. June 1941. Murder of all the Jews of the town. Moshe Aharon Schulman-Grinberger, brother",
+  "related": [
+   "testimony-pesia",
+   "photo-frida"
+  ]
+ },
+ {
+  "id": "photo-frida",
+  "title": "Frida",
+  "date": "before 1941",
+  "year": 1940,
+  "kind": "Photograph",
+  "ref": "Yad Vashem, Hall of Names photographs, 15000/14085039",
+  "url": "https://collections.yadvashem.org/en/names/13917362",
+  "people": [
+   "frida"
+  ],
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "summary": "Frida Schulman. Her brother gave this portrait to Yad Vashem with her page.",
+  "facts": [
+   "Not dated"
+  ],
+  "related": [
+   "testimony-frida"
+  ]
+ },
+ {
+  "id": "mazeikiai-list",
+  "title": "Ben-Yamin, 43. Rivka, 36",
+  "date": "about 1920",
+  "year": 1920,
+  "undated": true,
+  "kind": "Community list",
+  "ref": "YIVO Archives, RG 2, Box 30, Folders 573-583, stamped page 24745, via Mažeikiai KehilaLinks",
+  "url": "https://kehilalinks.jewishgen.org/mazeikiai/YIVO24745.jpg",
+  "people": [
+   "binyamin",
+   "rivka"
+  ],
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "summary": "A handwritten Yiddish list of the Jews of Mažeikiai puts the couple in the town and gives their ages.",
+  "facts": [
+   "Schulman, Ben-Yamin, 43",
+   "Rivka, 36",
+   "The list has no date. The site's editors place it about 1920, so births about 1877 and 1884"
+  ],
+  "lang": "Yiddish",
+  "text": "שולמאן, בן-ימין 43. רבקה 36",
+  "translation": "Schulman, Ben-Yamin 43. Rivka 36",
+  "related": [
+   "testimony-frida",
+   "postcard-schulman"
+  ]
+ },
+ {
+  "id": "testimony-olga",
+  "title": "Olga, last heard of at Theresienstadt",
+  "date": "March 2001",
+  "year": 2001,
+  "kind": "Page of Testimony",
+  "ref": "Yad Vashem, Hall of Names, Page of Testimony 4334900; name record 13998033. Lower part with the submitter's details left out. Transport dates from the Terezín Initiative Institute, holocaust.cz, victim 80088",
+  "people": [
+   "olga"
+  ],
+  "place": "vienna",
+  "branch": "weil",
+  "summary": "A granddaughter filled in this page. It joins Olga's three surnames, Hermann, Weil and Bunzl, to the address where Oskar was registered in 1938.",
+  "facts": [
+   "Born 29 November 1874 in 'Koljanowitz', probably Uhlířské Janovice in Bohemia",
+   "Widow, Vienna VII, Westbahnstrasse 41",
+   "Theresienstadt 1942 to 1944, then Auschwitz",
+   "The Terezín database agrees on the birth date and gives both transports: Bz 296, Tábor to Theresienstadt, 12 November 1942; Dz 1120 to Auschwitz, 15 May 1944",
+   "The page gives August 1944 as her death",
+   "Her parents: unknown"
+  ],
+  "lang": "English",
+  "text": "BUNZEL (BUNZL) OLGA. Maiden name HERMANN. Previous name WEIL. 29.XI 1874. WIDOW. KOLJANOWITZ C.S.R. VII. WESTBAHNSTR 41. PARDUBICE-TABOR. TRANSPORT No 296 from TABOR. 1942-1944 THERESIENSTADT, 1944 AUSCHWITZ",
+  "related": [
+   "photo-olga",
+   "olga-fur-1926"
+  ]
+ },
+ {
+  "id": "photo-olga",
+  "title": "Olga",
+  "date": "undated",
+  "year": 1938,
+  "undated": true,
+  "kind": "Photograph",
+  "ref": "Yad Vashem, Hall of Names, photo 14206640",
+  "people": [
+   "olga"
+  ],
+  "place": "vienna",
+  "branch": "weil",
+  "summary": "Olga Herrmann, by then Olga Bunzl. The photograph was sent to Yad Vashem with her page.",
+  "facts": [
+   "Not dated"
+  ],
+  "related": [
+   "testimony-olga"
+  ]
+ },
+ {
+  "id": "olga-fur-1926",
+  "title": "Olga Bunzl, dealer in furs",
+  "date": "13 Feb 1926",
+  "year": 1926,
+  "kind": "Newspaper notice",
+  "ref": "Wiener Zeitung, 13 February 1926, p. 11, Sa 209/26. ANNO, Austrian National Library",
+  "url": "https://data.onb.ac.at/ANNO/wrz19260213",
+  "people": [
+   "olga"
+  ],
+  "place": "vienna",
+  "branch": "weil",
+  "summary": "A court notice opens settlement proceedings with Olga's creditors. It shows that she still dealt in furs, under her second married name.",
+  "facts": [
+   "Vienna VII, Westbahnstrasse 41",
+   "Claims due by 15 March 1926"
+  ],
+  "lang": "German",
+  "text": "Olga Bunzl in Wien. Eröffnung des Ausgleichsverfahrens über das Vermögen der Olga Bunzl, Pelzwarenhändlerin in Wien, 7. Bez., Westbahnstraße 41",
+  "translation": "Olga Bunzl in Vienna. Opening of settlement proceedings over the assets of Olga Bunzl, dealer in furs in Vienna, 7th district, Westbahnstrasse 41",
+  "related": [
+   "testimony-olga"
+  ]
+ },
+ {
+  "id": "gustav-burial",
+  "title": "Gustav Weil, buried in 1913",
+  "date": "16 Apr 1913",
+  "year": 1913,
+  "kind": "Cemetery database",
+  "ref": "Jewish community of Vienna, cemetery database, Zentralfriedhof Gate I, 52/46/4",
+  "url": "https://secure.ikg-wien.at/db/fh/",
+  "people": [
+   "gustav"
+  ],
+  "place": "vienna",
+  "branch": "weil",
+  "summary": "The cemetery database has one Gustav Weil. The death register gives the same burial day, the same birth year and Neuhaus as his birthplace, so this is Martha's father.",
+  "facts": [
+   "Buried 16 April 1913, aged 44",
+   "So born about 1869"
+  ],
+  "related": [
+   "gustav-death-1913",
+   "testimony-olga"
+  ]
+ },
+ {
+  "id": "marriage-1936",
+  "title": "Markus Haselnuss marries Estera Prüfer",
+  "date": "20 Dec 1936",
+  "year": 1936,
+  "kind": "Marriage register",
+  "ref": "AGAD Warsaw, 1/300/4218, Horodenka Jewish marriages, 1936 no. 21",
+  "url": "http://agadd2.home.net.pl/metrykalia/300_new/album/4218/1_300_0_0_4218_0047.jpg",
+  "people": [
+   "mordechai",
+   "josef-g",
+   "frima",
+   "estera"
+  ],
+  "place": "siemakowce",
+  "branch": "gazelnus",
+  "summary": "The original register, thirteen years older than the Soviet certificate. It names both his parents in full, gives his mother's maiden name, and shows that he had a first wife.",
+  "facts": [
+   "Markus Haselnuss, farmer in Michalcze, aged 28, single",
+   "Son of Josef Haselnuss and Frima, née Herman",
+   "Born 9 December 1908 at Słone, Zaleszczyki district. The 1950 certificate says 16 December, Michalcze",
+   "Estera Feiga Prüfer of Siemakowce, aged 22, daughter of Mechuel and Kreinci",
+   "One witness was Rubin Herman, a butcher in Horodenka"
+  ],
+  "lang": "Polish",
+  "text": "Markus Haselnuss, rolnik w Michalczu zamieszkały, syn Josefa Haselnussa i Frimy Haselnus z domu Herman, urodzony w Słonem pow. Zaleszczyki dnia 9 grudnia 1908. Estera Feiga 2 im. Prüfer w Siemakowcach zamieszkała, córka Mechuela i Kreinci Prüfer, urodzona w Siemakowcach, rzekomo w roku 1914",
+  "translation": "Markus Haselnuss, farmer living in Michalcze, son of Josef Haselnuss and Frima Haselnus née Herman, born at Słone, Zaleszczyki district, on 9 December 1908. Estera Feiga (two names) Prüfer, living in Siemakowce, daughter of Mechuel and Kreinci Prüfer, born in Siemakowce, reportedly in 1914",
+  "related": [
+   "mark-birth",
+   "marriage-1916",
+   "testimony-estera"
+  ]
+ },
+ {
+  "id": "marriage-1916",
+  "title": "Josef, 52, and Frime, 48",
+  "date": "26 Jan 1916",
+  "year": 1916,
+  "kind": "Marriage register",
+  "ref": "AGAD Warsaw, 1/300/3400, Horodenka Jewish marriages, 1916 no. 1, p. 150",
+  "url": "http://agadd2.home.net.pl/metrykalia/300_new/album/3400/1_300_0_0_3400_0150.jpg",
+  "people": [
+   "josef-g",
+   "frima",
+   "moses-g",
+   "fani",
+   "david-f",
+   "reisie"
+  ],
+  "place": "horodenka",
+  "branch": "gazelnus",
+  "summary": "Josef and Frime registered their marriage with the state when their children were already grown. The entry names all four of their parents.",
+  "facts": [
+   "Josef Haselnuss, born 1864 in Trembowla, estate steward in Michalcze",
+   "Son of Moses and Fani Haselnuss",
+   "Frime Herman, born 1868 in Czarnokońce",
+   "Daughter of Dawid and Reisie Herman of Olihrad",
+   "The village of Josef's parents is hard to read, probably Boryczówka"
+  ],
+  "lang": "Polish",
+  "text": "Josef Haselnuss urodzony w roku 1864 w Trembowli, ekonom w Michalczu, syn Mosesa i Fani Haselnuss w ⟨Boryczówce?⟩. Frime Herman urodzona w roku 1868 w Czarnokońcach, zamieszkała w Michalczu, córka Dawida i Reisie Herman w Olihrad pow. Zaleszczyki",
+  "translation": "Josef Haselnuss, born 1864 in Trembowla, steward in Michalcze, son of Moses and Fani Haselnuss in ⟨Boryczówka?⟩. Frime Herman, born 1868 in Czarnokońce, living in Michalcze, daughter of Dawid and Reisie Herman in Olihrad, Zaleszczyki district",
+  "related": [
+   "marriage-1936",
+   "marriage-1927",
+   "haselnuss-daughters"
+  ]
+ },
+ {
+  "id": "marriage-1927",
+  "title": "The elder brother, Isak Markus",
+  "date": "28 Jun 1927",
+  "year": 1927,
+  "kind": "Marriage register",
+  "ref": "AGAD Warsaw, 1/300/3400, Horodenka Jewish marriages, 1927 no. 13, p. 248",
+  "url": "http://agadd2.home.net.pl/metrykalia/300_new/album/3400/1_300_0_0_3400_0248.jpg",
+  "people": [
+   "isak",
+   "josef-g",
+   "frima"
+  ],
+  "place": "horodenka",
+  "branch": "gazelnus",
+  "summary": "Mordechai had an elder brother, a merchant in the same village.",
+  "facts": [
+   "Isak Markus Haselnus, born 13 April 1901",
+   "Son of Josef and Frima Haselnus",
+   "Married Rifke Gründlinger, born 5 September 1904, daughter of Dawid"
+  ],
+  "lang": "Polish",
+  "text": "Isak Markus Haselnus kupiec w Michalczu syn Józefa i Frimy Haselnus, urodzony w Hołowczyńcach dnia 13 kwietnia 1901. Rifke Gründlinger w Horodence, córka Dawida i Bas Szeiwy Gründlinger, urodzona w Horodence dnia 5 września 1904",
+  "translation": "Isak Markus Haselnus, merchant in Michalcze, son of Józef and Frima Haselnus, born in Hołowczyńce on 13 April 1901. Rifke Gründlinger of Horodenka, daughter of Dawid and Bas Szeiwa Gründlinger, born in Horodenka on 5 September 1904",
+  "related": [
+   "marriage-1916",
+   "burials-netanya"
+  ]
+ },
+ {
+  "id": "testimony-estera",
+  "title": "Mordechai's first wife and their two girls",
+  "date": "undated",
+  "year": 1956,
+  "undated": true,
+  "kind": "Page of Testimony",
+  "ref": "Yad Vashem, Hall of Names, Page of Testimony 1029266. The part with the submitter's details is left out",
+  "url": "https://collections.yadvashem.org/en/names/1029266",
+  "people": [
+   "estera",
+   "lea-h",
+   "miriam-h",
+   "mordechai"
+  ],
+  "place": "horodenka",
+  "branch": "gazelnus",
+  "summary": "A relative wrote this page for Feiga Prüfer, wife of Mordechai Hazelnus, and for Lea and Miriam, murdered at Horodenka.",
+  "facts": [
+   "Feiga, daughter of Michael and Krentza, from Siemakowce",
+   "Husband: Mordechai Hazelnus",
+   "Lea, born 1935, and Miriam, born 1937",
+   "Horodenka 1941 is written beside the two children"
+  ],
+  "lang": "Hebrew",
+  "text": "פרופר, צפורה (Feiga). שם האב: מיכאל. שם האם: ⟨קרנצה⟩. 1916, Siemakowce. Horodenka, אקציה גסטפו. שם הבעל: מרדכי הזלנוס. לאה 1935, מרים 1937, הורודנקה 1941",
+  "translation": "Prüfer, Zipora (Feiga). Father: Michael. Mother: ⟨Krentza⟩. 1916, Siemakowce. Horodenka, Gestapo action. Husband: Mordechai Hazelnus. Lea 1935, Miriam 1937, Horodenka 1941",
+  "related": [
+   "marriage-1936"
+  ]
+ },
+ {
+  "people": [
+   "olga",
+   "adolf-h",
+   "amalie-l"
+  ],
+  "branch": "weil",
+  "kind": "Police file",
+  "id": "olga-police-1940",
+  "title": "Adolf and Amalie",
+  "date": "22 Aug 1940",
+  "year": 1940,
+  "place": "prague",
+  "ref": "National Archives, Prague, Police Directorate, Olga Bunzlová, B 3438/12. Digitised by the Terezín Initiative Institute, holocaust.cz. Contact the archive before publishing",
+  "url": "https://www.holocaust.cz/en/database-of-digitised-documents/document/107883-bunzlova-olga-setreni-o-osobe/",
+  "lang": "Czech",
+  "summary": "A Prague policeman answers eighteen questions about Olga. Line eleven names her parents.",
+  "facts": [
+   "Born 29 November 1874 in Blato, district of Uhlířské Janovice",
+   "Father Adolf, mother Amalie née Landauer, both dead by 1940",
+   "Widow of Isidor Bunzel",
+   "Living at Lublaňská 24, Prague II, from 30 January 1940",
+   "She was away in the country with relatives, so he answered from the files"
+  ],
+  "text": "Olga Bunzel-ová roz. Herrmann-ová. 29. listopadu 1874 v Blatě okr. Uhlíř. Janovice naroz. … české národnosti, židovská … ovdovělá … †Isidor Bunzel. †Adolf a †Amalie roz. Landauer-ová … Bunzelová není zde výdělečně činná.",
+  "translation": "Olga Bunzel, née Herrmann. Born 29 November 1874 in Blato, district of Uhlířské Janovice … of Czech nationality, Jewish … widowed … †Isidor Bunzel. †Adolf and †Amalie née Landauer … Mrs Bunzel is not earning here.",
+  "related": [
+   "testimony-olga",
+   "olga-police-1938"
+  ]
+ },
+ {
+  "people": [
+   "olga"
+  ],
+  "branch": "weil",
+  "kind": "Police file",
+  "id": "olga-police-1938",
+  "title": "Three weeks after the Anschluss",
+  "date": "25 Jul 1938",
+  "year": 1938,
+  "place": "prague",
+  "ref": "National Archives, Prague, Police Directorate, Olga Bunzlová, B 3438/12. Digitised by the Terezín Initiative Institute, holocaust.cz. Contact the archive before publishing",
+  "url": "https://www.holocaust.cz/en/database-of-digitised-documents/document/107885-bunzlova-olga-zmena-pobytu/",
+  "lang": "Czech",
+  "summary": "Olga reports a change of address to the aliens' police in Prague. The last line shows when she first registered in Czechoslovakia: 5 April 1938.",
+  "facts": [
+   "First reported to the gendarmerie in Pardubice on 5 April 1938",
+   "Austrian citizen, with a Vienna passport",
+   "Born in Blato near Kutná Hora",
+   "A slip added in October says she had moved out of Fochova 18 and could not be found"
+  ],
+  "text": "Olga Bunzlová, narozený dne 29.11.1874 v Blato u Kutný Hory … bytem v Praze XII Fochova 18 … 1. hl. dne 5.IV.38 Četnická stanice Pardubice",
+  "translation": "Olga Bunzlová, born 29 November 1874 in Blato near Kutná Hora … living in Prague XII, Fochova 18 … first reported 5 April 1938, gendarmerie station Pardubice",
+  "related": [
+   "olga-police-1940"
+  ]
+ },
+ {
+  "people": [
+   "olga"
+  ],
+  "branch": "weil",
+  "kind": "Police file",
+  "id": "olga-police-1942",
+  "title": "Wanted",
+  "date": "Mar 1942",
+  "year": 1942,
+  "place": "prague",
+  "ref": "National Archives, Prague, Police Directorate, Olga Bunzlová, B 3569/5. Digitised by the Terezín Initiative Institute, holocaust.cz. Contact the archive before publishing",
+  "url": "https://www.holocaust.cz/en/database-of-digitised-documents/document/410660-bunzlova-olga-nezpracovano/",
+  "lang": "German, Czech",
+  "summary": "Olga, aged sixty-seven, is on a list of Jews who did not come to be registered. The police are asked to search for them.",
+  "facts": [
+   "The request came from the government police at the Central Office for Jewish Emigration in Prague, 5 March 1942",
+   "Entered in the register of wanted persons on 27 March 1942",
+   "Crossed off on 12 April 1943, five months after she had been deported",
+   "The back of the page was not read"
+  ],
+  "text": "… ersucht um Einleitung der Fahndung nach den im beigelegten Verzeichnisse angeführten Juden, die nicht bei der Registration erschienen sind … Bunzl Olga, geb. im Jahre 1874, zuletzt wohnhaft in Prag II, Laibacherg. 24",
+  "translation": "… requests that a search be opened for the Jews in the attached list who did not appear for registration … Bunzl, Olga, born in 1874, last resident in Prague II, Laibacher Gasse 24",
+  "related": [
+   "olga-police-1940",
+   "testimony-olga"
+  ]
+ },
+ {
+  "id": "mazeikiai-index",
+  "title": "Four lines from Mažeikiai",
+  "date": "1922–39",
+  "year": 1932,
+  "kind": "Register index",
+  "ref": "LitvakSIG All-Lithuania Database on JewishGen: LVIA/1817/1/185 and LVIA/1817/1/187. The birth page of 1922 was not seen",
+  "url": "https://www.jewishgen.org/databases/lithuania/",
+  "people": [
+   "binyamin",
+   "rivka",
+   "pesia",
+   "nachman-y",
+   "aharon-s",
+   "freida-s",
+   "nachman-g",
+   "rachel-g"
+  ],
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "summary": "A birth and three deaths. The index gives the exact days on which Binyamin and Rivka died, a son nobody had mentioned, and the names of four grandparents. The picture is a typed copy, not a photograph of the register.",
+  "facts": [
+   "Pesia, born 4 April 1922, daughter of Benjamin and Reveka Gafanovich",
+   "Nachman Yosl, son of Binyamin and Rebeka, drowned 10 July 1932",
+   "Rebeka, born Gafanovich, daughter of Nachman and Rochel Riva, died 18 February 1937",
+   "Binyamin, son of Aharon and Freida, died 4 April 1939",
+   "This is an index. The three deaths have since been read on the register pages"
+  ],
+  "related": [
+   "mazeikiai-list",
+   "testimony-pesia",
+   "testimony-frida",
+   "binyamin-death-1939",
+   "rivka-death-1937",
+   "nachman-death-1932"
+  ]
+ },
+ {
+  "id": "nachman-death-1932",
+  "title": "Nachman Yosl, schoolboy",
+  "date": "10 Jul 1932",
+  "year": 1932,
+  "ref": "Lithuanian State Historical Archives, LVIA 1817/1/187, Mažeikiai Jewish deaths, 1932 no. 9, image 61. Read on eais.archyvai.lt",
+  "people": [
+   "nachman-y",
+   "binyamin",
+   "rivka"
+  ],
+  "related": [
+   "rivka-death-1937"
+  ],
+  "summary": "The brother the family never mentioned. Under cause of death the Lithuanian says 'accident, drowned', and the Yiddish has one word: dertrunken.",
+  "facts": [
+   "A schoolboy, born in 1919",
+   "Son of Binyamin and Rebeka Šulman",
+   "Drowned on 10 July 1932. Registered the next day"
+  ],
+  "text": "Nachman-Joselis Šulmanas mokinys gim. 1919 m. gyv. Mažeikiuose žydų tautos Lietuvos pil. Binjomino ir Rebekos Šulmanų sūnus. … liepos mėn. 10 d. Mažeikiai. Nelaimingas atsitikimas nuskendė",
+  "translation": "Nachman-Joselis Šulman, schoolboy, born 1919, living in Mažeikiai, Jewish, Lithuanian citizen, son of Binyamin and Rebeka Šulman. … 10 July [1932], Mažeikiai. An accident, he drowned",
+  "kind": "Death register",
+  "url": "https://eais.archyvai.lt/repo-ext/view/283698742",
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "lang": "Lithuanian, Yiddish"
+ },
+ {
+  "id": "rivka-death-1937",
+  "title": "Rivka, daughter of Nachman and Rochel-Riva",
+  "date": "18 Feb 1937",
+  "year": 1937,
+  "ref": "Lithuanian State Historical Archives, LVIA 1817/1/187, Mažeikiai Jewish deaths, 1937 no. 3, image 108. Read on eais.archyvai.lt",
+  "people": [
+   "rivka",
+   "nachman-g",
+   "rachel-g"
+  ],
+  "related": [
+   "binyamin-death-1939",
+   "testimony-frida"
+  ],
+  "summary": "Rivka's death entry. A red line marks the maiden name that Aharon wrote from memory sixty-two years later: Gafanovich.",
+  "facts": [
+   "Married, born in 1885, living in Mažeikiai",
+   "Daughter of Nachman and Rochel-Riva Gafanovich",
+   "Died of tuberculosis of the lungs",
+   "The date is 18 February 1937 in words, and 19 February in figures on the facing page"
+  ],
+  "text": "Rebeka Šulmanienė ištekėjusi gim. 1885 m. gyv. Mažeikiuose žydų tautos Lietuvos pil. Nachmano ir Rochel-Rivos Gafanavičių duktė. Tūkstantis devyni šimtai trisdešimt septintųjų metų vasario mėn. aštuonioliktą dieną Mažeikiuose. Kvėpuojamųjų organų tuberkuliozė",
+  "translation": "Rebeka Šulman, married, born 1885, living in Mažeikiai, Jewish, Lithuanian citizen, daughter of Nachman and Rochel-Riva Gafanovich. On the eighteenth day of February 1937, in Mažeikiai. Tuberculosis of the respiratory organs",
+  "kind": "Death register",
+  "url": "https://eais.archyvai.lt/repo-ext/view/283698742",
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "lang": "Lithuanian, Yiddish"
+ },
+ {
+  "id": "binyamin-death-1939",
+  "title": "Binyamin, watchmaker",
+  "date": "4 Apr 1939",
+  "year": 1939,
+  "ref": "Lithuanian State Historical Archives, LVIA 1817/1/187, Mažeikiai Jewish deaths, 1939 no. 6, image 124. Read on eais.archyvai.lt",
+  "people": [
+   "binyamin",
+   "aharon-s",
+   "freida-s"
+  ],
+  "related": [
+   "rivka-death-1937",
+   "mazeikiai-list"
+  ],
+  "summary": "Binyamin's death entry, in Lithuanian and Yiddish. It gives a trade no other paper had mentioned: he was a watchmaker.",
+  "facts": [
+   "Widower, born in 1878, watchmaker in Mažeikiai",
+   "Son of Aron and Freida Šulman",
+   "Died on 4 April 1939. The Yiddish gives 15 Nisan, the first day of Passover",
+   "Cause of death: progressive wasting of the muscles",
+   "The two strips are the left and right halves of one entry"
+  ],
+  "text": "Benjominas Šulmanas našlys gim. 1878 m. laikrodininkas gyv. Mažeikiuose žydų tautos Lietuvos pil. Arono ir Freidos Šulmanų sūnus. … 1939 m. balandžio mėn. 4 d. Mažeikiuose. Progresivė spinalė muskel atrophie",
+  "translation": "Binyamin Šulman, widower, born 1878, watchmaker, living in Mažeikiai, Jewish, Lithuanian citizen, son of Aron and Freida Šulman. … 4 April 1939, Mažeikiai. Progressive spinal muscular atrophy",
+  "kind": "Death register",
+  "url": "https://eais.archyvai.lt/repo-ext/view/283698742",
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "lang": "Lithuanian, Yiddish"
+ },
+ {
+  "id": "oskar-birth-1897",
+  "title": "Oskar in the birth register",
+  "date": "18 May 1897",
+  "year": 1897,
+  "kind": "Birth register",
+  "ref": "Vienna Jewish community registers, on FamilySearch (sign-in needed). Births T 1897, no. 1151, image 125",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-LB2W-BFR",
+  "people": [
+   "oskar",
+   "regina"
+  ],
+  "place": "vienna",
+  "branch": "choment",
+  "summary": "Oskar's own birth entry. The father's column is empty, and the stroke stands under 'illegitimate'. His surname is his mother's.",
+  "facts": [
+   "Oscar Choment, born 18 May 1897, circumcised 25 May",
+   "Mother: Regina Choment, housekeeper, born in Tarnów and belonging there",
+   "Vienna XVIII, Ayrenhofgasse 8",
+   "The two strips are the left and right halves of one line"
+  ],
+  "lang": "German",
+  "text": "1151. 18. Mai 1897. Oscar Choment. [Vater: —] Regina Choment, Wirtschafterin, geboren zu Tarnow in Galizien und dahin zuständig. Wien XVIII. Bez., Ayrenhofgasse Nr. 8",
+  "translation": "1151. 18 May 1897. Oscar Choment. [Father: blank] Regina Choment, housekeeper, born in Tarnów in Galicia and belonging there. Vienna, 18th district, Ayrenhofgasse 8",
+  "related": [
+   "oskar-notice-1897",
+   "samuel-death-1897"
+  ]
+ },
+ {
+  "id": "oskar-notice-1897",
+  "title": "The father who was struck out",
+  "date": "May 1897",
+  "year": 1897,
+  "kind": "Birth form",
+  "ref": "Vienna Jewish community registers, on FamilySearch (sign-in needed). Birth notices 1897, T 1151, image 513",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB24-K75",
+  "people": [
+   "oskar",
+   "samuel-m",
+   "regina",
+   "johanna"
+  ],
+  "place": "vienna",
+  "branch": "choment",
+  "summary": "The form behind the register entry. It names a father, Mendel Samuel, and a pen stroke runs through his part of the form. A note in the margin, outside this picture, says that Regine was registered as single and living with Samuel Mendel at this address.",
+  "facts": [
+   "Father: Mendel Samuel, struck out",
+   "Mother: Regine, born Choment, Tarnów, 1858",
+   "The child before Oskar was Johanna, born 17 September 1894",
+   "The margin quotes the mother's service book of 1885 and a police registration of 1895"
+  ],
+  "lang": "German",
+  "text": "18. Mai 1897. Oscar Choment, männlich, ⟨unehelich⟩. Mendel Samuel. Regine geborene Choment, Tarnov Galizien, 1858. 18. Bzk. Ayrenhofgasse 8. … [margin] … mos. ledig bei Samuel Mendel XVIII. Ayrenhoffg. No 8 gemeldet",
+  "translation": "18 May 1897. Oscar Choment, male, ⟨illegitimate⟩. Mendel Samuel. Regine, born Choment, Tarnów, Galicia, 1858. 18th district, Ayrenhofgasse 8. … [margin] … Jewish, single, registered at Samuel Mendel's, XVIII, Ayrenhofgasse 8",
+  "related": [
+   "oskar-birth-1897",
+   "samuel-death-1897"
+  ]
+ },
+ {
+  "id": "samuel-death-1897",
+  "title": "Samuel Mendel of Ayrenhofgasse 8",
+  "date": "12 Oct 1897",
+  "year": 1897,
+  "kind": "Death register",
+  "ref": "Vienna Jewish community registers, on FamilySearch (sign-in needed). Deaths 1897, no. 1462, p. 162, image 178",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-8B2W-F8P",
+  "people": [
+   "samuel-m"
+  ],
+  "place": "vienna",
+  "branch": "choment",
+  "summary": "Five months after Oskar's birth a man dies whose home was the same house. The register calls him Samuel Mendel; his surname was in fact Samuel. He is probably Oskar's father.",
+  "facts": [
+   "Formerly a porter, aged 42",
+   "Born in Magyar Lápos, Hungary, and belonging there",
+   "Home: XVIII, Ayrenhofgasse 8. He died at Gürtelstrasse 97",
+   "Heart disease. Buried 14 October in the Central Cemetery",
+   "Marked as married"
+  ],
+  "lang": "German",
+  "text": "Samuel Mendel, gew. Dienstmann, geboren und zuständig in Magyar Lápos, Ungarn. 42 J. XVIII Gürtelstraße 97, Wohnort: XVIII Ayrenhofgasse 8. Herzfehler",
+  "translation": "Samuel Mendel, former porter, born in Magyar Lápos, Hungary, and belonging there. Aged 42. XVIII, Gürtelstrasse 97, residence: XVIII, Ayrenhofgasse 8. Heart disease",
+  "related": [
+   "oskar-notice-1897",
+   "oskar-birth-1897",
+   "mendel-birth-1855"
+  ]
+ },
+ {
+  "id": "sidonie-birth-1889",
+  "title": "'Daughter of Chune and Leie'",
+  "date": "24 Jul 1889",
+  "year": 1889,
+  "kind": "Birth register",
+  "ref": "Vienna Jewish community registers, on FamilySearch (sign-in needed). Births M 1889, no. 1241, image 90",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-LB24-QJ7",
+  "people": [
+   "sidonie",
+   "regina",
+   "chune",
+   "leie"
+  ],
+  "place": "vienna",
+  "branch": "choment",
+  "summary": "Under the mother's name a second hand added whose daughter she was. That one line carries the family back to Tarnów.",
+  "facts": [
+   "Sidonie Choment, born 24 July 1889, illegitimate",
+   "Mother: Regine, daughter of Chune and Leie Choment of Tarnów",
+   "Leopoldstadt, Volkertstrasse 19",
+   "Note: left Judaism in May 1925"
+  ],
+  "lang": "German",
+  "text": "Sidonie Choment. Regine Choment, Tochter des Chune u. d. Leie Choment aus Tarnow. II. Volkertstr. 19. Ist am 7/5 25 aus dem Judentume ausgetreten",
+  "translation": "Sidonie Choment. Regine Choment, daughter of Chune and Leie Choment of Tarnów. II, Volkertstrasse 19. Left Judaism on 7 May 1925",
+  "related": [
+   "oskar-birth-1897",
+   "hermann-birth-1891"
+  ]
+ },
+ {
+  "id": "hermann-birth-1891",
+  "title": "Hermann Choment",
+  "date": "13 Sep 1891",
+  "year": 1891,
+  "kind": "Birth register",
+  "ref": "Vienna Jewish community registers, on FamilySearch (sign-in needed). Births N 1891, no. 1722, image 118",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-LB24-W6M",
+  "people": [
+   "hermann-c",
+   "regina"
+  ],
+  "place": "vienna",
+  "branch": "choment",
+  "summary": "Another child of Regine Choment. The clerk wrote 'allegedly' before her name.",
+  "facts": [
+   "Born 13 September 1891, illegitimate",
+   "Leopoldstadt, Springergasse 22"
+  ],
+  "lang": "German",
+  "text": "Hermann Choment. angeblich Regine Choment. II. Springergasse 22",
+  "translation": "Hermann Choment. Allegedly Regine Choment. II, Springergasse 22",
+  "related": [
+   "sidonie-birth-1889",
+   "baden-1924"
+  ]
+ },
+ {
+  "id": "isak-birth-1824",
+  "title": "Isaak Weill, house 199",
+  "date": "7 May 1824",
+  "year": 1824,
+  "kind": "Birth register",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 745, Kamenice nad Lipou, 1824 to 1862, births, fol. 1, no. 3, scan 6 of 84",
+  "url": "https://vademecum.nacr.cz/vademecum/permalink?xid=5483f499-6961-4f4f-bb15-420cac2ed5f4&scan=dd0bfadee234133fbc01167f758165f6",
+  "people": [
+   "isak-weil",
+   "wolf-w",
+   "katharina-e"
+  ],
+  "place": "kamenitz",
+  "branch": "weil",
+  "lang": "German",
+  "related": [
+   "weil-statement-1833",
+   "gustav-birth-1869",
+   "isak-marriage-1853"
+  ],
+  "summary": "One of the first entries in the new Jewish register of Kamenitz. The old one had burned five years earlier.",
+  "facts": [
+   "Born on 7 May 1824 in Kamenitz, house 199, circumcised on 14 May",
+   "Father: Wolf Weil, merchant in Kamenitz",
+   "Mother: Katharina, born Epstein, of Kamenitz",
+   "Sandek: Elias Epstein, merchant in Kamenitz. Witness: Jacob Weill",
+   "Circumcised by Jakob Abeles of Neu Oetting. Midwife: Veronika Kalkus",
+   "Dark strokes cross the first entries on the page. Nothing explains them",
+   "The two strips are the left and right pages of one entry"
+  ],
+  "text": "7t May 824. 14t May. gebohren in Kamenitz Nro Cons 199. Isaak Weill. Wolf Weil Handelsmann in Kamenitz dessen eheleiblicher Vater. Katharina gebohrne Epstein von Kamenitz. Elias Epstein Handelsmann in Kamenitz, Jacob Weill als Zeugen. Veronika ⟨Kalkus⟩. Elias Epstein als Sandek. Jakob ⟨Abelles⟩ von Neuötting als Beschneider",
+  "translation": "7 May 1824. [Circumcised] 14 May. Born in Kamenitz, house no. 199. Isaak Weill. Wolf Weil, merchant in Kamenitz, his father in wedlock. Katharina, born Epstein, of Kamenitz. Elias Epstein, merchant in Kamenitz, and Jacob Weill as witnesses. Veronika ⟨Kalkus⟩ [midwife]. Elias Epstein as sandek. Jakob ⟨Abeles⟩ of Neu Oetting as circumciser"
+ },
+ {
+  "id": "weil-statement-1833",
+  "title": "A family tree from 1833",
+  "date": "21 Dec 1833",
+  "year": 1833,
+  "kind": "Statement",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 745, Kamenice nad Lipou, 1824 to 1862, births, fol. 6, no. 37, scan 11 of 84",
+  "url": "https://vademecum.nacr.cz/vademecum/permalink?xid=5483f499-6961-4f4f-bb15-420cac2ed5f4&scan=9483c2e2269e8a77a84d04e25c287761",
+  "people": [
+   "jakob-w",
+   "samuel-w",
+   "rebeka-f",
+   "wolf-w"
+  ],
+  "place": "kamenitz",
+  "branch": "weil",
+  "lang": "German",
+  "related": [
+   "isak-birth-1824"
+  ],
+  "summary": "The old Jewish register of Kamenitz burned in 1819. In 1833 Wolf's brother Jakob needed proof of his age, so three townsmen told the parish office what they remembered of the family, and someone drew its tree underneath.",
+  "facts": [
+   "The old register was destroyed by fire on 12 April 1819",
+   "Jakob Weil, the slaughterer, was the third son of Samuel Weil and Rebeka, born Fanta, from Zlonitz",
+   "Samuel's children: Wolf, about 46, living at house 199; Michael, 44; Jakob; Markus, 40; Maria, 38",
+   "Samuel was a son of Jakob Weil, brandy distiller and first Familiant of the town, and had one elder brother, Veit or Feischl",
+   "Witnesses: Karel Daněk and Matěj Straka, master clothmakers, and Matěj Macák, master butcher"
+  ],
+  "text": "Aussage der endesgefertigten Zeugen über die Abstammung und das Alter des Jakob Weil, Schächters in der Stadt Kamenitz … 21ten December 1833. In Ermanglung der alten Juden-Matrik, welche in der Stadt Kamenitz am 12. April 1819 ein Raub der Flamme geworden … der drittgeborene Sohn des zu Kamenitz … verstorbenen frühern Bestandmannes und Tabakverlegers Samuel Weil und der Rebeka gebornen ⟨Fanta⟩ aus Zlonitz, rakonitzer Kreises, vor ungefähr vierzig zwey Jahren also beiläufig im J. 1791 … geboren worden ist … Wolf Weil, erstgeborner Sohn und nun Familiant allhier N. 199 ungefähr 46 J. alt. Michael Weil, zweitgeborner Sohn … 44 J. Markus Weil, viertgeborner Sohn … 40 J. alt. Maria Weil, fünftgeborne Tochter … 38 J. alt … Samuel Weil, ein ehelich erzeugter Sohn des ebenfalls zu Kamenitz NC. 9 als Bestandmann und Brandweinbrenner und ersten Familianten allhier verstorbenen Jakob Weil gewesen, und nur einen einzigen Bruder, der der erstgeborne war, Namens Veith (Feischl) Weil hatte. … Stammbaum",
+  "translation": "Statement of the undersigned witnesses on the descent and age of Jakob Weil, slaughterer in the town of Kamenitz … 21 December 1833. In the absence of the old Jewish register, which fell prey to the flames in the town of Kamenitz on 12 April 1819 … [he] was born about forty-two years ago, so roughly in 1791, the third son of the late Samuel Weil, former leaseholder and tobacco dealer, and of Rebeka, born ⟨Fanta⟩, from Zlonitz in the Rakonitz district … Wolf Weil, first-born son and now Familiant here, no. 199, about 46 years old. Michael Weil, second son … 44. Markus Weil, fourth son … 40. Maria Weil, fifth-born, a daughter … 38 … Samuel Weil was a son born in wedlock of Jakob Weil, who also died in Kamenitz, at house 9, leaseholder, brandy distiller and first Familiant here, and he had only one brother, the first-born, named Veith (Feischl) Weil. … Family tree"
+ },
+ {
+  "place": "kamenitz",
+  "branch": "weil",
+  "lang": "German",
+  "id": "isak-marriage-1850",
+  "title": "Isak's first marriage",
+  "date": "22 Jan 1850",
+  "year": 1850,
+  "kind": "Marriage register",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 745, Kamenice nad Lipou, 1824 to 1862, marriages, no. 18, scan 57 of 84",
+  "url": "https://vademecum.nacr.cz/vademecum/permalink?xid=5483f499-6961-4f4f-bb15-420cac2ed5f4&scan=805028c41d69c8e1214e862556247196",
+  "people": [
+   "isak-weil",
+   "wolf-w",
+   "katharina-e"
+  ],
+  "related": [
+   "antonia-death-1852",
+   "isak-marriage-1853"
+  ],
+  "summary": "Before Elisabeth, Isak was married to Antonia Schneider of Humpoletz. She lived only two years more.",
+  "facts": [
+   "Married in Kamenitz on 22 January 1850",
+   "Isak Weil, 25, son of Wolf Weil of Kamenitz and Katharina, born Epstein, from Kalladei",
+   "Antonia Schneider, 22, daughter of Jakob Schneider of Humpoletz and Anna, born Freund",
+   "Witnesses: Philipp Morawetz and Jakob Grünwald"
+  ],
+  "text": "18. Oberamt Kamenitz 29. Dezber 1849 N.E. 1313. Isak Weil, Sohn des Wolf Weil aus Kamenitz u. der Katharina geb. Epstein aus ⟨Kalladei⟩, 25, ledig. Antonia Schneider, Tochter des Jakob Schneider aus Humpoletz u. der Anna geb. ⟨Freund⟩, 22, ledig. 5. 12. 19. Januar 1850 Kamenitz. 22. Januar 1850 Kamenitz. Budweis. M. Simon ⟨Bergler⟩, Religionsweiser zu Kamenitz NC. 201. Philipp Morawetz, Jakob Grünwald, Zeugen",
+  "translation": "No. 18. Permit of the Kamenitz district office, 29 December 1849, no. 1313. Isak Weil, son of Wolf Weil of Kamenitz and of Katharina, born Epstein, from ⟨Kalladei⟩, 25, single. Antonia Schneider, daughter of Jakob Schneider of Humpoletz and of Anna, born ⟨Freund⟩, 22, single. Banns on 5, 12 and 19 January 1850, Kamenitz. Married 22 January 1850, Kamenitz. Budweis district. M. Simon ⟨Bergler⟩, religious teacher, Kamenitz, house 201. Philipp Morawetz, Jakob Grünwald, witnesses"
+ },
+ {
+  "place": "kamenitz",
+  "branch": "weil",
+  "lang": "German",
+  "id": "antonia-death-1852",
+  "title": "Antonia Weil, house 73",
+  "date": "21 Feb 1852",
+  "year": 1852,
+  "kind": "Death register",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 745, Kamenice nad Lipou, 1824 to 1862, deaths, fol. 17, no. 60, scan 76 of 84",
+  "url": "https://vademecum.nacr.cz/vademecum/permalink?xid=5483f499-6961-4f4f-bb15-420cac2ed5f4&scan=1cec6c49558e2395f4cba8d7639ce374",
+  "people": [
+   "isak-weil"
+  ],
+  "related": [
+   "isak-marriage-1850",
+   "isak-marriage-1853"
+  ],
+  "summary": "Isak lost his twins and his first wife within four weeks. The twins are the two entries just above this one on the page.",
+  "facts": [
+   "Antonia Weil, 25, wife of Isak Weil, a cloth dealer in Kamenitz, house 73",
+   "Died on 21 February 1852, buried on 23 February",
+   "Cause: a heart defect",
+   "Isak's twins, a girl and a boy, died on 28 and 31 January, a few days old and not yet named"
+  ],
+  "text": "60/3. 21. Feber 1852, Kamenitz 73. 23. Feber 1852, Kamenitz. Antonia Weil geb. [leer], Eheweib des Isak Weil, Schnittwarenhändlers zu Kamenitz N. 73. weiblich, 25, verheiratet. Organischer Herzfehler",
+  "translation": "No. 60/3. 21 February 1852, Kamenitz, house 73. [Buried] 23 February 1852, Kamenitz. Antonia Weil, born [left blank], wife of Isak Weil, cloth dealer in Kamenitz, house 73. Female, 25, married. Organic heart defect"
+ },
+ {
+  "place": "kamenitz",
+  "branch": "weil",
+  "lang": "German",
+  "id": "isak-marriage-1853",
+  "title": "Isak and Elisabeth marry",
+  "date": "12 Jan 1853",
+  "year": 1853,
+  "kind": "Marriage register",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 745, Kamenice nad Lipou, 1824 to 1862, marriages, fol. 12, no. 24, scan 58 of 84",
+  "url": "https://vademecum.nacr.cz/vademecum/permalink?xid=5483f499-6961-4f4f-bb15-420cac2ed5f4&scan=c6d574194b7b643a1d4165a10574cc16",
+  "people": [
+   "isak-weil",
+   "elisabeth-j",
+   "wolf-w",
+   "katharina-e",
+   "simon-j",
+   "anna-p"
+  ],
+  "related": [
+   "isak-birth-1824",
+   "gustav-birth-1869",
+   "antonia-death-1852"
+  ],
+  "summary": "The entry that joins the family of Kamenitz to Gustav. It names both fathers, Wolf Weil and the goldsmith Simon Jolesch.",
+  "facts": [
+   "Married in Kamenitz on 12 January 1853",
+   "Isak Weil, 28, widower, son of Wolf Weil, merchant in Kamenitz, and Katharina, born Kafka, from Kalladei",
+   "Elisabeth Jolesch, 24, daughter of Simon Jolesch, goldsmith in Goltsch-Jenikau, and Eva, born Pasowsky",
+   "Two names differ from other records. Katharina is Epstein in 1824 and 1850, and Elisabeth's mother is Anna in 1869",
+   "Witnesses: Jakob Weil, merchant, house 73, and Philipp Morawetz, butcher"
+  ],
+  "text": "24. Gemeindevorstand 6. August 1852. NE. 777. Isak Weil, Sohn des Wolf Weil, Handelsmanns in Kamenitz u. der Katharina geb. Kafka aus ⟨Kalladei⟩, 28, Wittwer. Elisabeth ⟨Jolsch⟩, Tochter des Simon ⟨Jolsch⟩, Goldarbeiters in G. Jenikau u. der Eva geb. ⟨Pazowsky⟩ aus ⟨Kauřim⟩, 24, ledig. 5. 6. 9. September 1852 Kamenitz & Goltsch-Jenikau. 12. Januar 1853 Kamenitz. Budweis. Simon ⟨Bergler⟩, Religionsweiser zu Ktz N. 201. Jakob Weil, Handelsmann zu Ktz N. 73. Philipp Morawetz, Fleischer zu Ktz N. 24, als Zeugen",
+  "translation": "No. 24. Permit of the town council, 6 August 1852, no. 777. Isak Weil, son of Wolf Weil, merchant in Kamenitz, and of Katharina, born Kafka, from ⟨Kalladei⟩, 28, widower. Elisabeth ⟨Jolsch⟩, daughter of Simon ⟨Jolsch⟩, goldsmith in Goltsch-Jenikau, and of Eva, born ⟨Pazowsky⟩, from ⟨Kauřim⟩, 24, single. Banns on 5, 6 and 9 September 1852, Kamenitz and Goltsch-Jenikau. Married 12 January 1853, Kamenitz. Budweis district. Simon ⟨Bergler⟩, religious teacher, Kamenitz, house 201. Jakob Weil, merchant, Kamenitz, house 73, and Philipp Morawetz, butcher, Kamenitz, house 24, as witnesses"
+ },
+ {
+  "id": "gustav-birth-1869",
+  "title": "Gustav, grandson of a goldsmith",
+  "date": "29 Mar 1869",
+  "year": 1869,
+  "kind": "Birth register",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 704, Jindřichův Hradec, births 1846 to 1872, fol. 83, no. 165, scan 85 of 103",
+  "url": "https://vademecum.nacr.cz/vademecum/permalink?xid=5b43f80c-8955-4f2a-b4ff-4ff6d2501b20&scan=d12b6f097e4176593b1d5f1c9718e84d",
+  "people": [
+   "gustav",
+   "isak-weil",
+   "elisabeth-j",
+   "simon-j",
+   "anna-p"
+  ],
+  "place": "neuhaus",
+  "branch": "weil",
+  "lang": "German",
+  "related": [
+   "martha-birth-1902",
+   "gustav-death-1913",
+   "isak-birth-1824",
+   "isak-marriage-1853"
+  ],
+  "summary": "Gustav's birth entry in the Jewish register of Neuhaus. It names his parents and his mother's parents, and shows his grandfather Simon holding him as sandek.",
+  "facts": [
+   "Born on 29 March 1869 at Neuhaus no. 1, circumcised on 5 April",
+   "Father: Isak Weil from Kamenitz, merchant in Neuhaus",
+   "Mother: Elisabeth, daughter of the goldsmith Simon Jolesch of Neuhaus and Anna, born Pasowsky",
+   "Sandek: Simon Jolesch",
+   "Circumcised by Isak Hesky, surgeon in Kamenitz. Midwife: Antonia Kadensky",
+   "The child belongs to Kamenitz, as on Martha's form of 1902",
+   "The picture joins parts of the left and right pages. The writing runs sideways in the book and has been turned"
+  ],
+  "text": "165. 29t März 1869 No. 1 Neuhaus. 5t April 1869 Neuhaus. Gustav, männlich. Isak Weil aus Kamenitz Handelsmann zu Neuhaus. Elisabeth Tochter des Goldarbeiters Simon Jolesch zu Neuhaus und der Anna geborene Pasowsky. Simon Jolesch Goldarbeiter zu Neuhaus als Sandek, David ⟨Jelinek⟩ ⟨Path⟩. Isak Hesky Wundarzt zu Kamenitz. Antonia ⟨Kadensky⟩. Kamenitz",
+  "translation": "No. 165. 29 March 1869, house 1, Neuhaus. [Circumcised] 5 April 1869, Neuhaus. Gustav, male. Isak Weil from Kamenitz, merchant in Neuhaus. Elisabeth, daughter of the goldsmith Simon Jolesch of Neuhaus and of Anna, born Pasowsky. Simon Jolesch, goldsmith in Neuhaus, as sandek, David ⟨Jelinek⟩, ⟨godfather⟩. Isak Hesky, surgeon in Kamenitz. Antonia ⟨Kadensky⟩ [midwife]. Kamenitz"
+ },
+ {
+  "id": "martha-birth-1902",
+  "title": "Martha is born",
+  "date": "2 Jun 1902",
+  "year": 1902,
+  "kind": "Birth form",
+  "ref": "Vienna Jewish community registers, on FamilySearch (sign-in needed). Birth notices 1902, Y 1326, image 660. Also entered in Births Y 1902, no. 1326",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9BKR-N6G",
+  "people": [
+   "martha",
+   "gustav",
+   "olga"
+  ],
+  "place": "vienna",
+  "branch": "weil",
+  "summary": "The form gives both parents' birth dates and birthplaces, and the day and town of their wedding.",
+  "facts": [
+   "Father: Gustav Weil, business employee, born in Neuhaus, Bohemia, 29 March 1869",
+   "Mother: Olga, born Herman in Blatto near Kohljanowitz, 29 November 1874",
+   "Vienna VIII, Blindengasse 18",
+   "Parents married at Pardubitz, 12 August 1900"
+  ],
+  "lang": "German",
+  "text": "2ten Juni 1902. Martha, weiblich, ehelich. Gustav Weil, Geschäftsangestellter, geb. zu Neuhaus Böhmen, am 29. März 1869, zuständig nach Kamenitz a/L. Olga Weil geborene Herman, geboren am 29 November 1874 in Blatto bei Kohljanovitz Böhmen. VIII Blindengasse Nr. 18 … am 12/8 1900 zu Pardubitz",
+  "translation": "2 June 1902. Martha, female, legitimate. Gustav Weil, business employee, born in Neuhaus, Bohemia, on 29 March 1869, belonging to Kamenitz an der Linde. Olga Weil, born Herman, on 29 November 1874 in Blatto near Kohljanowitz, Bohemia. VIII, Blindengasse 18 … [married] on 12 August 1900 at Pardubitz",
+  "related": [
+   "gustav-death-1913",
+   "cm1-lebenslauf",
+   "olga-police-1940"
+  ]
+ },
+ {
+  "id": "gustav-death-1913",
+  "title": "Gustav's death entry",
+  "date": "14 Apr 1913",
+  "year": 1913,
+  "kind": "Death register",
+  "ref": "Vienna Jewish community registers, on FamilySearch (sign-in needed). Deaths 1913, no. 780, p. 94, film 005274414, image 396",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-L1VV-Y3M",
+  "people": [
+   "gustav"
+  ],
+  "place": "vienna",
+  "branch": "weil",
+  "summary": "The register ties the burial of April 1913 to the right man: Gustav Weil, agent, born in Neuhaus.",
+  "facts": [
+   "Died 14 April 1913, buried 16 April in the Central Cemetery",
+   "Born 1869 in Neuhaus, Bohemia",
+   "Died in the Steinhof hospital. Home: XV, Urban-Loritz-Platz 5"
+  ],
+  "lang": "German",
+  "text": "Gustav Weil, Agent, mosaisch, aus Neuhaus in Böhmen gebürtig, nach Wien zuständig … Landes Anstalt Steinhof, XV Urban Loritz Platz 5",
+  "translation": "Gustav Weil, agent, Jewish, born in Neuhaus in Bohemia, belonging to Vienna … Steinhof provincial institution; XV, Urban-Loritz-Platz 5",
+  "related": [
+   "martha-birth-1902",
+   "gustav-burial"
+  ]
+ },
+ {
+  "id": "court-report-1922",
+  "title": "A police case at Westbahnstrasse 41",
+  "date": "23 Feb 1922",
+  "year": 1922,
+  "kind": "Newspaper report",
+  "ref": "Neues Wiener Journal, 23 February 1922, p. 5. ANNO, Austrian National Library. The Ostdeutsche Rundschau printed the same police report that day, p. 4",
+  "url": "https://data.onb.ac.at/ANNO/nwj19220223",
+  "people": [
+   "olga",
+   "isidor",
+   "georg-h"
+  ],
+  "place": "vienna",
+  "branch": "weil",
+  "summary": "A housemaid of the Bunzls told the police that Georg Hermann, Isidor's brother-in-law, had raped her in the summer of 1921, and that she was then made to have an abortion, which was a crime at the time. Hermann was arrested and denied it firmly. Olga admitted sending for the midwife. This is a newspaper account of an accusation. The outcome of the case has not been found.",
+  "facts": [
+   "Georg Hermann, 31, director of a knitwear and glove factory in Pardubice. Handed to the court on 22 February",
+   "Isidor Bunzl, 47, said he paid the woman to stop what he called extortion. She called it hush money",
+   "Isidor and Olga were not held, but were reported to the prosecutor",
+   "The woman's name is covered here on purpose"
+  ],
+  "lang": "German",
+  "text": "… den 31jährigen Direktor der Hütteldorfer Trikotage- und Handschuhfabrik G. m. b. H. in Pardubitz Georg Hermann … den 47jährigen Pelzhändler Isidor Bunzl und seine Frau, die 47jährige Olga Bunzl, VII., Westbahnstraße 41 wohnhaft … Dagegen leugnet Georg Hermann entschieden … Hermann wurde am 22. d. M. dem Landesgerichte eingeliefert.",
+  "translation": "… the 31-year-old director of the Hütteldorf knitwear and glove factory in Pardubitz, Georg Hermann … the 47-year-old fur dealer Isidor Bunzl and his wife, Olga Bunzl, 47, living at VII, Westbahnstrasse 41 … Georg Hermann, on the other hand, firmly denies … Hermann was handed to the provincial court on the 22nd of this month.",
+  "related": [
+   "olga-fur-1926",
+   "testimony-olga"
+  ]
+ },
+ {
+  "id": "baden-1924",
+  "title": "A hotel room in Baden",
+  "date": "5 Dec 1924",
+  "year": 1924,
+  "kind": "Newspaper report",
+  "ref": "Badener Bezirks-Blatt, 5 December 1924, p. 4. ANNO, Austrian National Library. Also Wiener Morgenzeitung, 7 December 1924, p. 7",
+  "url": "https://data.onb.ac.at/ANNO/bbb19241205",
+  "people": [
+   "hermann-c"
+  ],
+  "place": "baden",
+  "branch": "choment",
+  "summary": "Hermann Choment, a merchant from Vienna, tried to take his own life in a hotel in Baden. The staff found him unconscious and he was taken to hospital. He had asked in writing that his bill and his debts be paid from the money in his wallet. He is probably Oskar's brother.",
+  "facts": [
+   "Aged 32 by the newspaper",
+   "The surname is very rare in Vienna, and a Hermann Choment was born there in 1891",
+   "Whether he recovered is not known"
+  ],
+  "lang": "German",
+  "text": "Vor zwei Tagen hatte sich in einem hiesigen Hotel der 32jährige Kaufmann Hermann Choment aus Wien einlogiert. … fand ihn in bewußtlosem Zustande im Bette auf. … Der Genannte soll auch schriftlich verfügt haben, daß von dem in der Brieftasche befindlichen Gelde die Hotelrechnung und seine sonstigen Verpflichtungen beglichen werden mögen.",
+  "translation": "Two days ago the 32-year-old merchant Hermann Choment of Vienna took a room in a local hotel. … found him unconscious in bed. … He is also said to have left written instructions that the hotel bill and his other debts be settled from the money in his wallet.",
+  "related": [
+   "hermann-birth-1891"
+  ]
+ },
+ {
+  "id": "photo-rena-oskar",
+  "title": "Rena and Oskar in Basel",
+  "date": "between 1938 and 1946",
+  "year": 1943,
+  "kind": "Photograph",
+  "ref": "Family photograph, from a post by her family, 21 April 2020, supplied by Ido",
+  "people": [
+   "renee",
+   "oskar"
+  ],
+  "place": "basel",
+  "branch": "choment",
+  "summary": "Rena stands behind her father in a doorway in Basel. It is the only photograph of Oskar in the archive.",
+  "facts": [
+   "Identified by Rena's family",
+   "Taken after the escape of 1938 and before Oskar's death"
+  ],
+  "related": [
+   "krankenkasse-family",
+   "cm1-lebenslauf"
+  ]
+ },
+ {
+  "id": "residents-1934",
+  "title": "14 Laižuvos Street",
+  "date": "1933–37",
+  "year": 1934,
+  "kind": "Residents list",
+  "ref": "Lithuanian Central State Archives, LCVA 1022/2/31 and 1022/2/32, Mažeikiai residents, through the LitvakSIG All-Lithuania Database on JewishGen. Index only: the page itself does not open for viewing on the archive's site",
+  "url": "https://www.jewishgen.org/databases/lithuania/",
+  "people": [
+   "binyamin",
+   "rivka",
+   "nechama-s",
+   "beila-s",
+   "frida",
+   "aharon",
+   "aharon-s",
+   "nachman-g"
+  ],
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "summary": "The town kept a list of who lived where and who left. It has the whole Schulman household at one address, and it dates the two departures that saved Nechama and Aharon.",
+  "facts": [
+   "Benyamin, son of Aaron, head of household, merchant, born 1878 in Mažeikiai",
+   "Rebecca, daughter of Nakhman, born 1885 in Mažeikiai, died 18 February 1937",
+   "Nekhama, born 25 August 1910, emigrated to Palestine 16 April 1935",
+   "Beila, daughter of Benyamin, born 1912, single, listed in February 1933",
+   "Frida, born 1914",
+   "Aaron, son, born 1916 in Mažeikiai, worker, emigrated to Italy 12 February 1936",
+   "Pesia, who was twelve in 1934, is not among the index entries",
+   "The column with the passport numbers is left out of the picture"
+  ],
+  "related": [
+   "binyamin-death-1939",
+   "rivka-death-1937",
+   "mazeikiai-list",
+   "postcard-schulman"
+  ]
+ },
+ {
+  "id": "binyamin-witness-1936",
+  "title": "A witness for a neighbour's daughter",
+  "date": "1936",
+  "year": 1936,
+  "kind": "Register index",
+  "ref": "Kaunas Regional State Archives, KRA/66/1, protocol of 1936 kept in another person's passport file, through LitvakSIG on JewishGen. Index only",
+  "url": "https://www.jewishgen.org/databases/lithuania/",
+  "people": [
+   "binyamin"
+  ],
+  "place": "mazeikiai",
+  "branch": "schulman",
+  "summary": "Benjamin Shulman of Mažeikiai gave evidence, with three other townspeople, when a young woman applied for a passport. The page carries his signature, which would be the first sure sample of his hand.",
+  "facts": [
+   "Named as Shulman / Šulmanas, Benjamin, Mažeikiai",
+   "Index comment: 'testimony; signature'",
+   "No age, father or address is given. He is probably our Binyamin, the only Benjamin Shulman found in the town",
+   "The page itself has not been seen"
+  ],
+  "related": [
+   "residents-1934",
+   "postcard-schulman"
+  ]
+ },
+ {
+  "id": "haselnuss-1900",
+  "title": "A grandfather as witness",
+  "date": "25 Jul 1900",
+  "year": 1900,
+  "kind": "Birth register",
+  "ref": "AGAD Warsaw, 1/300/2365, Trembowla Jewish births, 1900 no. 65, image 187",
+  "url": "http://www.agad.gov.pl/inwentarze/Mojz300x.xml",
+  "people": [
+   "brana-h",
+   "moses-g",
+   "fani"
+  ],
+  "place": "boryczowka",
+  "branch": "gazelnus",
+  "summary": "The birth of Brana's son in Boryczówka. The mother's column names her parents, Mojżesz and Feiga. In the witness's column stands a Mojżesz Haselnuss of the same village.",
+  "facts": [
+   "Child: Srul Feiwisz, born 25 July 1900",
+   "Mother: Brana, daughter of Mojżesz and Feiga Haselnuss, day labourer in Boryczówka",
+   "Witness: Mojżesz Haselnuss of Boryczówka, probably her father, so alive on 2 August 1900",
+   "Father, by his own declaration: Abraham Dawid Hahn",
+   "The index names only the mother, so a search for Moses finds nothing"
+  ],
+  "lang": "Polish",
+  "text": "Brana córka Mojżesza i Feigi Haselnuss zarobnika w Boryczówce. … Mojżesz Haselnuss z Boryczówki",
+  "translation": "Brana, daughter of Mojżesz and Feiga Haselnuss, day labourer in Boryczówka. … Mojżesz Haselnuss of Boryczówka",
+  "related": [
+   "haselnuss-daughters",
+   "haselnuss-1907",
+   "marriage-1916"
+  ]
+ },
+ {
+  "id": "haselnuss-daughters",
+  "title": "Margule, Ettel, Cywia",
+  "date": "1888–98",
+  "year": 1895,
+  "kind": "Birth register",
+  "ref": "AGAD Warsaw, fond 300. Strusów births, 1/300/1242, 1888 no. 45; Trembowla births, 1/300/2365, 1895 no. 112 and 1898 no. 78",
+  "url": "http://www.agad.gov.pl/inwentarze/Mojz300x.xml",
+  "people": [
+   "margule-h",
+   "ettel-h",
+   "cywia-h",
+   "moses-g",
+   "fani"
+  ],
+  "place": "boryczowka",
+  "branch": "gazelnus",
+  "summary": "Three entries from two registry offices. Each names the mother as a daughter of Moses and Feige Haselnuss of Boryczówka.",
+  "facts": [
+   "1888: Margule, 'daughter of Moses and Feige Heisennus of Bryczowka', mother of Bruche",
+   "1895: Ettel, daughter of Mojżesz and Feiga Haselnuss, labourer, Boryczówka",
+   "1898: Cywia, daughter of Mojżesz and Feiga Haselnuss, labourer in Boryczówka",
+   "Eleven such entries were read, from 1888 to 1907. In 1898 the Strusów clerk wrote the village as Boroczówka, close to the Boraczówce of Josef's entry in 1916"
+  ],
+  "lang": "Polish",
+  "text": "Margule corka Moses i Feige Heisennus z Bryczowka.\nEttel córka Mojżesza i Feigy Haselnuss zarobnika Boryczówka.\nCywia córka Mojżesza i Feigi Haselnuss zarobnika w Boryczówce",
+  "translation": "Margule, daughter of Moses and Feige Heisennus of Bryczowka.\nEttel, daughter of Mojżesz and Feiga Haselnuss, labourer, Boryczówka.\nCywia, daughter of Mojżesz and Feiga Haselnuss, labourer in Boryczówka",
+  "related": [
+   "haselnuss-1900",
+   "haselnuss-1907",
+   "marriage-1916"
+  ]
+ },
+ {
+  "id": "haselnuss-1907",
+  "title": "Feiga Rachel",
+  "date": "Oct 1907",
+  "year": 1907,
+  "kind": "Birth register",
+  "ref": "AGAD Warsaw, 1/300/2975, Trembowla Jewish births, 1907 no. 59, image 89, detail",
+  "url": "http://www.agad.gov.pl/inwentarze/Mojz300x.xml",
+  "people": [
+   "brana-h",
+   "moses-g",
+   "fani"
+  ],
+  "place": "boryczowka",
+  "branch": "gazelnus",
+  "summary": "The entry for Brana's daughter Beila Eidel is the only one that gives her mother two names, and the only one that calls her father a farmer.",
+  "facts": [
+   "Mother: Brana, daughter of Moses and Feiga ⟨Rachel⟩ Haselnuss",
+   "Moses is a gospodarz, a farmer or householder, in Boryczówka",
+   "The hand is hurried. Rachel is read with fair confidence"
+  ],
+  "lang": "Polish",
+  "text": "Brana córka Mosesa i Feigy ⟨Rachel⟩ Haselnuss gospodarz Boryczówce",
+  "translation": "Brana, daughter of Moses and Feiga ⟨Rachel⟩ Haselnuss, farmer, Boryczówka",
+  "related": [
+   "haselnuss-1900",
+   "marriage-1916"
+  ]
+ },
+ {
+  "id": "marriage-1900",
+  "title": "Gustav and Olga's marriage",
+  "date": "12 Aug 1900",
+  "year": 1900,
+  "kind": "Marriage register",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 1516, Pardubice, marriages 1869 to 1949, fol. 13, no. 131, scan 21 of 175",
+  "url": "https://vademecum.nacr.cz/vademecum/",
+  "people": [
+   "gustav",
+   "olga",
+   "adolf-h",
+   "amalie-l",
+   "isak-weil",
+   "elisabeth-j"
+  ],
+  "place": "pardubice",
+  "branch": "weil",
+  "lang": "German",
+  "summary": "One entry names both couples of parents. Olga's father Adolf lived in Pardubice, and an Adolf Hermann of Pardubice signed as a witness.",
+  "facts": [
+   "Married on 12 August 1900 in Pardubice by Rabbi Adolf Hähnadl",
+   "Groom: Gustav Weil, 31 years and 4 months, born in Neuhaus, living in Vienna. Son of the late Weil, merchant in Neuhaus, and Elisabeth",
+   "Bride: Olga Hermann, 25 years and 8 months, born in Blato, living in Pardubice. Daughter of Adolf Hermann of Pardubice and Amalie, born Landauer",
+   "Banns in Vienna and Pardubice on 21 and 28 July and 4 August",
+   "Witnesses: Adolf Hermann of Pardubice, and Filipp Weil, a jeweller in Vienna",
+   "The names of the groom's parents are blurred on the scan. His father's first name and his mother's maiden name are marked as uncertain"
+  ],
+  "text": "131. Gustav Weil, geb. in Neuhaus, ⟨Handlungsagent⟩ in Wien, Sohn d. sel. Handelsmannes ⟨Isak⟩ Weil in Neuhaus (Böhm.) u. d. ⟨Ehegattin⟩ Elisabeth, geborn. ⟨Jolesch⟩. … Olga Hermann, geb. in Blato (⟨Kuttenberg⟩), wohnh. in Pardubitz, Tochter d. ⟨Herrn⟩ Adolf Hermann in Pardubitz u. dessen Ehg. Amalie geb. Landauer. … 12. August 1900, Pardubitz. Adolf Hähnadl, Rabbiner in Pardubitz. Adolf Hermann, Pardubitz. Filipp Weil, Juwelier, Wien. Neuhaus (Böhmen)",
+  "translation": "131. Gustav Weil, born in Neuhaus, ⟨business agent⟩ in Vienna, son of the late merchant ⟨Isak⟩ Weil in Neuhaus (Bohemia) and of ⟨his wife⟩ Elisabeth, born ⟨Jolesch⟩. … Olga Hermann, born in Blato (⟨Kuttenberg⟩), living in Pardubitz, daughter of ⟨Mr⟩ Adolf Hermann in Pardubitz and his wife Amalie, born Landauer. … 12 August 1900, Pardubitz. Adolf Hähnadl, rabbi in Pardubitz. Adolf Hermann, Pardubitz. Filipp Weil, jeweller, Vienna. Neuhaus (Bohemia)",
+  "related": [
+   "martha-birth-1902",
+   "gustav-birth-1869",
+   "olga-police-1940"
+  ]
+ },
+ {
+  "id": "marriage-1868",
+  "title": "Adolf and Amalie's marriage",
+  "date": "15 Dec 1868",
+  "year": 1868,
+  "kind": "Marriage register",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 2262, Uhlířské Janovice, marriages from 1862, fol. 4, no. 80, scan 7 of 140",
+  "url": "https://vademecum.nacr.cz/vademecum/",
+  "people": [
+   "adolf-h",
+   "amalie-l",
+   "joachim-h",
+   "anna-sd",
+   "isak-l",
+   "rosalia-m"
+  ],
+  "place": "janovice",
+  "branch": "weil",
+  "lang": "German",
+  "summary": "The entry names Olga's four grandparents. The bride was nineteen.",
+  "facts": [
+   "Married on 15 December 1868 in Kohljanowitz, today Uhlířské Janovice",
+   "Groom: Adolf Herrmann, 24 years and 11 months, single. Son of Joachim Herrmann of Rattay and Anna Seidlitz of ⟨Senftenberg⟩",
+   "Bride: Amalie Landauer, 19 years and 2 months, single. Daughter of Isak Landauer, a trader in Patzau, and Rosalia Mautner of Sudoměřice",
+   "Permit from the district office in Kuttenberg, 22 November 1868",
+   "Banns in Kohljanowitz and Patzau on 28 November, 5 and 12 December",
+   "Witnesses: ⟨Herr. Stransky⟩ and Marcus Weil"
+  ],
+  "text": "80. Ehemeldschein der k.k. Bezirkshauptmannschaft Kuttenberg 22. Nov. 1868. … Adolf Herrmann, Sohn d. Joachim Herrmann a. Rattay u. d. Anna Seidlitz aus ⟨Senftenberg⟩. … Amalie Landauer, Tochter d. Isak Landauer, Handelsman Patzau u. d. Rosali Mautner aus Sudomeritz, Taborer Kreis. … 15 Dezember 1868 Kohljanowitz",
+  "translation": "80. Marriage permit of the district office in Kuttenberg, 22 Nov 1868. … Adolf Herrmann, son of Joachim Herrmann of Rattay and of Anna Seidlitz of ⟨Senftenberg⟩. … Amalie Landauer, daughter of Isak Landauer, trader in Patzau, and of Rosali Mautner of Sudoměřice, Tábor district. … 15 December 1868, Kohljanowitz",
+  "related": [
+   "amalie-birth-1849",
+   "olga-birth-1874",
+   "marriage-1900"
+  ]
+ },
+ {
+  "id": "amalie-birth-1849",
+  "title": "Amalie's birth",
+  "date": "9 Oct 1849",
+  "year": 1849,
+  "kind": "Birth register",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 1500, Pacov, births 1841 to 1854, no. 78, scan 38 of 76",
+  "url": "https://vademecum.nacr.cz/vademecum/",
+  "people": [
+   "amalie-l",
+   "isak-l",
+   "rosalia-m",
+   "bernard-l",
+   "judith-r",
+   "joachim-m",
+   "ludmila-s",
+   "juda-r",
+   "salomon-st"
+  ],
+  "place": "pacov",
+  "branch": "weil",
+  "lang": "German",
+  "summary": "The clerk wrote down both parents, all four grandparents, and the fathers of both grandmothers.",
+  "facts": [
+   "Born on 9 October 1849 in Patzau, today Pacov, and named in the synagogue there on 20 October",
+   "Father: Isak, son of Bernard Landauer, trader in Patzau, and Judith, daughter of Juda Rosenbaum of Patzau",
+   "Mother: Rosalia, daughter of Joachim Mautner of Sudoměřice and Ludmila, daughter of Salomon Stránský of ⟨Kwiztusch⟩",
+   "Named by Jakob Stern, beadle of the synagogue in Patzau"
+  ],
+  "text": "78. … 9t⟨en⟩ Oktober 1849 … Patzau … Amalia, 1 ehelich. Isak, ehelicher Sohn des Bernard Landauer Handelsman zu Patzau u. der Mutter Judith Tochter des Juda Rosenbaum aus Patzau. Rosalia Tochter des Joachim Mautner aus Sudomeritz Gut ⟨Nemischl⟩ Taborer Kreis und der Mutter Ludmila Tochter des Salomon Stránský aus ⟨Kwiztusch⟩ … Jakob Stern Schames zu Patzau Namensbeileger",
+  "translation": "78. … 9 October 1849 … Patzau … Amalia, legitimate. Isak, legitimate son of Bernard Landauer, trader in Patzau, and of the mother Judith, daughter of Juda Rosenbaum of Patzau. Rosalia, daughter of Joachim Mautner of Sudoměřice, estate of ⟨Nemyšl⟩, Tábor district, and of the mother Ludmila, daughter of Salomon Stránský of ⟨Kwiztusch⟩ … Named by Jakob Stern, beadle in Patzau",
+  "related": [
+   "marriage-1868",
+   "olga-birth-1874"
+  ]
+ },
+ {
+  "id": "olga-birth-1874",
+  "title": "Olga's birth",
+  "date": "29 Nov 1874",
+  "year": 1874,
+  "kind": "Birth register",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 2261, Uhlířské Janovice, births 1860 to 1944, fol. 39, no. 96, scan 45 of 204",
+  "url": "https://vademecum.nacr.cz/vademecum/",
+  "people": [
+   "olga",
+   "adolf-h",
+   "amalie-l",
+   "isak-l",
+   "rosalia-m"
+  ],
+  "place": "blato",
+  "branch": "weil",
+  "lang": "German",
+  "summary": "Olga was born on an estate farm in Blato that her father rented.",
+  "facts": [
+   "Born on 29 November 1874 in Blato, named on 12 December",
+   "Father: Adolf Herrmann, tenant of the estate farm in Blato",
+   "Mother: Amalie, daughter of Isak Landauer of Patzau and Rosalia, born Mautner, of Sudoměřice",
+   "Witnesses: Marcus Weil and Marcus Schulhof",
+   "The last digit of the day is not clear. Martha's birth form of 1902 gives the 29th"
+  ],
+  "text": "96. ⟨29⟩ November 1874 Blatta … 12 Dezber 1874 … Olga, 1 ehelich. Adolf Herrman Hofpächter in Blato. Amalie Tochter d. Isak Landauer in Patzau und der Rosalia geborene Mautner a. Sudomeritz. Marc. Weil, Marc. Schulhof Zeugen",
+  "translation": "96. ⟨29⟩ November 1874, Blato … 12 December 1874 … Olga, legitimate. Adolf Herrmann, tenant of the estate farm in Blato. Amalie, daughter of Isak Landauer in Patzau and of Rosalia, born Mautner, of Sudoměřice. Marcus Weil, Marcus Schulhof, witnesses",
+  "related": [
+   "marriage-1868",
+   "herrmann-sisters",
+   "marriage-1900"
+  ]
+ },
+ {
+  "id": "herrmann-sisters",
+  "title": "Helene and Augustine, Olga's sisters",
+  "date": "1870 and 1872",
+  "year": 1870,
+  "kind": "Birth register",
+  "ref": "National Archives, Prague, NAD 167 (HBMa), inv. no. 2261, Uhlířské Janovice, births 1860 to 1944, fol. 24, nos. 7 and 10, scan 28 of 204",
+  "url": "https://vademecum.nacr.cz/vademecum/",
+  "people": [
+   "helene-h",
+   "augustine-h",
+   "adolf-h",
+   "amalie-l",
+   "isak-l",
+   "rosalia-m"
+  ],
+  "place": "blato",
+  "branch": "weil",
+  "lang": "German",
+  "summary": "Two older girls were born in Blato to the same parents.",
+  "facts": [
+   "No. 7: Helene, born ⟨13⟩ November 1870 in Blato",
+   "No. 10: Augustine, born ⟨18⟩ April 1872 in Blato",
+   "In both entries Amalie is the daughter of Isak Landauer of Patzau and Rosalia Mautner of Sudoměřice"
+  ],
+  "text": "7. ⟨13⟩ Novbr 1870 Blatto … Helene. Adolf Herrman ⟨Hofpächter⟩ in Blatto. Amalie Tochter d. Isak Landauer in Patzau u. d. Rosalia Mautner aus Sudomeritz, Taborer Kreis. … 10. ⟨18⟩ April 1872 Blatto … Augustine. Adolf Herrman Hofpächter in Blatto",
+  "translation": "7. ⟨13⟩ November 1870, Blato … Helene. Adolf Herrmann, ⟨tenant of the estate farm⟩ in Blato. Amalie, daughter of Isak Landauer in Patzau and of Rosalia Mautner of Sudoměřice, Tábor district. … 10. ⟨18⟩ April 1872, Blato … Augustine. Adolf Herrmann, tenant of the estate farm in Blato",
+  "related": [
+   "olga-birth-1874",
+   "marriage-1868"
+  ]
+ },
+ {
+  "id": "mendel-birth-1855",
+  "title": "Mendel Samuel's birth, in the index",
+  "date": "27 May 1855",
+  "year": 1855,
+  "kind": "Database entry",
+  "image": "",
+  "ref": "JewishGen Hungary Database, Máramaros vital records, births. Original: Romanian National Archives, Baia Mare, book 469, Magyarlápos, p. 24, line 8",
+  "url": "https://www.jewishgen.org/databases/Hungary/",
+  "people": [
+   "samuel-m",
+   "david-s",
+   "anna-s"
+  ],
+  "place": "maglapos",
+  "branch": "choment",
+  "lang": "English",
+  "summary": "Somebody went back to the birth entry and added the day he died. It is the same day as in the Vienna register.",
+  "facts": [
+   "Mendel, a boy, born on 27 May 1855 in Magyarlápos",
+   "Father: David Samuel. Mother: Anna, no maiden name",
+   "Note: died 12 October 1897",
+   "The same couple had a son Josef on 21 June 1860. He died in the town on 28 December 1931",
+   "I read the index, not the book itself"
+  ],
+  "text": "Mendel. 27-May-1855. M. SAMUEL, David. –, Anna. Magyarlápos. Died 12-Oct-1897. Book 469, 24-08",
+  "related": [
+   "samuel-death-1897",
+   "oskar-notice-1897"
+  ]
+ },
+ {
+  "id": "horodenka-list",
+  "title": "Two lines in the Horodenka memorial book",
+  "date": "1963",
+  "year": 1963,
+  "kind": "Memorial book",
+  "ref": "Sefer Horodenka, ed. Shimshon Meltzer, Tel Aviv 1963, list of the murdered, p. 416. New York Public Library, Yizkor Book Collection, image 432 of 452",
+  "url": "https://digitalcollections.nypl.org/items/6db64a80-0969-0133-6587-58d385a7bbd0",
+  "people": [
+   "josef-g",
+   "reisel"
+  ],
+  "place": "horodenka",
+  "branch": "gazelnus",
+  "lang": "Yiddish",
+  "summary": "Survivors of Horodenka listed the dead from memory. One line is a Haselnuss family. Another may be Reisel's.",
+  "facts": [
+   "A Haselnuss with his wife and their children. Whoever wrote the line did not know, or did not give, a first name",
+   "Josl Weiner with his wife Roza and their children Chaim, Shalom, David and Israel",
+   "The English translation on JewishGen has the second family as Veykh. The printed page says Weiner"
+  ],
+  "text": "האַזעלנוס מיט זיין פרוי און זייערע קינדער.\n\nוויינער יאָסל מיט זיין פרוי ראָזאַ און זייערע קינדער חיים, שלום, דוד און ישראל.",
+  "translation": "Haselnuss with his wife and their children.\n\nWeiner, Josl, with his wife Roza and their children Chaim, Shalom, David and Israel.",
+  "related": [
+   "testimony-estera"
+  ]
+ },
+ {
+  "id": "burials-isak",
+  "title": "Isak, Rivka and Avraham, three graves in a row",
+  "date": "1951, 1969 and 1981",
+  "year": 1981,
+  "kind": "Burial register",
+  "ref": "Netanya burial society (Chevra Kadisha), public search of the deceased, block שבצ, section A, row 21, graves 19, 20 and 21. Read 25 Dec 2026",
+  "url": "https://ck-natanya.co.il/search-deceased/",
+  "people": [
+   "isak",
+   "rifke-g",
+   "avraham-e",
+   "josef-g"
+  ],
+  "place": "netanya",
+  "branch": "gazelnus",
+  "lang": "Hebrew",
+  "summary": "Yitzhak lies between his son, who died thirty years before him, and his wife.",
+  "facts": [
+   "Grave 19: Avraham Egozi, son of Yitzhak, 4 February 1951",
+   "Grave 20: Yitzhak Egozi, son of Yosef, 19 May 1981",
+   "Grave 21: Rivka Egozi, daughter of David, 13 February 1969",
+   "The fathers' names, Yosef and David, are the ones in Isak and Rifke's marriage entry of 1927"
+  ],
+  "text": "אברהם אגוזי, בן יצחק, נפטר כ״ח שבט תשי״א, 04/02/1951. גוש שבצ חלקה א שורה 21 קבר 19.\nיצחק אגוזי, בן יוסף, נפטר ט״ו אייר תשמ״א, 19/05/1981. קבר 20.\nרבקה אגוזי, בת דוד, נפטרה כ״ה שבט תשכ״ט, 13/02/1969. קבר 21.",
+  "translation": "Avraham Egozi, son of Yitzhak, died 28 Shvat 5711, 04/02/1951. Block שבצ, section A, row 21, grave 19.\nYitzhak Egozi, son of Yosef, died 15 Iyar 5741, 19/05/1981. Grave 20.\nRivka Egozi, daughter of David, died 25 Shvat 5729, 13/02/1969. Grave 21.",
+  "related": [
+   "marriage-1927",
+   "burials-netanya",
+   "name-change-1959"
+  ]
+ },
+ {
+  "id": "accident-1951",
+  "title": "Three killed on the Acre to Safed road",
+  "date": "5 Feb 1951",
+  "year": 1951,
+  "kind": "Newspaper report",
+  "ref": "Kol HaAm, 5 February 1951, p. 1 (top), and Al HaMishmar of the same day (bottom). National Library of Israel, newspaper collection",
+  "url": "https://www.nli.org.il/he/newspapers/khm/1951/02/05/01/article/28/",
+  "people": [
+   "avraham-e"
+  ],
+  "place": "rame",
+  "branch": "gazelnus",
+  "lang": "Hebrew",
+  "summary": "The day after the crash the newspapers named Avraham and the village he came from.",
+  "facts": [
+   "The crash was on Sunday morning, 4 February 1951, near Rame in Galilee. Kol HaAm printed the name as Kfar Ra'ami",
+   "Two soldiers and Avraham, a civilian, were killed",
+   "Al HaMishmar gives his age, 23, which fits a birth in 1928 or late 1927",
+   "Kol HaAm says an army vehicle hit a private car. Al HaMishmar says it hit a truck",
+   "Both papers give his home as Kfar Yona, as the family remembers"
+  ],
+  "text": "אזרח אברהם אגוזי, מכפר יונה (קול העם)\nוהאזרח אברהם אגוזי, בן 23, מכפר־יונה (על המשמר)",
+  "translation": "Civilian Avraham Egozi, of Kfar Yona (Kol HaAm)\nAnd the civilian Avraham Egozi, aged 23, of Kfar Yona (Al HaMishmar)",
+  "related": [
+   "burials-isak"
+  ]
+ },
+ {
+  "id": "burial-nechama",
+  "title": "Nechama's grave at Nahalat Yitzhak",
+  "date": "18 Jul 1948",
+  "year": 1948,
+  "kind": "Burial register",
+  "ref": "gravez.me, Tel Aviv burial society (Hevra Kadisha), Nahalat Yitzhak cemetery, block 2, area 63, row 10, plot 27. Read 26 Dec 2026",
+  "url": "https://gravez.me/en/deceased/5631F388-8D19-47BD-AE70-93B7049171CA",
+  "people": [
+   "nechama-s",
+   "binyamin",
+   "rivka"
+  ],
+  "branch": "schulman",
+  "lang": "Hebrew",
+  "summary": "The burial register names Nechama Feinleib as the daughter of Binyamin and Rachel Rivka. The site's undated photograph of the plot shows bare earth between built graves, with no gravestone in view.",
+  "facts": [
+   "Nechama Feinleib, daughter of Binyamin and Rachel Rivka",
+   "Died 11 Tammuz 5708, 18 July 1948",
+   "Block 2, area 63, row 10, plot 27",
+   "The register does not give the surname Schulman, a husband or a cause of death",
+   "No stone or inscription is visible. The picture may show the wrong plot, or a stone may have been set since"
+  ],
+  "text": "נחמה פיינליב, בת בנימין ורחל רבקה. י״א תמוז תש״ח, 18 ביולי 1948. נחלת יצחק, גוש 2, אזור 63, שורה 10, קבר 27.",
+  "translation": "Nechama Feinleib, daughter of Binyamin and Rachel Rivka. 11 Tammuz 5708, 18 July 1948. Nahalat Yitzhak, block 2, area 63, row 10, plot 27.",
+  "related": [
+   "residents-1934",
+   "pass-feinleib"
+  ]
+ },
+ {
+  "id": "radautz-1894",
+  "title": "The birth of Abraham Graubart, Radautz, 1894",
+  "date": "17 June 1894",
+  "year": 1894,
+  "kind": "Birth register",
+  "ref": "Radautz Jewish birth register, book 4, p. 360, entry 95, image P1110128. Indexed in the Bukovina Vital Records collection on JewishGen and in the Radautz birth index of Edgar Hauster and Bruce Reisch",
+  "url": "https://www.jewishgen.org/databases/Romania/",
+  "people": [
+   "salomon-g",
+   "feige-h",
+   "adolph-g",
+   "david-f",
+   "reisie"
+  ],
+  "place": "radautz",
+  "branch": "gazelnus",
+  "lang": "German",
+  "summary": "The entry that joins the two families. It names Feige's parents and their town.",
+  "facts": [
+   "Born in house 297 in Radautz",
+   "Father Salomon Graubart, mother Feige Herrmann",
+   "The mother lives in Radautz, in an unregistered marriage with Salomon Graubart",
+   "She is the daughter of David and Resi Herrmann from Zaleszczyki",
+   "Frima's own marriage entry of 1916 gives her parents as Dawid and Reisie Herman of Olihrad, in the Zaleszczyki district"
+  ],
+  "text": "Born in house #297. Mother lives in Radautz, in illegal marriage with Salomon Graubart, daughter of David and Resi Herrmann from Zaleszczyki."
+ },
+ {
+  "id": "fanny-notice-1950",
+  "title": "The death notice of Fannie Graubart",
+  "date": "1 December 1950",
+  "year": 1950,
+  "kind": "Newspaper notice",
+  "ref": "Jewish Community Bulletin (now J., the Jewish News of Northern California), vol. 102, no. 47, 1 December 1950, 'Vital Statistics'. California Digital Newspaper Collection, JW19501201.2.61",
+  "url": "https://cdnc.ucr.edu/?a=d&d=JW19501201.2.61",
+  "people": [
+   "feige-h",
+   "jenny-g",
+   "belle-g",
+   "frieda-g",
+   "adolph-g",
+   "joe-g",
+   "harry-g"
+  ],
+  "place": "sf",
+  "branch": "gazelnus",
+  "lang": "English",
+  "summary": "A week after she died, the Jewish weekly of San Francisco named her six surviving children.",
+  "facts": [
+   "Died 22 November 1950",
+   "Services at the Sinai Memorial Chapel, burial at Eternal Home Cemetery",
+   "Mrs M. Laurie is Jennie Lourie, the eldest",
+   "Bertha, who died in 1946, is rightly not there",
+   "The notice gives no town of origin, no husband and no parents, as this paper's notices never did"
+  ],
+  "text": "GRAUBART, FANNIE, on Nov. 22, mother of Mrs. M. Laurie, Mrs. Belle Diamond, Mrs. Frieda Farber, Adolph, Joe and Harry Graubart. Services at Sinai Memorial Chapel. Interment, Eternal Home Cemetery."
+ }
+]

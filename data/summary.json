@@ -1,0 +1,113 @@
+{
+ "title": "Four towns",
+ "lead": "The Shilon family comes from four places: a railway town in Lithuania, the seventh district of Vienna, a village above the Dniester, and a street in Kolomyia. By 1945 almost everyone who had stayed was dead. This is what the records show so far, with the doubtful parts marked as doubtful.",
+ "notes": {
+  "terezin": "Terezín Initiative Institute, Olga Bunzlová, https://www.holocaust.cz/en/database-of-victims/victim/80088-olga-bunzlova/",
+  "ido": "Told by Ido Shilon, December 2026.",
+  "rena": "Written down by Rena's daughters, April 2020. Family testimony.",
+  "tarnow": "JRI-Poland, Tarnów births 1858 to 1867, https://legacy.jri-poland.org/jriplweb-legacy.htm"
+ },
+ "chapters": [
+  {
+   "kicker": "Mažeikiai",
+   "title": "The Schulmans",
+   "blocks": [
+    "In about 1920 somebody wrote down the Jews of Mažeikiai by hand, in Yiddish. Among them are Ben-Yamin Schulman, forty-three, and Rivka, thirty-six.[^mazeikiai-list]",
+    {
+     "img": "mazeikiai-list",
+     "cap": "Schulman, Ben-Yamin 43. Rivka 36."
+    },
+    "Binyamin was a watchmaker, the son of Aharon and Freida.[^binyamin-death-1939] Rivka's parents were Nachman and Rachel Rivka Gafanovich.[^rivka-death-1937] The names came back in the children: Aharon, Frida, Nachman.",
+    "Pesia was born in April 1922.[^mazeikiai-index] Nachman drowned in July 1932, at thirteen.[^nachman-death-1932] Rivka died of tuberculosis in 1937, and Binyamin two years later, on the first day of Passover.",
+    "In 1934 the family lived at 14 Laižuvos Street. Nechama left for Palestine in April 1935, and Aharon for Italy in February 1936.[^residents-1934] By the summer of 1941 he was a labourer in Ramat Gan. On 5 July he married Alisa Choment, and beside his parents' names the rabbi wrote that both were dead.[^marriage-1941]",
+    "That summer his sisters Pesia and Frida were killed in Mažeikiai. On 12 April 1999 Aharon filled in a page for each of them at Yad Vashem.[^testimony-pesia][^testimony-frida]",
+    {
+     "img": "photo-pesia",
+     "cap": "Pesia, born in April 1922."
+    },
+    {
+     "img": "photo-frida",
+     "cap": "Frida, born in about 1915."
+    },
+    "He signed both pages Schulman-Grinberger. Moshe Greenberger had been his name in the Irgun.[^ido] Whether a real Moshe Greenberger lent it to him is still an open question. Aharon died three months later.[^aharon-death]"
+   ]
+  },
+  {
+   "kicker": "Vienna",
+   "title": "The Choments and the Weils",
+   "blocks": [
+    "Regina Choment came to Vienna from Tarnów and kept house for other people. Her parents were Chune and Leie.[^sidonie-birth-1889][^tarnow] In May 1897 she had a son, Oskar. The register calls him illegitimate and leaves the father blank.[^oskar-birth-1897]",
+    {
+     "img": "oskar-notice-1897",
+     "cap": "The form names Mendel Samuel, and the pen crosses him out."
+    },
+    "A note on the same form says that she lived at his address, Ayrenhofgasse 8.[^oskar-notice-1897] He was a former porter from Magyar Lápos in Hungary, the son of David Samuel,[^mendel-birth-1855] and he died that October.[^samuel-death-1897] He was probably Oskar's father. The boy kept his mother's name.",
+    "Martha Weil was born five years later, in the eighth district. Her father, Gustav, came from Neuhaus in southern Bohemia, and her mother, Olga Herrmann, from the village of Blato,[^martha-birth-1902] where Olga's father rented the estate farm.[^olga-birth-1874] Gustav's father, Isak, was a merchant from Kamenitz, and his mother, Elisabeth, was the daughter of a goldsmith, Simon Jolesch.[^gustav-birth-1869] Isak was born in Kamenitz in 1824, the son of Wolf Weil,[^isak-birth-1824] and married Elisabeth there in 1853.[^isak-marriage-1853] A family tree drawn there in 1833 goes back two more generations, to a brandy distiller named Jakob Weil.[^weil-statement-1833] Gustav died in April 1913.[^gustav-death-1913] From 1915 Martha and Olga ran a fur shop.[^cm1-lebenslauf] In 1922 Martha married Oskar. Olga had married again, and as Olga Bunzl she still dealt in furs in 1926.[^olga-fur-1926]",
+    "On 16 March 1938, four days after German troops entered Austria, Oskar was registered in a new job.[^krankenkasse-card] The stamps stop after June. Alisa, the elder daughter, went to Palestine.",
+    "Rena, the younger, was thirteen. By her daughters' account the SS drove the family out of its flat on the night of 9 November 1938. Friends hid them and found forged papers, and they crossed into Switzerland one by one. Rena waited alone for two weeks at an inn near the border.[^rena]",
+    {
+     "img": "photo-rena-oskar",
+     "cap": "Rena and Oskar in Basel."
+    },
+    {
+     "img": "photo-olga",
+     "cap": "Olga Herrmann, later Weil, later Bunzl."
+    },
+    "Olga went back to Bohemia. Her parents, Adolf Herrmann and Amalie Landauer, who had married in 1868,[^marriage-1868] were dead.[^olga-police-1940] On 5 April 1938 she reported to the gendarmerie in Pardubice, where she had married Gustav, and by July she was in Prague.[^olga-police-1938]",
+    {
+     "img": "olga-police-1940",
+     "cap": "The police report of 1940. Line eleven names Adolf and Amalie, with a cross beside each."
+    },
+    "In March 1942 the Prague police were asked to search for Jews who had not come to be registered. Olga was on the list.[^olga-police-1942] On 12 November she was deported from Tábor to Theresienstadt, and on 15 May 1944 to Auschwitz.[^terezin][^testimony-olga] She was sixty-nine.",
+    "Oskar died in Basel. In 1949 Martha, a widow and stateless, was asked why she would not return to Austria. She answered that her whole family had been deported.[^cm1-eligibility] She and Rena came to Israel that year, and Martha died in Ramat Gan in 1978.[^martha-death]"
+   ]
+  },
+  {
+   "kicker": "Michalcze",
+   "title": "The Haselnusses",
+   "blocks": [
+    "Josef Haselnuss was an estate steward in Michalcze. In January 1916, at fifty-two, he registered his marriage to Frime Herman, who was forty-eight. The clerk wrote down the names of all four of their parents.[^marriage-1916] They already had at least three children: Isak, Reisel and Markus.",
+    {
+     "img": "photo-elders",
+     "cap": "Josef and Frima."
+    },
+    "Markus farmed in the same village. In December 1936 he registered his marriage to Estera Feiga Prüfer.[^marriage-1936] They had two daughters, Lea and Miriam. All three were murdered at Horodenka, the girls in 1941.[^testimony-estera]",
+    "No paper explains how Markus survived. In March 1950 he was on the Volga, where a registry office rebuilt his birth certificate.[^mark-birth] Two months later he was a loader and night watchman in Kolomyia.[^mark-work]",
+    "His brother Isak survived too. He came to Israel, called himself Yitzhak Egozi and lived in Kfar Yona. His son Avraham was killed on the road from Acre to Safed in February 1951,[^accident-1951] and he and his parents lie in one row in Netanya.[^burials-isak]"
+   ]
+  },
+  {
+   "kicker": "Kolomyia",
+   "title": "Dina",
+   "blocks": [
+    "Zinaida Zilberman was born in Kolomyia in 1924, daughter of Mark and Golda.[^dina-birth] She served in the Red Army as a medical orderly. By her own account she got about a hundred and fifty wounded soldiers to the medical battalion during one battle, on 3 January 1945, and was concussed there.[^award-sheet] She was awarded the medal For Military Merit.[^award-list]",
+    "She went back to Kolomyia. Her parents were gone, and what happened to them is not known.",
+    "After the war Dina married Markus.",
+    {
+     "img": "photo-wedding",
+     "cap": "The wedding of Mordechai and Dina, as the family knows it."
+    },
+    {
+     "img": "war-invalid-card",
+     "cap": "Dina on her Polish war invalid's card."
+    },
+    "In the summer of 1957 Dina and Markus left through Poland.[^repatriation-1957]"
+   ]
+  },
+  {
+   "kicker": "Israel",
+   "title": "New names",
+   "blocks": [
+    "In October 1959, in Netanya, one sheet of paper turned Mark into Mordechai, Zenida into Dina, and Hazelnus into Egozi, from the Hebrew word for a nut.[^name-change-1959]",
+    "Mordechai died in September 1995 and Dina in September 1997. They lie side by side in Netanya.[^burials-netanya] Their daughter Batya and Aharon and Alisa's son Benny are where the four towns meet."
+   ]
+  },
+  {
+   "kicker": "Next",
+   "title": "What is still missing",
+   "blocks": [
+    "The line behind Dina is still the thinnest. She is not under Zilberman in the birth index of Kolomyia, and a letter to the archive in Przemyśl is waiting for an answer. Adolf's birth, in about 1844, may name one more generation of the Herrmanns. The registers of Trembowla may explain where the Haselnusses came from. Somewhere there may also be a file on Aharon's years in the Irgun."
+   ]
+  }
+ ]
+}

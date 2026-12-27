@@ -1,0 +1,1915 @@
+[
+ {
+  "id": "ido",
+  "name": "Ido Shilon",
+  "he": "עידו שילון",
+  "sex": "m",
+  "living": true,
+  "branch": "root",
+  "father": "benny",
+  "mother": "batya",
+  "geni": "6000000224578235845",
+  "spouses": []
+ },
+ {
+  "id": "benny",
+  "name": "Binyamin (Benny) Shilon",
+  "he": "בנימין (בני) שילון",
+  "sex": "m",
+  "living": true,
+  "branch": "schulman",
+  "father": "aharon",
+  "mother": "alisa",
+  "spouses": [
+   "batya"
+  ],
+  "link": {
+   "grade": "Probable",
+   "why": "You told me so, and there is no reason to doubt it. I have simply not seen a certificate that names his parents or shows Schulman becoming Shilon."
+  },
+  "geni": "6000000224509244840"
+ },
+ {
+  "id": "batya",
+  "name": "Batya Shilon, born Egozi",
+  "he": "בתיה שילון (אגוזי)",
+  "sex": "f",
+  "living": true,
+  "branch": "gazelnus",
+  "father": "mordechai",
+  "mother": "dina",
+  "spouses": [
+   "benny"
+  ],
+  "link": {
+   "grade": "Probable",
+   "why": "You told me so, and there is no reason to doubt it. I have simply not seen a certificate in the folder that names your parents."
+  },
+  "geni": "6000000224509321831"
+ },
+ {
+  "id": "shuki",
+  "name": "Yehoshua (Shuki) Shilon",
+  "he": "יהושע (שוקי) שילון",
+  "sex": "m",
+  "branch": "schulman",
+  "father": "aharon",
+  "mother": "alisa",
+  "collateral": true,
+  "geni": "6000000224508984870",
+  "spouses": [],
+  "born": "1947",
+  "died": "17 Dec 2022",
+  "link": {
+   "grade": "Probable",
+   "why": "The family knows him as Aharon and Alisa's son. His dates come only from the family's Geni page, and no document has been seen."
+  },
+  "story": "Shuki was a son of Aharon and Alisa, and a brother of Benny. (His wife and children are held back from the open site, because they are living.)"
+ },
+ {
+  "id": "renee",
+  "name": "Renée (Rena) Choment",
+  "he": "רנה קומנט",
+  "sex": "f",
+  "branch": "choment",
+  "father": "oskar",
+  "mother": "martha",
+  "collateral": true,
+  "notes": [
+   "The story is family testimony, written down about eighty years later. The papers confirm the address, the year of the escape, Basel and 1949.",
+   "Her daughters say she was twelve on Kristallnacht. By her birth date she was thirteen."
+  ],
+  "born": "5 May 1925",
+  "bornPlace": "vienna",
+  "died": "before 21 Apr 2020",
+  "link": {
+   "grade": "Proven",
+   "why": "The 1938 insurance booklet lists her as Oskar's child, and the 1949 refugee file as Martha's daughter."
+  },
+  "story": "Rena was born on Westbahnstrasse on 5 May 1925. Her daughters wrote her story down in 2020, after her death. On the night of 9 November 1938, they say, SS men drove Rena and her parents out of their flat. Friends hid them and helped them get forged papers for Switzerland.\n\nThey crossed separately. Oskar went with papers, Martha by another way, and Rena waited alone for two weeks at an inn near the border. In 1949, after Oskar's death, she and her mother left Basel for Israel."
+ },
+ {
+  "id": "aharon",
+  "name": "Aharon Moshe Schulman-Grinberger",
+  "he": "אהרון משה שולמן גרינברגר",
+  "aka": [
+   "Aharon Schulman",
+   "Moshe Greenberger (name in the Irgun, per family)"
+  ],
+  "sex": "m",
+  "branch": "schulman",
+  "father": "binyamin",
+  "mother": "rivka",
+  "spouses": [
+   "alisa"
+  ],
+  "born": "23 Oct 1917",
+  "bornPlace": "mazeikiai",
+  "died": "17 Jul 1999",
+  "diedPlace": "ramatgan",
+  "link": {
+   "grade": "Probable",
+   "why": "Father of Benny according to your family document. No record naming both has been seen yet."
+  },
+  "story": "Aharon was born in Mažeikiai, in October 1917 by his death certificate. The town's list of residents has him as a worker living with his parents, and says that he emigrated to Italy on 12 February 1936. He was a labourer in Ramat Gan by the time he married Alisa Choment in July 1941. The rabbi's register gives his age as twenty-four and says, of both his parents, a single word: deceased. His mother had died in 1937 and his father in 1939. That summer his sisters Pesia and Frida were killed in Mažeikiai.\n\nFamily memory says he took the name Moshe Grinberger in the Irgun. The name stayed: his death certificate calls him Aharon Moshe Schulman-Grinberger. In April 1999, three months before he died, he filled in Pages of Testimony for the two of them in careful block letters.",
+  "notes": [
+   "The list of residents of 1935 says that he was born in Mažeikiai in 1916. His death certificate says 23 October 1917. He is not in the town's birth index.",
+   "Geni gives his birth as 16 December 1917. Its date for his departure to Italy, 12 February 1936, is confirmed by the list of residents.",
+   "Moshe Greenberger was his name in the Irgun (Etzel), according to his grandson Ido (25 Dec 2026). It is not a family surname. No record of his service has been seen yet.",
+   "He probably carried the name of his father's father, also Aharon."
+  ],
+  "geni": "6000000224509199821"
+ },
+ {
+  "id": "alisa",
+  "name": "Alisa (Alice) Choment",
+  "he": "עליזה שולמן (חומנט)",
+  "aka": [
+   "Alice Grünberger",
+   "Alisa Schulman-Grinberger"
+  ],
+  "sex": "f",
+  "branch": "choment",
+  "father": "oskar",
+  "mother": "martha",
+  "spouses": [
+   "aharon"
+  ],
+  "born": "30 Sep 1922",
+  "bornPlace": "vienna",
+  "died": "7 Sep 1994",
+  "diedPlace": "ramatgan",
+  "link": {
+   "grade": "Probable",
+   "why": "Mother of Benny according to your family document. No record naming both has been seen yet."
+  },
+  "story": "Alice was the elder daughter of Oskar and Martha Choment of Westbahnstrasse, in Vienna's seventh district. Her father's health-insurance booklet lists her at fifteen, days after the Anschluss. Later that year she went to Palestine while her parents and younger sister crossed into Switzerland.\n\nShe married Aharon Schulman in Ramat Gan on 5 July 1941, aged nineteen by the register and eighteen by her birth date. Under her parents' residence the rabbi wrote: Basel, Switzerland.",
+  "notes": [
+   "Her father's surname came from his mother. In the male line the family would probably have been called Mendel."
+  ],
+  "geni": "6000000224508262056"
+ },
+ {
+  "id": "mordechai",
+  "name": "Mordechai Egozi, born Markus Haselnuss",
+  "he": "מרדכי אגוזי (מרק הזלנוס)",
+  "aka": [
+   "Марк Иосифович Газельнус",
+   "Marek Hazelnus",
+   "Markus Haselnuss"
+  ],
+  "sex": "m",
+  "branch": "gazelnus",
+  "father": "josef-g",
+  "mother": "frima",
+  "spouses": [
+   "estera",
+   "dina"
+  ],
+  "born": "Dec 1908",
+  "bornPlace": "michalcze",
+  "died": "15 Sep 1995",
+  "link": {
+   "grade": "Proven",
+   "why": "Batya's Soviet birth certificate names Mark Iosifovich Gazelnus as father, and the 1959 name-change certificate lists him with Dina and both daughters. (The first is held back from the site because it concerns a living person.)"
+  },
+  "story": "Markus Haselnuss farmed in Michalcze, a village above the Dniester. In December 1936 he registered his marriage to Estera Feiga Prüfer of nearby Siemakowce. They had two daughters, Lea and Miriam. All three were murdered at Horodenka.\n\nHow he survived is not in any paper I have seen. In March 1950 he was in Saratov province on the Volga, where a registry office reconstructed his birth record from scratch. Two months later he was working in Kolomyia as a loader and night watchman, and he stayed until June 1957.\n\nIn Israel, in October 1959, the family turned its surname into Hebrew: a nut in German or Yiddish, Haselnuss, became a nut in Hebrew, Egozi.",
+  "notes": [
+   "His birth record is a 1950 reconstruction, 42 years after the event and based on what he told the clerk. It is good evidence of what he said, not independent proof.",
+   "Birth: the 1936 marriage register says 9 December 1908 at Słone. The 1950 certificate says 16 December at Michalcze. Not settled."
+  ],
+  "diedPlace": "netanya",
+  "geni": "6000000224509260857"
+ },
+ {
+  "id": "dina",
+  "name": "Dina Egozi, born Zinaida Zilberman",
+  "he": "דינה אגוזי (זינאידה זילברמן)",
+  "aka": [
+   "Зинаида Марковна Зильберман",
+   "Zenaida Hazelnus"
+  ],
+  "sex": "f",
+  "branch": "zilberman",
+  "father": "mark-z",
+  "mother": "golda",
+  "spouses": [
+   "mordechai"
+  ],
+  "born": "1924",
+  "bornPlace": "kolomyia",
+  "died": "21 Sep 1997",
+  "photo": "face-dina",
+  "link": {
+   "grade": "Proven",
+   "why": "Batya's Soviet birth certificate names Zinaida Markovna Gazelnus as mother, and the 1959 name-change certificate lists the family together."
+  },
+  "story": "Dina was a medical orderly in the Red Army. By her own account, recorded in an award file after the war, she got about a hundred and fifty wounded men to the medical battalion during the breakthrough of 3 January 1945, and was concussed doing it. She was discharged as a third-group invalid, and in August 1946 was awarded the medal For Military Merit.\n\nShe went back to Kolomyia, where her parents were gone, and worked at the sanitary station. In July 1957 a repatriation office in Poland gave her a travel card; by 1959 the family was living in Givat Herzl, Netanya.",
+  "notes": [
+   "Two birthdays: 19 December 1924 on the Soviet certificate, 15 June 1924 on the Polish card and the Israeli identity booklet. Only the year is safe.",
+   "The award database's 1945 'combat operations of 2nd Army' entries fall in August 1945, seven months after she was hospitalised. They look like an automatic match by the website to a different 2nd Army, so they are not used here.",
+   "The caption 'on the road to Berlin' in the saved chat notes has no record behind it.",
+   "The burial register spells her first name Bina. Her grandson Ido confirms (25 Dec 2026) that her name was Dina. With the grave beside Mordechai, the father's name and the year, the entry is hers and the spelling is a slip in the register."
+  ],
+  "diedPlace": "netanya",
+  "geni": "6000000224509073898"
+ },
+ {
+  "id": "binyamin",
+  "name": "Binyamin Schulman",
+  "he": "בנימין שולמן",
+  "sex": "m",
+  "branch": "schulman",
+  "spouses": [
+   "rivka"
+  ],
+  "born": "1878",
+  "died": "4 Apr 1939",
+  "link": {
+   "grade": "Proven",
+   "why": "Aharon named him as his father on his marriage certificate and on two Pages of Testimony. The Mažeikiai death register of 1939 names the same man in the same town, a widower."
+  },
+  "story": "Binyamin was born in Mažeikiai in 1878 and was a watchmaker there. In 1934 the town's list of residents calls him a merchant and puts the family at 14 Laižuvos Street. A Yiddish list of about 1920 finds him there at forty-three, with Rivka, thirty-six. He lost a son, Nachman, in 1932 and his wife in 1937.\n\nHe died on 4 April 1939, the first day of Passover, aged about sixty-one, of a disease that wastes the muscles. Two years later his son's marriage entry in Ramat Gan records both parents as dead.",
+  "notes": [
+   "The 1941 marriage register may give him a second name, Naftali. The word is hard to read.",
+   "A museum list says the whole family was shot in 1941. For Binyamin and Rivka the death register shows that this is wrong.",
+   "No passport file of his own has turned up. All 931 index entries for Shulman and similar names were checked on 25 December 2026."
+  ],
+  "diedPlace": "mazeikiai",
+  "father": "aharon-s",
+  "mother": "freida-s",
+  "bornPlace": "mazeikiai"
+ },
+ {
+  "id": "rivka",
+  "name": "Rivka Gafanovich",
+  "he": "רבקה גפנוביץ",
+  "sex": "f",
+  "branch": "schulman",
+  "spouses": [
+   "binyamin"
+  ],
+  "died": "18 Feb 1937",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as mother by Aharon in 1941 and 1999. The death register of 1937 calls her Rebeka Šulmanienė, daughter of Nachman and Rochel-Riva Gafanovich, which also proves the maiden name."
+  },
+  "story": "Rivka Schulman died of tuberculosis in Mažeikiai on 18 February 1937. The register says that she was born in 1885. She had buried a son of thirteen, Nachman, less than five years earlier.\n\nIn 1999 Aharon wrote her maiden name on the pages for his sisters: Gafanovich.",
+  "notes": [
+   "Aharon called her Rachel Rivka. The register calls her Rebeka and gives Rochel-Riva as her mother's name. Geni says her mother died when she was born, which would explain a daughter carrying the name. No record of that has been seen.",
+   "The register writes the date of death out in words as the eighteenth, and in figures on the next page as the 19th. The town's list of residents also has the 18th."
+  ],
+  "born": "1885",
+  "aka": [
+   "Rachel Rivka",
+   "Rebeka Šulmanienė"
+  ],
+  "diedPlace": "mazeikiai",
+  "father": "nachman-g",
+  "mother": "rachel-g",
+  "bornPlace": "mazeikiai"
+ },
+ {
+  "id": "pesia",
+  "name": "Pesia Schulman",
+  "he": "פסיה שולמן",
+  "sex": "f",
+  "branch": "schulman",
+  "father": "binyamin",
+  "mother": "rivka",
+  "collateral": true,
+  "born": "4 Apr 1922",
+  "bornPlace": "mazeikiai",
+  "died": "1941",
+  "diedPlace": "mazeikiai",
+  "photo": "face-pesia",
+  "link": {
+   "grade": "Proven",
+   "why": "Her brother signed the Page of Testimony himself."
+  },
+  "story": "Pesia was born in Mažeikiai on 4 April 1922 and was killed there in the summer of 1941. She was nineteen. Her brother Aharon gave her photograph to Yad Vashem.",
+  "notes": [
+   "Aharon wrote 1923. The birth index has 4 April 1922.",
+   "Aharon wrote June 1941. Town histories date the murder of the women to 9 August 1941."
+  ]
+ },
+ {
+  "id": "oskar",
+  "name": "Oskar Choment",
+  "he": "אוסקר חומנט",
+  "sex": "m",
+  "branch": "choment",
+  "spouses": [
+   "martha"
+  ],
+  "born": "18 May 1897",
+  "died": "1946",
+  "diedPlace": "basel",
+  "link": {
+   "grade": "Proven",
+   "why": "His own insurance booklet (1938) lists Alice, born 30.9.22, as his child. Her death certificate and marriage certificate independently name Oskar."
+  },
+  "story": "Oskar was born at Ayrenhofgasse 8 in Vienna's eighteenth district on 18 May 1897. The register calls him illegitimate and leaves his father's line blank, so he grew up with his mother's surname. The form behind the register names a father, Mendel Samuel, and then strikes the line through. Five months later the man was dead.\n\nOn 16 March 1938, four days after German troops entered Austria, Oskar started a new job at the clothing firm Kleiderhahn. The booklet that proves it is stamped for March, April, May and June. The July square is blank.\n\nHe left for Switzerland with his wife and younger daughter that year and died there as a refugee.",
+  "notes": [
+   "His daughter's family and Geni both say he died in Basel in 1946; Geni adds 26 August and a grave number. The 1949 refugee file only says he died during the emigration. No death record has been seen.",
+   "The family document places the family in Leopoldstadt. The booklet, and a handwritten family note, both say Westbahnstrasse, in the seventh district.",
+   "A family story says he had a fur shop. In the papers the furs belong to his wife's mother, Olga, and he is a clerk."
+  ],
+  "aka": [
+   "Oscar Choment"
+  ],
+  "bornPlace": "vienna",
+  "father": "samuel-m",
+  "mother": "regina"
+ },
+ {
+  "id": "martha",
+  "name": "Martha Weil",
+  "he": "מרתה חומנט (וייל)",
+  "sex": "f",
+  "branch": "weil",
+  "father": "gustav",
+  "mother": "olga",
+  "spouses": [
+   "oskar"
+  ],
+  "born": "2 Jun 1902",
+  "bornPlace": "vienna",
+  "died": "27 Sep 1978",
+  "diedPlace": "ramatgan",
+  "link": {
+   "grade": "Proven",
+   "why": "The refugee file names 'Grünberger Alice, Ramat Gan' as Martha's daughter, and the 1938 insurance booklet lists wife and child together. Her birth form of 1902 names Gustav and Olga."
+  },
+  "story": "Martha told her life in one typed paragraph, in Basel in 1949. Her father died when she was eleven. From 1915, when she was thirteen, she ran a fur shop with her mother until she married in 1922.\n\nAsked whether she would go back to Austria, she answered that she would not, because her whole family had been deported. She reached Israel, and died in Ramat Gan in 1978.",
+  "notes": [
+   "The older family notes give her maiden name as Gross and her birthday as 19 February 1902. Her own signed file and the insurance booklet say Weil and 2 June 1902.",
+   "Her birth form of 1902 gives the same date and both parents, with their own birth dates."
+  ]
+ },
+ {
+  "id": "josef-g",
+  "name": "Josef Haselnuss",
+  "he": "יוסף הזלנוס",
+  "sex": "m",
+  "branch": "gazelnus",
+  "father": "moses-g",
+  "spouses": [
+   "frima"
+  ],
+  "link": {
+   "grade": "Proven",
+   "why": "Named as father in the 1936 marriage register, the 1950 certificate and the 1995 burial register."
+  },
+  "story": "Josef was an estate steward in Michalcze, born in Trembowla in 1864. In January 1916, at fifty-two, he registered his marriage to Frime Herman, by whom he already had at least three children.",
+  "mother": "fani",
+  "born": "1864",
+  "notes": [
+   "His birthplace and year rest on one entry, his marriage of 1916.",
+   "His parents' village in the 1916 entry is probably Boryczówka. Moses and Feige Haselnuss lived there, with daughters Margule, Brana, Cywia and Ettel.",
+   "What became of him and Frima is unknown. Yad Vashem has no page for either of them. The memorial book of Horodenka lists a Haselnuss with his wife and children, without first names. In 1941 Josef would have been seventy-seven, so a younger man is likelier."
+  ],
+  "bornPlace": "trembowla"
+ },
+ {
+  "id": "frima",
+  "name": "Frima Herman",
+  "he": "פרימה הרמן",
+  "sex": "f",
+  "branch": "gazelnus",
+  "father": "david-f",
+  "spouses": [
+   "josef-g"
+  ],
+  "link": {
+   "grade": "Proven",
+   "why": "The 1936 marriage register names her as Frima née Herman, and the 1950 certificate as Frima Davidovna. Her own 1916 entry agrees with both."
+  },
+  "story": "Frima was born in Czarnokońce in 1868 and lived in Michalcze with Josef. A granddaughter was later given her name.",
+  "mother": "reisie",
+  "born": "1868"
+ },
+ {
+  "id": "mark-z",
+  "name": "Mark (Mordechai) Zilberman",
+  "he": "מרדכי זילברמן",
+  "sex": "m",
+  "branch": "zilberman",
+  "father": "moses-z",
+  "spouses": [
+   "golda"
+  ],
+  "link": {
+   "grade": "Proven",
+   "why": "Named on the reissued Soviet certificate (Mark Moiseevich), in the Israeli identity booklet (Mordechai), and in the burial register, where Dina is a daughter of Mordechai."
+  },
+  "story": "His name is all that survives in the papers. His daughter gave it as Mark to the Soviets and Mordechai to the Israelis."
+ },
+ {
+  "id": "golda",
+  "name": "Golda Zilberman",
+  "he": "גולדה זילברמן",
+  "sex": "f",
+  "branch": "zilberman",
+  "father": "david-r",
+  "spouses": [
+   "mark-z"
+  ],
+  "link": {
+   "grade": "Proven",
+   "why": "As 'Golda, daughter of David' she is on the restored Soviet certificate, and as Golda in the Israeli booklet."
+  },
+  "story": "Golda was Dina's mother and a daughter of David. Dina's papers give no more than that.",
+  "notes": [
+   "Another Golda Zilberman of Kolomyia is examined on a separate inquiry page. Nothing there is part of this tree."
+  ],
+  "surnameNote": "maiden name unknown"
+ },
+ {
+  "id": "gustav",
+  "name": "Gustav Weil",
+  "he": "גוסטב וייל",
+  "sex": "m",
+  "branch": "weil",
+  "spouses": [
+   "olga"
+  ],
+  "died": "14 Apr 1913",
+  "link": {
+   "grade": "Proven",
+   "why": "Martha's birth form of 1902 names him as father, with his birth date and birthplace. His own birth entry of 1869 has the same day and the same two towns."
+  },
+  "story": "Gustav Weil was born in Neuhaus, now Jindřichův Hradec, in southern Bohemia, on 29 March 1869. A week later he was circumcised there, with his mother's father, the goldsmith Simon Jolesch, as sandek. He married Olga Herrmann in Pardubice on 12 August 1900. When Martha was born two years later he was an employee in a business in Vienna.\n\nHe died on 14 April 1913 in the hospital at Steinhof, after a long illness of the nervous system. He was forty-four, and Martha was ten.",
+  "born": "29 Mar 1869",
+  "notes": [
+   "In 1949 Martha said that he died in 1913. The register gives the exact day.",
+   "He belonged legally to Kamenitz an der Linde, now Kamenice nad Lipou. That was his father's town."
+  ],
+  "bornPlace": "neuhaus",
+  "diedPlace": "vienna",
+  "father": "isak-weil",
+  "mother": "elisabeth-j"
+ },
+ {
+  "id": "olga",
+  "name": "Olga Herrmann",
+  "he": "אולגה הרמן",
+  "sex": "f",
+  "branch": "weil",
+  "spouses": [
+   "gustav",
+   "isidor"
+  ],
+  "link": {
+   "grade": "Proven",
+   "why": "Martha named her mother in 1949. A granddaughter's Page of Testimony gives Hermann as maiden name, Weil as earlier surname and the address on Oskar's 1938 card."
+  },
+  "story": "Olga was born in Blato, a village in Bohemia where her father rented the estate farm. She married Gustav Weil in Pardubice in August 1900. After his death she dealt in furs in Vienna, first with her teenage daughter Martha and later under her second married name, Bunzl.\n\nBy 5 April 1938, three weeks after the Anschluss, she was across the border in Pardubice. She lived in Prague until early 1942, when the police listed her among Jews who had not come to be registered.\n\nOn 12 November 1942 she was deported from Tábor to Theresienstadt, and on 15 May 1944 to Auschwitz, where she was murdered.",
+  "born": "29 Nov 1874",
+  "died": "1944",
+  "diedPlace": "auschwitz",
+  "aka": [
+   "Olga Hermann",
+   "Olga Weil",
+   "Olga Bunzl"
+  ],
+  "notes": [
+   "Birthplace: her own birth entry of 1874 says Blato. The Page of Testimony gives the nearby district town, Uhlířské Janovice, in its German name Kohljanowitz.",
+   "In 1922 two newspapers named her in a police case. See the document in Sources."
+  ],
+  "father": "adolf-h",
+  "mother": "amalie-l",
+  "bornPlace": "blato"
+ },
+ {
+  "id": "moses-g",
+  "name": "Moses Haselnuss",
+  "he": "משה הזלנוס",
+  "sex": "m",
+  "branch": "gazelnus",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as Josef's father in the 1916 marriage entry. The patronymic on the 1950 certificate agrees."
+  },
+  "story": "Moses and his wife lived in Boryczówka, a village near Trembowla. Birth entries of their daughters' children call him a day labourer from 1895 to 1904, and a farmer or householder in 1907. In August 1900 he was probably the witness Mojżesz Haselnuss who signed for his daughter Brana's son.",
+  "spouses": [
+   "fani"
+  ],
+  "notes": [
+   "That the couple of Boryczówka are the Moses and Fani of 1916 is Probable. The names and the village agree, and no other Moses Haselnuss was found heading a household there. No entry names Josef beside a sister.",
+   "His parents are unknown. No births of Trembowla before 1877 and no deaths before 1912 were found in the archive inventories that were checked."
+  ]
+ },
+ {
+  "id": "david-f",
+  "name": "Dawid Herman",
+  "he": "דוד הרמן",
+  "sex": "m",
+  "branch": "gazelnus",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as Frima's father in the 1916 marriage entry. The patronymic on the 1950 certificate agrees."
+  },
+  "story": "Dawid and Reisie Herman lived in Olihrad, in the Zaleszczyki district, according to their daughter's marriage entry of 1916.",
+  "spouses": [
+   "reisie"
+  ]
+ },
+ {
+  "id": "moses-z",
+  "name": "Moses Zilberman",
+  "he": "משה זילברמן",
+  "sex": "m",
+  "branch": "zilberman",
+  "link": {
+   "grade": "Probable",
+   "why": "Only from a patronymic: Mark Moiseevich."
+  },
+  "story": "Mark's father, known from his patronymic."
+ },
+ {
+  "id": "david-r",
+  "name": "David",
+  "he": "דוד",
+  "sex": "m",
+  "branch": "zilberman",
+  "link": {
+   "grade": "Probable",
+   "why": "His first name comes from Golda's patronymic on a certificate rebuilt in 1953."
+  },
+  "story": "Golda's father, known only from her patronymic, Davidovna.",
+  "surnameNote": "surname unknown"
+ },
+ {
+  "id": "frida",
+  "name": "Frida Schulman",
+  "he": "פרידה שולמן",
+  "sex": "f",
+  "branch": "schulman",
+  "father": "binyamin",
+  "mother": "rivka",
+  "collateral": true,
+  "born": "about 1914",
+  "died": "1941",
+  "diedPlace": "mazeikiai",
+  "link": {
+   "grade": "Proven",
+   "why": "Her brother signed the Page of Testimony himself."
+  },
+  "story": "Frida is not in the family's own papers. Her brother Aharon recorded her at Yad Vashem in 1999, with a portrait.",
+  "notes": [
+   "Birth year: the list of residents of 1934 says 1914, Aharon wrote 1915, and a museum list says 1921.",
+   "Aharon wrote June 1941. Town histories date the murder of the women to 9 August 1941."
+  ],
+  "bornPlace": "mazeikiai"
+ },
+ {
+  "id": "nechama-s",
+  "name": "Nechama Schulman",
+  "he": "נחמה שולמן",
+  "sex": "f",
+  "branch": "schulman",
+  "father": "binyamin",
+  "mother": "rivka",
+  "collateral": true,
+  "born": "25 Aug 1910",
+  "bornPlace": "mazeikiai",
+  "died": "18 Jul 1948",
+  "link": {
+   "grade": "Proven",
+   "why": "The list of residents of 1934 enters her in Binyamin and Rivka's household as their daughter."
+  },
+  "story": "Nechama was born in Mažeikiai and lived with her parents at 14 Laižuvos Street. The list of residents says that she emigrated to Palestine on 16 April 1935. Her brother Aharon left ten months later, for Italy.",
+  "notes": [
+   "The burial register gives her death, 18 July 1948, and her grave at Nahalat Yitzhak: block 2, area 63, row 10, plot 27. No gravestone is visible in the site's photograph. The cause of death is not known.",
+   "Geni gives her birth as 25 September 1910. The list says 25 August.",
+   "The burial register has her as Nechama Feinleib, daughter of Binyamin and Rachel Rivka, and so does Geni, which adds that she was born Schulman. No marriage record has been seen."
+  ],
+  "aka": [
+   "Nechama Feinleib",
+   "נחמה פיינליב"
+  ]
+ },
+ {
+  "id": "beila-s",
+  "name": "Beila Schulman",
+  "he": "ביילה שולמן",
+  "aka": [
+   "Bela"
+  ],
+  "sex": "f",
+  "branch": "schulman",
+  "father": "binyamin",
+  "mother": "rivka",
+  "collateral": true,
+  "born": "1912",
+  "bornPlace": "mazeikiai",
+  "link": {
+   "grade": "Probable",
+   "why": "The list of residents of 1933 has her at the family's address, daughter of Benyamin. The entry does not name her mother, and it is separate from the household of 1934."
+  },
+  "story": "Beila was born in Mažeikiai in 1912 and was still single and living at 14 Laižuvos Street in February 1933. She is probably the Bela of the note on the back of the family photograph.",
+  "notes": [
+   "What became of her is unknown. She is not on Yad Vashem's list of victims from Mažeikiai (2019), which has her sisters Frida and Pesia. Yad Vashem has no Beila Shulman from Lithuania under that name, by birth or by marriage. That does not show that she survived."
+  ]
+ },
+ {
+  "id": "fani",
+  "name": "Fani Haselnuss",
+  "he": "פאני הזלנוס",
+  "sex": "f",
+  "spouses": [
+   "moses-g"
+  ],
+  "surnameNote": "maiden name unknown",
+  "link": {
+   "grade": "Probable",
+   "why": "The 1916 marriage entry names Fani. Eleven birth entries of 1888 to 1907 name Moses' wife in the same village as Feige."
+  },
+  "story": "Josef's marriage entry calls his mother Fani. In the birth entries of her daughters' children she is Feige or Feiga, and once, in 1907, Feiga Rachel.",
+  "branch": "gazelnus",
+  "aka": [
+   "Feige",
+   "Feiga Rachel"
+  ],
+  "notes": [
+   "Fani is a usual form of Feige, but that the two are one woman is an inference.",
+   "The second name, Rachel, rests on one entry in a hurried hand."
+  ]
+ },
+ {
+  "id": "reisie",
+  "name": "Reisie Herman",
+  "he": "רייזי הרמן",
+  "sex": "f",
+  "spouses": [
+   "david-f"
+  ],
+  "surnameNote": "maiden name unknown",
+  "link": {
+   "grade": "Probable",
+   "why": "One source: the 1916 marriage entry."
+  },
+  "story": "Frima's mother, named in her marriage entry. A granddaughter, Reisel, carried the name.",
+  "branch": "gazelnus"
+ },
+ {
+  "id": "isak",
+  "name": "Isak Markus Haselnuss",
+  "he": "יצחק הזלנוס (אגוזי)",
+  "sex": "m",
+  "father": "josef-g",
+  "mother": "frima",
+  "collateral": true,
+  "born": "13 Apr 1901",
+  "link": {
+   "grade": "Proven",
+   "why": "His 1927 marriage entry names the same parents and the same village. The family knew him as Yitzhak Egozi, Mordechai's brother."
+  },
+  "story": "Isak was a merchant in Michalcze and married Rifke Gründlinger in 1927. He survived the war, came to Israel, and lived in Kfar Yona as Yitzhak Egozi. His son Avraham died in 1951. Isak died thirty years later and was buried beside him.",
+  "notes": [
+   "No paper with the change of name has been seen."
+  ],
+  "branch": "gazelnus",
+  "spouses": [
+   "rifke-g"
+  ],
+  "aka": [
+   "Yitzhak Egozi"
+  ],
+  "died": "19 May 1981"
+ },
+ {
+  "id": "reisel",
+  "name": "Reisel Weiner, born Haselnuss",
+  "he": "רייזל ויינר (הזלנוס)",
+  "sex": "f",
+  "father": "josef-g",
+  "mother": "frima",
+  "collateral": true,
+  "born": "9 Aug 1904",
+  "link": {
+   "grade": "Proven",
+   "why": "Her 1924 marriage entry at Horodenka (1/300/3400, no. 23) names Josef and Frima."
+  },
+  "story": "Reisel married Moses Josel Weiner, a merchant, in Horodenka in November 1924.",
+  "notes": [
+   "Her entry gives her mother's surname as Herr or Herz, not Herman.",
+   "The memorial book of Horodenka lists Josl Weiner, his wife Roza and four sons among the murdered. That may be her family. It is not proven."
+  ],
+  "branch": "gazelnus"
+ },
+ {
+  "id": "estera",
+  "name": "Estera Feiga Prüfer",
+  "he": "אסתר פייגה פרופר",
+  "sex": "f",
+  "spouses": [
+   "mordechai"
+  ],
+  "collateral": true,
+  "relation": "Your grandfather's first wife",
+  "born": "about 1914",
+  "diedPlace": "horodenka",
+  "died": "about 1941",
+  "link": {
+   "grade": "Proven",
+   "why": "The 1936 marriage register, and a Page of Testimony naming Mordechai Hazelnus as her husband."
+  },
+  "story": "Estera came from Siemakowce. She and her daughters Lea and Miriam were murdered at Horodenka.",
+  "notes": [
+   "The page gives 1941 beside the children only."
+  ],
+  "branch": "gazelnus"
+ },
+ {
+  "id": "lea-h",
+  "name": "Lea Haselnuss",
+  "he": "לאה הזלנוס",
+  "sex": "f",
+  "father": "mordechai",
+  "mother": "estera",
+  "collateral": true,
+  "relation": "Your mother's half-sister",
+  "born": "1935",
+  "died": "1941",
+  "diedPlace": "horodenka",
+  "link": {
+   "grade": "Probable",
+   "why": "One Page of Testimony, written by a relative."
+  },
+  "story": "Lea was born in 1935 and murdered at Horodenka. A relative wrote her name on her mother's page.",
+  "branch": "gazelnus",
+  "geni": "6000000224511904868"
+ },
+ {
+  "id": "miriam-h",
+  "name": "Miriam Haselnuss",
+  "he": "מרים הזלנוס",
+  "sex": "f",
+  "father": "mordechai",
+  "mother": "estera",
+  "collateral": true,
+  "relation": "Your mother's half-sister",
+  "born": "1937",
+  "died": "1941",
+  "diedPlace": "horodenka",
+  "link": {
+   "grade": "Probable",
+   "why": "One Page of Testimony, written by a relative."
+  },
+  "story": "Miriam was born in 1937 and murdered at Horodenka. A relative wrote her name on her mother's page.",
+  "branch": "gazelnus",
+  "geni": "6000000224511844875"
+ },
+ {
+  "id": "adolf-h",
+  "name": "Adolf Herrmann",
+  "he": "אדולף הרמן",
+  "sex": "m",
+  "branch": "weil",
+  "spouses": [
+   "amalie-l"
+  ],
+  "died": "between 1900 and 1940",
+  "link": {
+   "grade": "Proven",
+   "why": "Olga's birth entry of 1874 and her marriage entry of 1900 both name him as her father. The Prague police report of 1940 does too."
+  },
+  "story": "Adolf was the son of Joachim Herrmann of Rattay. In December 1868, not yet twenty-five, he married Amalie Landauer in Kohljanowitz. He rented the estate farm in the nearby village of Blato, and three daughters were born there: Helene, Augustine and Olga.\n\nBy August 1900, when Olga married, he lived in Pardubice. An Adolf Hermann of Pardubice signed as a witness, very probably the bride's father.\n\nBy August 1940 he was dead. A Prague policeman put a small cross beside his name.",
+  "father": "joachim-h",
+  "mother": "anna-sd",
+  "born": "about January 1844",
+  "notes": [
+   "His birth is counted back from his age at the wedding, 24 years and 11 months. I have not seen the birth entry."
+  ]
+ },
+ {
+  "id": "amalie-l",
+  "name": "Amalie Landauer",
+  "he": "אמליה לנדאואר",
+  "sex": "f",
+  "branch": "weil",
+  "spouses": [
+   "adolf-h"
+  ],
+  "died": "before 1940",
+  "link": {
+   "grade": "Proven",
+   "why": "Olga's birth entry of 1874 and her marriage entry of 1900 both name her as mother, born Landauer. The Prague police report of 1940 does too."
+  },
+  "story": "Amalie was born in Patzau, a small town in southern Bohemia. She was nineteen when she married Adolf Herrmann in December 1868. Her daughters Helene, Augustine and Olga were born in Blato. By August 1940 she was dead.",
+  "father": "isak-l",
+  "mother": "rosalia-m",
+  "born": "9 Oct 1849",
+  "bornPlace": "pacov"
+ },
+ {
+  "id": "aharon-s",
+  "name": "Aharon Schulman the elder",
+  "he": "אהרון שולמן (הסב)",
+  "sex": "m",
+  "branch": "schulman",
+  "spouses": [
+   "freida-s"
+  ],
+  "link": {
+   "grade": "Proven",
+   "why": "The death register of 1939 calls Binyamin a son of Aron and Freida Šulman. I read the page itself. Binyamin gave the name Aharon to a son."
+  },
+  "story": "Binyamin's father is known from one line in his son's death entry. A grandson was given his name."
+ },
+ {
+  "id": "freida-s",
+  "name": "Freida Schulman",
+  "he": "פריידה שולמן",
+  "sex": "f",
+  "branch": "schulman",
+  "spouses": [
+   "aharon-s"
+  ],
+  "surnameNote": "maiden name unknown",
+  "link": {
+   "grade": "Proven",
+   "why": "Named with Aharon in the same entry of 1939, read on the page itself. Binyamin gave the name Frida to a daughter."
+  },
+  "story": "Freida is known from her son's death entry. Her granddaughter Frida, killed in 1941, carried her name."
+ },
+ {
+  "id": "nachman-g",
+  "name": "Nachman Gafanovich",
+  "he": "נחמן גפנוביץ",
+  "sex": "m",
+  "branch": "schulman",
+  "spouses": [
+   "rachel-g"
+  ],
+  "link": {
+   "grade": "Proven",
+   "why": "The death register of 1937 calls Rivka a daughter of Nachman and Rochel-Riva Gafanovich. I read the page itself. Rivka gave the name Nachman to a son."
+  },
+  "story": "Rivka's father. She named a son Nachman."
+ },
+ {
+  "id": "rachel-g",
+  "name": "Rachel Rivka Gafanovich",
+  "he": "רחל רבקה גפנוביץ",
+  "aka": [
+   "Rochel Riva"
+  ],
+  "sex": "f",
+  "branch": "schulman",
+  "spouses": [
+   "nachman-g"
+  ],
+  "surnameNote": "maiden name unknown",
+  "link": {
+   "grade": "Probable",
+   "why": "Named with Nachman in the same entry of 1937, read on the page itself. It is one record, and mother and daughter carry almost the same name, so a mix-up is possible."
+  },
+  "story": "Rivka's mother, written Rochel-Riva in the register.",
+  "notes": [
+   "Geni says she died in 1885, the year Rivka was born. No record seen."
+  ]
+ },
+ {
+  "id": "nachman-y",
+  "name": "Nachman Yosl Schulman",
+  "he": "נחמן יוסל שולמן",
+  "sex": "m",
+  "branch": "schulman",
+  "father": "binyamin",
+  "mother": "rivka",
+  "collateral": true,
+  "born": "1919",
+  "died": "10 Jul 1932",
+  "diedPlace": "mazeikiai",
+  "link": {
+   "grade": "Proven",
+   "why": "The death register of 1932 names Binyamin and Rebeka Šulman as his parents."
+  },
+  "story": "Nachman Yosl was Aharon's younger brother, a schoolboy, born in 1919. He drowned in Mažeikiai on 10 July 1932. The register calls it an accident. The family's own papers do not mention him."
+ },
+ {
+  "id": "samuel-m",
+  "name": "Mendel Samuel",
+  "he": "מנדל סמואל",
+  "aka": [
+   "Samuel Mendel"
+  ],
+  "sex": "m",
+  "branch": "choment",
+  "spouses": [
+   "regina"
+  ],
+  "born": "27 May 1855",
+  "bornPlace": "maglapos",
+  "died": "12 Oct 1897",
+  "diedPlace": "vienna",
+  "link": {
+   "grade": "Probable",
+   "why": "Oskar's birth form names him as father, but the line was struck out because the parents were not legally married. A note on the form says Regine was registered as living with him at Ayrenhofgasse 8, and his own death entry gives that address."
+  },
+  "story": "Mendel had been a porter in Vienna. He was born in Magyar Lápos in Hungary, now Târgu Lăpuș in Romania. He died of heart disease on 12 October 1897, aged forty-two, five months after Oskar was born.",
+  "notes": [
+   "His surname was Samuel. The Vienna registers write him both ways round, but in the index to the birth register of his home town he is Mendel, son of David Samuel, with his date of death added beside the entry. Had Oskar carried his father's name, he would have been Oskar Samuel.",
+   "The register marks him as married, without saying to whom. It may mean a religious wedding with Regine that the state did not recognise, or an earlier wife."
+  ],
+  "father": "david-s",
+  "mother": "anna-s"
+ },
+ {
+  "id": "regina",
+  "name": "Regina Choment",
+  "he": "רגינה חומנט",
+  "aka": [
+   "Regine Choment",
+   "Regine Chament",
+   "Regina Chomet"
+  ],
+  "sex": "f",
+  "branch": "choment",
+  "father": "chune",
+  "mother": "leie",
+  "spouses": [
+   "samuel-m"
+  ],
+  "born": "about 1858",
+  "bornPlace": "tarnow",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as Oskar's mother in the birth register and on the birth form of 1897."
+  },
+  "story": "Regina came to Vienna from Tarnów in Galicia and worked as a housekeeper. Four of her children have been found in the birth registers so far: Sidonie, Hermann, Johanna and Oskar. Each was entered as illegitimate under her own surname, and Oskar's surname, and his daughters', came from her.",
+  "notes": [
+   "The form gives her birth year as 1858, and the police registration quoted in its margin gives 1859. The Tarnów index has no birth entry for her.",
+   "When she died is not known. A Regine Chomet buried in 1899 was born Elster and is another woman."
+  ]
+ },
+ {
+  "id": "chune",
+  "name": "Chune Choment",
+  "he": "חונא חומנט",
+  "aka": [
+   "Chune Chomet"
+  ],
+  "sex": "m",
+  "branch": "choment",
+  "spouses": [
+   "leie"
+  ],
+  "link": {
+   "grade": "Probable",
+   "why": "Sidonie's birth entry of 1889 calls Regine a daughter of Chune and Leie Choment of Tarnów. It is one record, but the Tarnów index shows a couple of these names having children in the same years."
+  },
+  "story": "Chune and Leie Choment lived in Tarnów. The index of Jewish births there has a Chune and Leie Chomet with children between 1858 and 1867: Sprinze, who died as a baby, Zalmen Gedalie, a stillborn child, and Chane."
+ },
+ {
+  "id": "leie",
+  "name": "Leie Choment",
+  "he": "לאה חומנט",
+  "aka": [
+   "Leia",
+   "Laje"
+  ],
+  "sex": "f",
+  "branch": "choment",
+  "spouses": [
+   "chune"
+  ],
+  "surnameNote": "maiden name unknown",
+  "link": {
+   "grade": "Probable",
+   "why": "Named with Chune in Sidonie's birth entry of 1889, and as mother in the Tarnów birth index."
+  },
+  "story": "Leie was Regina's mother. The Tarnów births index does not give her maiden name."
+ },
+ {
+  "id": "sidonie",
+  "name": "Sidonie Choment",
+  "he": "סידוניה חומנט",
+  "sex": "f",
+  "born": "24 Jul 1889",
+  "bornPlace": "vienna",
+  "link": {
+   "grade": "Probable",
+   "why": "Her mother is Regine Choment of Tarnów, as Oskar's is. No record names them together."
+  },
+  "story": "Sidonie was born at Volkertstrasse 19 in Leopoldstadt. A note added to her entry says she left the Jewish community in 1925. Another note names her mother's parents, and that takes the family back to Tarnów.",
+  "notes": [
+   "Geni calls her Sidonie Helena Bartosch. No marriage record has been seen."
+  ],
+  "branch": "choment",
+  "mother": "regina",
+  "collateral": true
+ },
+ {
+  "id": "hermann-c",
+  "name": "Hermann Choment",
+  "he": "הרמן חומנט",
+  "sex": "m",
+  "born": "13 Sep 1891",
+  "bornPlace": "vienna",
+  "link": {
+   "grade": "Probable",
+   "why": "His mother is Regine Choment, written with the word 'allegedly'. The surname is very rare in Vienna."
+  },
+  "story": "Hermann was born in Leopoldstadt in 1891. He is probably the merchant Hermann Choment who was found unconscious in a hotel room in Baden in December 1924. He had left money and a note asking that his bill and his debts be paid. Whether he recovered is not known.",
+  "notes": [
+   "The newspapers give his age as thirty-two. He would have been thirty-three."
+  ],
+  "branch": "choment",
+  "mother": "regina",
+  "collateral": true
+ },
+ {
+  "id": "johanna",
+  "name": "Johanna Choment",
+  "he": "יוהנה חומנט",
+  "sex": "f",
+  "born": "17 Sep 1894",
+  "bornPlace": "vienna",
+  "link": {
+   "grade": "Proven",
+   "why": "Oskar's birth form names her as the child before him, with the same birth date as her own entry (register Q 1894, p. 234)."
+  },
+  "story": "Johanna was the child before Oskar. No later record of her has been found yet.",
+  "notes": [
+   "Geni gives her a married name, Fintsches. No marriage record has been seen."
+  ],
+  "branch": "choment",
+  "mother": "regina",
+  "collateral": true
+ },
+ {
+  "id": "isidor",
+  "name": "Isidor Bunzl",
+  "he": "איזידור בונצל",
+  "sex": "m",
+  "branch": "weil",
+  "spouses": [
+   "olga"
+  ],
+  "collateral": true,
+  "relation": "Your great-great-grandmother's second husband",
+  "born": "about 1874",
+  "died": "before 1940",
+  "link": {
+   "grade": "Proven",
+   "why": "The newspapers of 1922 and the Prague police report of 1940 both name him as Olga's husband."
+  },
+  "story": "Isidor was a fur dealer at Westbahnstrasse 41. By 1940 Olga was his widow.",
+  "aka": [
+   "Isidor Bunzel"
+  ]
+ },
+ {
+  "id": "georg-h",
+  "name": "Georg Hermann",
+  "he": "גאורג הרמן",
+  "sex": "m",
+  "branch": "weil",
+  "father": "adolf-h",
+  "mother": "amalie-l",
+  "collateral": true,
+  "born": "about 1890",
+  "link": {
+   "grade": "Probable",
+   "why": "The newspapers call him Isidor Bunzl's brother-in-law, and he shares Olga's maiden name. He worked in Pardubice, where she had married. No record names his parents."
+  },
+  "story": "Georg was director of a knitwear and glove factory in Pardubice. In February 1922 a former housemaid of the Bunzls accused him of rape, and he was arrested in Vienna. He denied it firmly. How the case ended has not been found.",
+  "notes": [
+   "He is not among the Czech victims of the Holocaust listed at holocaust.cz under Herrmann or Hermann with a birth year of 1890 or 1891.",
+   "Geni lists a Jiří Hermann among the children of Adolf and Amalie. Jiří is the Czech form of Georg."
+  ]
+ },
+ {
+  "id": "isak-weil",
+  "name": "Isak Weil",
+  "he": "איזאק וייל",
+  "aka": [
+   "Ignatz Weil (on Geni)"
+  ],
+  "sex": "m",
+  "spouses": [
+   "elisabeth-j"
+  ],
+  "link": {
+   "grade": "Proven",
+   "why": "Gustav's birth entry of 1869 names him as father. The date, Neuhaus and Kamenitz all match what Martha's birth form says about Gustav."
+  },
+  "story": "Isak Weil was born in Kamenitz on 7 May 1824, in house 199, the son of a merchant, Wolf Weil. He became a cloth dealer there.\n\nHe married twice. His first wife, Antonia Schneider, died in February 1852 at twenty-five, three weeks after their newborn twins. In January 1853 he married Elisabeth Jolesch. By 1869, when Gustav was born, they lived in Neuhaus.",
+  "notes": [
+   "Geni has him as Ignatz (Isak) Weil, 1824 to 1893, and says that he died in Benešov at 69. That age fits the birth of 1824. I have not seen the death record.",
+   "Gustav's marriage entry of August 1900 calls his father late, so he had died by then. This fits Geni's 1893."
+  ],
+  "branch": "weil",
+  "father": "wolf-w",
+  "mother": "katharina-e",
+  "born": "7 May 1824",
+  "bornPlace": "kamenitz"
+ },
+ {
+  "id": "elisabeth-j",
+  "name": "Elisabeth Jolesch",
+  "he": "אליזבת יולש",
+  "sex": "f",
+  "spouses": [
+   "isak-weil"
+  ],
+  "father": "simon-j",
+  "mother": "anna-p",
+  "link": {
+   "grade": "Proven",
+   "why": "Gustav's birth entry of 1869 names her as mother and gives both her parents."
+  },
+  "story": "Elisabeth was the daughter of a goldsmith, Simon Jolesch, who worked in Goltsch-Jenikau and later in Neuhaus. She was twenty-four when she married Isak Weil, a widower, in Kamenitz in January 1853. When her son Gustav was circumcised in April 1869, her father was the sandek.",
+  "notes": [
+   "Her age at the marriage puts her birth at about 1828. Geni gives 1825 to 1903, with her death in Tábor. I have not seen a record for those dates."
+  ],
+  "branch": "weil",
+  "born": "about 1828"
+ },
+ {
+  "id": "simon-j",
+  "name": "Simon Jolesch",
+  "he": "שמעון יולש",
+  "sex": "m",
+  "spouses": [
+   "anna-p"
+  ],
+  "link": {
+   "grade": "Proven",
+   "why": "Gustav's birth entry of 1869 names him twice: as Elisabeth's father, and as the sandek at her son's circumcision. Both times he is a goldsmith in Neuhaus."
+  },
+  "story": "Simon Jolesch was a goldsmith, in Goltsch-Jenikau in 1852 and later in Neuhaus. On 5 April 1869 he was the sandek at the circumcision of his grandson Gustav.",
+  "notes": [
+   "Geni says that he was born about 1792 and died in Neuhaus in 1869, the year of the circumcision. I have not seen a record of his death."
+  ],
+  "branch": "weil"
+ },
+ {
+  "id": "anna-p",
+  "name": "Anna Pasowsky",
+  "he": "אנה פזובסקי",
+  "aka": [
+   "Pazowsky (on Geni)"
+  ],
+  "sex": "f",
+  "spouses": [
+   "simon-j"
+  ],
+  "link": {
+   "grade": "Probable",
+   "why": "Named once, as Elisabeth's mother, in Gustav's birth entry of 1869. No second record has been seen."
+  },
+  "story": "Anna is known from one line in her grandson's birth entry, which gives her maiden name.",
+  "notes": [
+   "Gustav's birth entry of 1869 calls her Anna. Elisabeth's marriage entry of 1853 calls her Eva. Both give the maiden name Pasowsky.",
+   "Geni gives about 1801 to 1872. I have not seen a record for those dates."
+  ],
+  "branch": "weil"
+ },
+ {
+  "id": "wolf-w",
+  "name": "Wolf Weil",
+  "he": "וולף וייל",
+  "sex": "m",
+  "spouses": [
+   "katharina-e"
+  ],
+  "born": "about 1787",
+  "father": "samuel-w",
+  "mother": "rebeka-f",
+  "link": {
+   "grade": "Proven",
+   "why": "Isak's birth entry of 1824 and both his marriage entries, of 1850 and 1853, name him as father. The entry of 1853 also names the wife and father-in-law who appear in Gustav's birth entry."
+  },
+  "story": "Wolf Weil was a merchant in Kamenitz. He lived in house 199, where Isak was born in 1824, and in 1833 he still lived there, aged about forty-six.\n\nHe was the eldest son. In Bohemia only a limited number of Jewish men held the right to found a family, and Wolf was one of them, a Familiant.",
+  "notes": [
+   "Geni says that he was born in 1790. The statement of 1833 makes him about forty-six, so born about 1787."
+  ],
+  "branch": "weil"
+ },
+ {
+  "id": "katharina-e",
+  "name": "Katharina Epstein",
+  "he": "קתרינה אפשטיין",
+  "sex": "f",
+  "spouses": [
+   "wolf-w"
+  ],
+  "link": {
+   "grade": "Probable",
+   "why": "Three entries name Isak's mother as Katharina. Two of them, of 1824 and 1850, call her Epstein. The marriage entry of 1853 calls her Kafka. The first name is firm, the maiden name is not."
+  },
+  "story": "Katharina came from Kamenitz. At Isak's circumcision in May 1824 the sandek was Elias Epstein, a merchant in the town and perhaps a relative of hers.",
+  "notes": [
+   "The register of 1824 says that she was from Kamenitz. Those of 1850 and 1853 say Kalladei, probably Koloděje nad Lužnicí.",
+   "Geni gives 1790 to 1870 and calls her father Joachim. I have not seen a record of either."
+  ],
+  "branch": "weil"
+ },
+ {
+  "id": "samuel-w",
+  "name": "Samuel Weil",
+  "he": "שמואל וייל",
+  "sex": "m",
+  "spouses": [
+   "rebeka-f"
+  ],
+  "died": "before 1833",
+  "father": "jakob-w",
+  "link": {
+   "grade": "Probable",
+   "why": "Three townsmen named him in 1833 as the father of Wolf Weil of house 199. They spoke from memory, because the old register had burned."
+  },
+  "story": "Samuel Weil was a leaseholder and tobacco dealer in Kamenitz. He and Rebeka had five children living in 1833: Wolf, Michael, Jakob, Markus and Maria.",
+  "branch": "weil"
+ },
+ {
+  "id": "rebeka-f",
+  "name": "Rebeka Fanta",
+  "he": "רבקה פנטה",
+  "sex": "f",
+  "spouses": [
+   "samuel-w"
+  ],
+  "link": {
+   "grade": "Probable",
+   "why": "The statement of 1833 names her as the mother of Jakob, Samuel's third son, and gives her maiden name and home town. It does not say outright that she was also Wolf's mother."
+  },
+  "story": "Rebeka came from Zlonitz, now Zlonice, north-west of Prague.",
+  "notes": [
+   "Geni calls her Rebeka Kohn. The statement of 1833 calls her Fanta, and so do the marriage entries of three of her sons, Jakob, Michael and Markus, in the same register (scans 54 to 56)."
+  ],
+  "branch": "weil"
+ },
+ {
+  "id": "jakob-w",
+  "name": "Jakob Weil",
+  "he": "יעקב וייל",
+  "sex": "m",
+  "died": "before 1833",
+  "link": {
+   "grade": "Probable",
+   "why": "The statement of 1833 names him as Samuel's father, and he stands at the top of the family tree drawn below it."
+  },
+  "story": "Jakob Weil was a leaseholder and brandy distiller in Kamenitz, in house 9. The witnesses of 1833 called him the first Familiant of the town, the first Jew there with the right to found a family. He had two sons, Veit and Samuel.",
+  "branch": "weil"
+ },
+ {
+  "id": "margule-h",
+  "name": "Margule Haselnuss",
+  "he": "מרגולה הזלנוס",
+  "sex": "f",
+  "branch": "gazelnus",
+  "father": "moses-g",
+  "mother": "fani",
+  "collateral": true,
+  "notes": [
+   "Another Margule Haselnuss, daughter of Isak and Etie, had a child in Strusów in the same year, 1898. They are two women."
+  ],
+  "link": {
+   "grade": "Probable",
+   "why": "Birth entries of her children call her a daughter of Moses and Feige Haselnuss of Boryczówka. That this is the couple who were Josef's parents is Probable."
+  },
+  "story": "Margule lived in Strusów with Abraham Chajmowicz. Five of their children are in the registers of 1888 to 1898: Bruche, Jüdel, Mindel, Jacob Eisig and Peisach."
+ },
+ {
+  "id": "brana-h",
+  "name": "Brana Haselnuss",
+  "he": "ברנה הזלנוס",
+  "sex": "f",
+  "branch": "gazelnus",
+  "father": "moses-g",
+  "mother": "fani",
+  "collateral": true,
+  "born": "about 1864",
+  "died": "9 Oct 1926",
+  "diedPlace": "boryczowka",
+  "notes": [
+   "The death entry names no parents. It is matched by her name, the village and her age, and the age would make her almost Josef's twin, so it may be rounded."
+  ],
+  "link": {
+   "grade": "Probable",
+   "why": "Birth entries of her children call her a daughter of Moses and Feige Haselnuss of Boryczówka. That this is the couple who were Josef's parents is Probable."
+  },
+  "story": "Brana lived in Boryczówka with Abraham Dawid Hahn. Her children in the registers are Srul Feiwisz (1900), Józef Szymon (1904) and Beila Eidel (1907). She died in the village on 9 October 1926, aged sixty-two."
+ },
+ {
+  "id": "cywia-h",
+  "name": "Cywia Haselnuss",
+  "he": "ציביה הזלנוס",
+  "sex": "f",
+  "branch": "gazelnus",
+  "father": "moses-g",
+  "mother": "fani",
+  "collateral": true,
+  "link": {
+   "grade": "Probable",
+   "why": "Birth entries of her children call her a daughter of Moses and Feige Haselnuss of Boryczówka. That this is the couple who were Josef's parents is Probable."
+  },
+  "story": "Cywia is known from one entry, the birth of a daughter who was not named, in Boryczówka on 9 September 1898."
+ },
+ {
+  "id": "ettel-h",
+  "name": "Ettel Haselnuss",
+  "he": "אטל הזלנוס",
+  "sex": "f",
+  "branch": "gazelnus",
+  "father": "moses-g",
+  "mother": "fani",
+  "collateral": true,
+  "link": {
+   "grade": "Probable",
+   "why": "Birth entries of her children call her a daughter of Moses and Feige Haselnuss of Boryczówka. That this is the couple who were Josef's parents is Probable."
+  },
+  "story": "Ettel is known from the entry of a stillborn daughter in Boryczówka in December 1895. An Etia, also a daughter of Moses and Feige, had lost a child that February. They are probably one woman."
+ },
+ {
+  "id": "joachim-h",
+  "name": "Joachim Herrmann",
+  "he": "יואכים הרמן",
+  "sex": "m",
+  "branch": "weil",
+  "link": {
+   "grade": "Proven",
+   "why": "Adolf's marriage entry of 1868 names both his parents. I read the entry itself."
+  },
+  "story": "Joachim lived in Rattay, today Rataje nad Sázavou, a few kilometres from Kohljanowitz, where his son Adolf married in 1868.",
+  "spouses": [
+   "anna-sd"
+  ],
+  "notes": [
+   "Geni gives his birth as about 1809. I have not seen a record of it."
+  ]
+ },
+ {
+  "id": "anna-sd",
+  "name": "Anna Seidlitz",
+  "he": "אנה זיידליץ",
+  "sex": "f",
+  "branch": "weil",
+  "link": {
+   "grade": "Proven",
+   "why": "Adolf's marriage entry of 1868 names both his parents. I read the entry itself."
+  },
+  "story": "Anna came from a town that the clerk wrote as Senftenberg, probably today's Žamberk in eastern Bohemia.",
+  "spouses": [
+   "joachim-h"
+  ],
+  "notes": [
+   "The name of her town is hard to read.",
+   "Geni gives her birth as about 1813. I have not seen a record of it."
+  ]
+ },
+ {
+  "id": "isak-l",
+  "name": "Isak Landauer",
+  "he": "איזאק לנדאואר",
+  "sex": "m",
+  "branch": "weil",
+  "link": {
+   "grade": "Proven",
+   "why": "Five register entries, from 1849 to 1874, name the couple as Amalie's parents."
+  },
+  "story": "Isak was a trader in Patzau, today Pacov, in southern Bohemia. His daughter Amalie was born there in 1849.",
+  "father": "bernard-l",
+  "mother": "judith-r",
+  "spouses": [
+   "rosalia-m"
+  ],
+  "notes": [
+   "Geni says that he was born in 1789. He would have been sixty when Amalie was born, so that date needs checking."
+  ]
+ },
+ {
+  "id": "rosalia-m",
+  "name": "Rosalia Mautner",
+  "he": "רוזליה מאוטנר",
+  "sex": "f",
+  "branch": "weil",
+  "link": {
+   "grade": "Proven",
+   "why": "Five register entries, from 1849 to 1874, name the couple as Amalie's parents."
+  },
+  "story": "Rosalia came from Sudoměřice, a village north of Tábor, and lived with Isak in Patzau.",
+  "father": "joachim-m",
+  "mother": "ludmila-s",
+  "spouses": [
+   "isak-l"
+  ],
+  "notes": [
+   "Geni says that she was born in 1817. I have not seen a record of it."
+  ]
+ },
+ {
+  "id": "bernard-l",
+  "name": "Bernard Landauer",
+  "he": "ברנרד לנדאואר",
+  "sex": "m",
+  "branch": "weil",
+  "link": {
+   "grade": "Probable",
+   "why": "Named once, in Amalie's birth entry of 1849, which I read. Geni gives the same name. A second record would make it proven."
+  },
+  "story": "Bernard was the father of Isak Landauer of Patzau.",
+  "spouses": [
+   "judith-r"
+  ],
+  "notes": [
+   "Geni calls him Bernard Beermann Landauer, born in 1751, died in Pacov in 1833. I have not seen those records."
+  ]
+ },
+ {
+  "id": "judith-r",
+  "name": "Judith Rosenbaum",
+  "he": "יהודית רוזנבאום",
+  "sex": "f",
+  "branch": "weil",
+  "link": {
+   "grade": "Probable",
+   "why": "Named once, in Amalie's birth entry of 1849, which I read. Geni gives the same name. A second record would make it proven."
+  },
+  "story": "Judith was the wife of Bernard Landauer. Her father, Juda Rosenbaum, was from Patzau.",
+  "father": "juda-r",
+  "spouses": [
+   "bernard-l"
+  ]
+ },
+ {
+  "id": "joachim-m",
+  "name": "Joachim Mautner",
+  "he": "יואכים מאוטנר",
+  "sex": "m",
+  "branch": "weil",
+  "link": {
+   "grade": "Probable",
+   "why": "Named once, in Amalie's birth entry of 1849, which I read. Geni gives the same name. A second record would make it proven."
+  },
+  "story": "Joachim Mautner lived in Sudoměřice, a village north of Tábor.",
+  "spouses": [
+   "ludmila-s"
+  ]
+ },
+ {
+  "id": "ludmila-s",
+  "name": "Ludmila Stránský",
+  "he": "לודמילה סטרנסקי",
+  "sex": "f",
+  "branch": "weil",
+  "link": {
+   "grade": "Probable",
+   "why": "Named once, in Amalie's birth entry of 1849, which I read. Geni gives the same name. A second record would make it proven."
+  },
+  "story": "Ludmila was the wife of Joachim Mautner and the daughter of Salomon Stránský.",
+  "father": "salomon-st",
+  "spouses": [
+   "joachim-m"
+  ]
+ },
+ {
+  "id": "juda-r",
+  "name": "Juda Rosenbaum",
+  "he": "יודא רוזנבאום",
+  "sex": "m",
+  "branch": "weil",
+  "link": {
+   "grade": "Probable",
+   "why": "Named once, in Amalie's birth entry of 1849, which I read. Geni gives the same name. A second record would make it proven."
+  },
+  "story": "Juda Rosenbaum was from Patzau. His great-granddaughter Amalie was born there in 1849."
+ },
+ {
+  "id": "salomon-st",
+  "name": "Salomon Stránský",
+  "he": "שלמה סטרנסקי",
+  "sex": "m",
+  "branch": "weil",
+  "link": {
+   "grade": "Probable",
+   "why": "Named once, in Amalie's birth entry of 1849, which I read. Geni gives the same name. A second record would make it proven."
+  },
+  "story": "Salomon Stránský lived in a village in the Tábor district whose name I could not identify.",
+  "notes": [
+   "The clerk's spelling looks like Kwiztusch."
+  ]
+ },
+ {
+  "id": "helene-h",
+  "name": "Helene Herrmann",
+  "he": "הלנה הרמן",
+  "sex": "f",
+  "branch": "weil",
+  "link": {
+   "grade": "Proven",
+   "why": "Her birth entry names the same parents and grandparents as Olga's."
+  },
+  "story": "Helene was Olga's older sister, born in Blato.",
+  "father": "adolf-h",
+  "mother": "amalie-l",
+  "collateral": true,
+  "born": "Nov 1870",
+  "bornPlace": "blato"
+ },
+ {
+  "id": "augustine-h",
+  "name": "Augustine Herrmann",
+  "he": "אוגוסטינה הרמן",
+  "sex": "f",
+  "branch": "weil",
+  "link": {
+   "grade": "Proven",
+   "why": "Her birth entry names the same parents and grandparents as Olga's."
+  },
+  "story": "Augustine was Olga's older sister, born in Blato.",
+  "father": "adolf-h",
+  "mother": "amalie-l",
+  "collateral": true,
+  "born": "Apr 1872",
+  "bornPlace": "blato"
+ },
+ {
+  "id": "david-s",
+  "name": "David Samuel",
+  "he": "דוד סמואל",
+  "sex": "m",
+  "branch": "choment",
+  "link": {
+   "grade": "Probable",
+   "why": "The index to the birth register of Magyarlápos names the parents. I have not seen the page itself."
+  },
+  "story": "David lived in Magyarlápos. Besides Mendel he and Anna had a son Josef, born in 1860.",
+  "spouses": [
+   "anna-s"
+  ],
+  "notes": [
+   "A David Samuel was sandek at circumcisions in the town between 1851 and 1882. It may be the same man."
+  ]
+ },
+ {
+  "id": "anna-s",
+  "name": "Anna, wife of David Samuel",
+  "he": "אנה, אשתו של דוד סמואל",
+  "sex": "f",
+  "branch": "choment",
+  "link": {
+   "grade": "Probable",
+   "why": "The index to the birth register of Magyarlápos names the parents. I have not seen the page itself."
+  },
+  "story": "The register gives only her first name.",
+  "spouses": [
+   "david-s"
+  ]
+ },
+ {
+  "id": "josef-s",
+  "name": "Josef Samuel",
+  "he": "יוסף סמואל",
+  "sex": "m",
+  "branch": "choment",
+  "link": {
+   "grade": "Probable",
+   "why": "The index to the birth register of Magyarlápos gives him the same parents as Mendel."
+  },
+  "story": "Josef stayed in Magyarlápos and died there at seventy-one.",
+  "father": "david-s",
+  "mother": "anna-s",
+  "collateral": true,
+  "born": "21 Jun 1860",
+  "bornPlace": "maglapos",
+  "died": "28 Dec 1931",
+  "diedPlace": "maglapos"
+ },
+ {
+  "id": "rifke-g",
+  "name": "Rivka Egozi, born Rifke Gründlinger",
+  "he": "רבקה אגוזי (גרינדלינגר)",
+  "sex": "f",
+  "branch": "gazelnus",
+  "spouses": [
+   "isak"
+  ],
+  "collateral": true,
+  "born": "5 Sep 1904",
+  "bornPlace": "horodenka",
+  "died": "13 Feb 1969",
+  "relation": "Wife of your grandfather's brother",
+  "link": {
+   "grade": "Proven",
+   "why": "The marriage entry of 1927, and the burial register, which gives the same father's name."
+  },
+  "story": "Rifke was born in Horodenka, the daughter of Dawid and Bas Szeiwa Gründlinger. She married Isak Haselnuss there in 1927 and is buried beside him and their son in Netanya."
+ },
+ {
+  "id": "avraham-e",
+  "name": "Avraham Egozi, born Abraham Aron Haselnuss",
+  "he": "אברהם אגוזי (אברהם אהרון הזלנוס)",
+  "sex": "m",
+  "branch": "gazelnus",
+  "father": "isak",
+  "mother": "rifke-g",
+  "collateral": true,
+  "born": "1928",
+  "bornPlace": "horodenka",
+  "died": "4 Feb 1951",
+  "relation": "Your mother's cousin",
+  "link": {
+   "grade": "Proven",
+   "why": "The family names him as Yitzhak's son, killed in a road accident. The burial register has Avraham, son of Yitzhak, beside Yitzhak, and a newspaper of the next day names him and Kfar Yona."
+  },
+  "story": "Avraham was an only child, born in the year after his parents' wedding. In Israel his surname was Egozi, and he lived in Kfar Yona. On the morning of 4 February 1951 two vehicles collided on the road from Acre to Safed, one of them from the army. Avraham, twenty-three according to a newspaper, was one of the three dead.",
+  "notes": [
+   "The birth index of Horodenka has an Abraham Aron Haselnus, no. 44 of 1928. It gives no parents. The name and the year fit, and he is the only Haselnuss child in the index.",
+   "That he was an only child is known from the family."
+  ]
+ },
+ {
+  "id": "feige-h",
+  "name": "Feige (Fanny) Graubart, born Herrmann",
+  "he": "פייגה (פאני) גראובארט לבית הרמן",
+  "sex": "f",
+  "branch": "gazelnus",
+  "father": "david-f",
+  "mother": "reisie",
+  "spouses": [
+   "salomon-g"
+  ],
+  "collateral": true,
+  "born": "25 Jul 1866",
+  "died": "22 Nov 1950",
+  "diedPlace": "sf",
+  "link": {
+   "grade": "Proven",
+   "why": "The Radautz birth entry of 1894 calls her the daughter of David and Resi Herrmann from Zaleszczyki. Frima's marriage entry of 1916 gives her parents as Dawid and Reisie Herman of Olihrad in the Zaleszczyki district. Two registers, two countries, the same couple."
+  },
+  "story": "Feige lived with Salomon Graubart in Radautz, where their son was born in 1894. By 1911 she was in Saint Paul, Minnesota, and by 1917 a widow whose sons supported her. She died in San Francisco in 1950 and lies in the Eternal Home cemetery at Colma.",
+  "notes": [
+   "Her gravestone reads 'Feine daughter of Yitzhak David', and the first letter of the given name is hard to read.",
+   "The California death index gives her birth as 25 July 1866 and her mother's maiden name as Herman.",
+   "Her own birth is not in the Radautz index, which fits a birth in Galicia, in her parents' district."
+  ]
+ },
+ {
+  "id": "salomon-g",
+  "name": "Salomon Graubart",
+  "he": "סלומון גראובארט",
+  "sex": "m",
+  "branch": "gazelnus",
+  "spouses": [
+   "feige-h"
+  ],
+  "collateral": true,
+  "link": {
+   "grade": "Proven",
+   "why": "Named as the father in the Radautz birth entry of 17 June 1894, and as Solomon Graubart in his daughter Jennie's Social Security file."
+  },
+  "story": "Salomon lived with Feige in Radautz in 1894, in a marriage the state did not register. He was alive in 1903, when Harry was born in Bukovina, and Feige was a widow by 1917.",
+  "notes": [
+   "No death record has been found for him, in Bukovina, in Vienna or in America. The year 1907, which Find a Grave gives, has no record behind it.",
+   "He is plausibly a son of Abraham Graubart of Radautz, who died in 1881, since the boy born in 1894 was named Abraham. That is not proven."
+  ],
+  "relation": "Husband of Fanny, Frima's sister"
+ },
+ {
+  "id": "jenny-g",
+  "name": "Jennie Graubart Lourie",
+  "he": "ג׳ני גראובארט לורי",
+  "sex": "f",
+  "branch": "gazelnus",
+  "father": "salomon-g",
+  "mother": "feige-h",
+  "collateral": true,
+  "born": "1891",
+  "died": "1979",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as a child of Fannie Graubart in her death notice of 1 December 1950."
+  },
+  "story": "Jennie married Max Lourie in Saint Paul on 4 June 1911. The licence names no parents.",
+  "relation": "First cousin of your grandfather"
+ },
+ {
+  "id": "adolph-g",
+  "name": "Abraham (Adolph) Graubart",
+  "he": "אברהם (אדולף) גראובארט",
+  "sex": "m",
+  "branch": "gazelnus",
+  "father": "salomon-g",
+  "mother": "feige-h",
+  "collateral": true,
+  "born": "17 Jun 1894",
+  "died": "1981",
+  "link": {
+   "grade": "Probable",
+   "why": "The Radautz entry of 1894 and the Adolph of the American papers agree in year, in birthplace and in the root of the name, and the 1950 death notice puts an Adolph among Fannie's children. The dates differ by a month, 17 June against 20 May."
+  },
+  "story": "Born in house 297 in Radautz. In Saint Paul in 1917 he was a barber of 159 North Grotto Street, still a subject of Austria, and asked to be let off the draft because he supported his mother. He died in San Francisco in 1981.",
+  "bornPlace": "radautz",
+  "aka": [
+   "Abraham Graubart"
+  ],
+  "relation": "First cousin of your grandfather"
+ },
+ {
+  "id": "joe-g",
+  "name": "Joseph (Joe) Graubart",
+  "he": "יוסף (ג׳ו) גראובארט",
+  "sex": "m",
+  "branch": "gazelnus",
+  "father": "salomon-g",
+  "mother": "feige-h",
+  "collateral": true,
+  "born": "1896",
+  "died": "1974",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as a child of Fannie Graubart in her death notice of 1 December 1950."
+  },
+  "story": "Joe took out a marriage licence in San Francisco on 11 August 1921, with Mazie Mendelsohn. He died in Burlingame in 1974.",
+  "relation": "First cousin of your grandfather"
+ },
+ {
+  "id": "belle-g",
+  "name": "Bella (Belle) Diamond, born Graubart",
+  "he": "בלה (בל) דיימונד לבית גראובארט",
+  "sex": "f",
+  "branch": "gazelnus",
+  "father": "salomon-g",
+  "mother": "feige-h",
+  "collateral": true,
+  "born": "1900",
+  "died": "1990",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as a child of Fannie Graubart in her death notice of 1 December 1950."
+  },
+  "story": "Belle is in her mother's death notice of 1950 and in her brother Harry's obituary of 1981.",
+  "relation": "First cousin of your grandfather"
+ },
+ {
+  "id": "frieda-g",
+  "name": "Frieda Farber, born Graubart",
+  "he": "פרידה פארבר לבית גראובארט",
+  "sex": "f",
+  "branch": "gazelnus",
+  "father": "salomon-g",
+  "mother": "feige-h",
+  "collateral": true,
+  "born": "1902",
+  "died": "1980",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as a child of Fannie Graubart in her death notice of 1 December 1950."
+  },
+  "story": "Frieda is in her mother's death notice of 1950. The California death index gives her father as Graubart and her mother as Herman.",
+  "relation": "First cousin of your grandfather"
+ },
+ {
+  "id": "harry-g",
+  "name": "Harry Nathan Graubart",
+  "he": "הארי נתן גראובארט",
+  "sex": "m",
+  "branch": "gazelnus",
+  "father": "salomon-g",
+  "mother": "feige-h",
+  "collateral": true,
+  "born": "13 Nov 1903",
+  "died": "14 Apr 1981",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as a child of Fannie Graubart in her death notice of 1 December 1950."
+  },
+  "story": "Harry was born in Bukovina, at Storozynetz by his own naturalization papers, and owned Graubart Realty on Fillmore Street in San Francisco. The envelope from that firm is the reason this family was looked for at all.",
+  "bornPlace": "sf",
+  "diedPlace": "sf",
+  "relation": "First cousin of your grandfather"
+ },
+ {
+  "id": "sylvan-g",
+  "name": "Sylvan Graubart",
+  "he": "סילבן גראובארט",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Second cousin of your mother",
+  "father": "adolph-g",
+  "born": "8 Feb 1922",
+  "died": "12 Mar 2018",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as a child in Adolph's petition for citizenship of 1934, read in the original."
+  }
+ },
+ {
+  "id": "harold-g",
+  "name": "Harold Graubart",
+  "he": "הרולד גראובארט",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Second cousin of your mother",
+  "father": "adolph-g",
+  "born": "4 Jan 1925",
+  "died": "1966",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as a child in Adolph's petition for citizenship of 1934, read in the original."
+  }
+ },
+ {
+  "id": "shirlee-z",
+  "name": "Shirlee Zimmerman, born Graubart",
+  "he": "שירלי צימרמן לבית גראובארט",
+  "sex": "f",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Second cousin of your mother",
+  "father": "joe-g",
+  "died": "about 1950",
+  "link": {
+   "grade": "Probable",
+   "why": "A newspaper article and an obituary give the same names. Neither gives the name Graubart, so the identification is not certain."
+  }
+ },
+ {
+  "id": "laura-g",
+  "name": "Laura Stephanie Graubart",
+  "he": "לורה סטפני גראובארט",
+  "sex": "f",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Your third cousin",
+  "father": null,
+  "born": "1955",
+  "died": "2014",
+  "link": {
+   "grade": "Probable",
+   "why": "Family notices and public indexes. No certificate has been read."
+  }
+ },
+ {
+  "id": "cameron-g",
+  "name": "Cameron Paul Graubart",
+  "he": "קמרון פול גראובארט",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Your third cousin",
+  "father": null,
+  "born": "1957",
+  "died": "2018",
+  "link": {
+   "grade": "Probable",
+   "why": "Family notices and public indexes. No certificate has been read."
+  }
+ },
+ {
+  "id": "beverly-z",
+  "name": "Beverly Shirlee Zimmerman",
+  "he": "בברלי שירלי צימרמן",
+  "sex": "f",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Your third cousin",
+  "mother": "shirlee-z",
+  "died": "by 2008",
+  "link": {
+   "grade": "Probable",
+   "why": "A newspaper article and an obituary give the same names. Neither gives the name Graubart, so the identification is not certain."
+  }
+ },
+ {
+  "id": "randall-f",
+  "name": "Randall Felzer",
+  "he": "רנדל פלזר",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Your third cousin",
+  "mother": null,
+  "born": "1955",
+  "died": "1977",
+  "link": {
+   "grade": "Probable",
+   "why": "Family notices and public indexes. No certificate has been read."
+  }
+ },
+ {
+  "id": "bruce-g",
+  "name": "Bruce Stanley Graubart",
+  "he": "ברוס סטנלי גראובארט",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Your third cousin",
+  "father": null,
+  "born": "1957",
+  "died": "2013",
+  "link": {
+   "grade": "Probable",
+   "why": "Family notices and public indexes. No certificate has been read."
+  }
+ }
+]
