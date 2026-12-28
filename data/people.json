@@ -68,8 +68,8 @@
  },
  {
   "id": "renee",
-  "name": "Renée (Rena) Choment",
-  "he": "רנה קומנט",
+  "name": "Renée (Rena) Ardon, born Choment",
+  "he": "רנה ארדון (קומנט)",
   "sex": "f",
   "branch": "choment",
   "father": "oskar",
@@ -81,12 +81,93 @@
   ],
   "born": "5 May 1925",
   "bornPlace": "vienna",
-  "died": "before 21 Apr 2020",
+  "died": "23 Jun 2002",
   "link": {
    "grade": "Proven",
    "why": "The 1938 insurance booklet lists her as Oskar's child, and the 1949 refugee file as Martha's daughter."
   },
-  "story": "Rena was born on Westbahnstrasse on 5 May 1925. Her daughters wrote her story down in 2020, after her death. On the night of 9 November 1938, they say, SS men drove Rena and her parents out of their flat. Friends hid them and helped them get forged papers for Switzerland.\n\nThey crossed separately. Oskar went with papers, Martha by another way, and Rena waited alone for two weeks at an inn near the border. In 1949, after Oskar's death, she and her mother left Basel for Israel."
+  "story": "Rena was born on Westbahnstrasse on 5 May 1925. Her daughters wrote her story down in 2020, eighteen years after her death. On the night of 9 November 1938, they say, SS men drove Rena and her parents out of their flat. Friends hid them and helped them get forged papers for Switzerland.\n\nThey crossed separately. Oskar went with papers, Martha by another way, and Rena waited alone for two weeks at an inn near the border. In 1949, after Oskar's death, she and her mother left Basel for Israel.\n\nShe married Yitzhak Ardon, born Kutok, from Bauska in Latvia. She died in Netanya on 23 June 2002, aged seventy-seven, and he was buried beside her eight years later.",
+  "diedPlace": "netanya",
+  "spouses": [
+   "yitzhak-ardon"
+  ]
+ },
+ {
+  "id": "yitzhak-ardon",
+  "name": "Yitzhak Ardon, born Kutok",
+  "he": "יצחק ארדון (קוטוק)",
+  "sex": "m",
+  "branch": "choment",
+  "father": "yaakov-kutok",
+  "mother": "golda-kutok",
+  "spouses": [
+   "renee"
+  ],
+  "collateral": true,
+  "born": "7 Jun 1915",
+  "died": "5 Jan 2010",
+  "diedPlace": "netanya",
+  "relation": "Husband of your grandmother's sister",
+  "aka": [
+   "Yitzhak Kotok"
+  ],
+  "link": {
+   "grade": "Proven",
+   "why": "The burial register puts him in the grave next to Rena, daughter of Oskar. On the page he filled in for his mother in 2004 he signs as Ardon, formerly Kutok, her son."
+  },
+  "story": "Yitzhak was the son of Yaakov and Golda Kutok of Bauska, a town in southern Latvia. He was proud, the family says, that Rabbi Kook came from the same town. Kook was the rabbi of Bauska until 1904, when he left for Jaffa.\n\nHe came to the Land of Israel, the family says, with a Betar company. In 1936 the register of adult members of the Jewish community lists a Yitzhak Kotuk in Ramat Tiomkin, beside Netanya. It was a Betar settlement, and a Betar company of fifty or so lived there in tents and later in a hut. This is probably him. He was twenty-one that year.\n\nHis mother stayed behind. She fled the Germans into the Soviet Union and died of hunger on a collective farm in 1942. Yitzhak, the family says, served in the British army, and a Yitzhak Ardon is on the list of soldiers from the Land of Israel for 1939 to 1945. On 20 January 2004, aged eighty-eight, he filled in a Page of Testimony for her at Yad Vashem.\n\nHe married Rena Choment, and they had two daughters. He died in Netanya in January 2010 and is buried beside Rena.",
+  "notes": [
+   "The birth date comes from his gravestone, as transcribed by BillionGraves, and from the family. No birth record has been seen.",
+   "The family says he was born in Bauska. The Russian army expelled the Jews of Courland in the spring of 1915, weeks before he was born, so the birth itself may have been elsewhere.",
+   "The gravestone transcription gives his death as 5 January 2010, 19 Tevet. The burial register writes 6 January, 20 Tevet, for both death and burial.",
+   "British army: 'Yitzhak Ardon', 1939-45, in the IGRA list of soldiers from Mandate Palestine. He is the only Yitzhak among the Ardons in that database. Probable: the open part of the record has no birth date, father or unit, and the rest is for paying members.",
+   "Ramat Tiomkin: 'Yitzhak Kotuk', register of adults of Knesset Israel, 1936, IGRA. He is the only Yitzhak Kotuk there. Probable: the name, the place and the family's memory of Betar fit, but the open part gives no age or father. That a Betar company lived there comes from Hebrew Wikipedia, which cites newspapers of 1933 to 1935. The Encyclopaedia Judaica names the place among the first Betar settlements."
+  ]
+ },
+ {
+  "id": "golda-kutok",
+  "name": "Golda Kutok, born Karp",
+  "he": "גולדה קוטוק (קרפ)",
+  "sex": "f",
+  "branch": "choment",
+  "spouses": [
+   "yaakov-kutok"
+  ],
+  "collateral": true,
+  "born": "about 1885",
+  "died": "1942",
+  "relation": "Mother of Yitzhak Ardon",
+  "link": {
+   "grade": "Proven",
+   "why": "Yitzhak filled in a Page of Testimony for her and signed as her son. His gravestone names the same parents."
+  },
+  "story": "Golda Karp, daughter of Yaakov, was born in Schoenberg, a small town east of Bauska. She lived in Bauska with her husband Yaakov Kutok, and her son wrote that she had two children. In the Latvian lists she is a widow and a saleswoman, living at Pils 20.\n\nWhen the Germans came in 1941 she got away into the Soviet Union. The Latvian list says she died in Kazakhstan in 1942. Her son wrote that she died of hunger on a collective farm.",
+  "notes": [
+   "Her son gives 1885 as her year of birth. The census of 1935 and the Latvian list say 1887.",
+   "Her son wrote the name of the farm in Hebrew letters. It is probably 'imeni Kirova', a farm named after Kirov, which was a very common name.",
+   "A Goldya Kutok, born 1887, is also in the card file of people evacuated to Uzbekistan in February 1942. The card gives Lithuania as her home, so it is not certain she is the same woman."
+  ]
+ },
+ {
+  "id": "yaakov-kutok",
+  "name": "Yaakov Kutok",
+  "he": "יעקב קוטוק",
+  "sex": "m",
+  "branch": "choment",
+  "spouses": [
+   "golda-kutok"
+  ],
+  "collateral": true,
+  "relation": "Father of Yitzhak Ardon",
+  "link": {
+   "grade": "Proven",
+   "why": "Yitzhak named him as Golda's husband on her Page of Testimony, and the burial register calls Yitzhak son of Yaakov."
+  },
+  "story": "Yaakov is known only through his wife and son. He lived in Bauska. In the Latvian lists Golda is a widow, so he had probably died before the summer of 1941.",
+  "notes": [
+   "No record of his own has been found. Golda's father was also called Yaakov, so the name Jacob beside her in the lists is her father's and not her husband's.",
+   "The JewishGen Latvia database has no Yaakov Kutok of Bauska. Most of its Kutoks come from Kreutzburg, today Krustpils, where several were butchers in 1897. A Kutok woman whose family was registered in Kreutzburg had a child in Bauska in 1875."
+  ]
  },
  {
   "id": "aharon",
@@ -207,7 +288,8 @@
   "story": "Dina was a medical orderly in the Red Army. By her own account, recorded in an award file after the war, she got about a hundred and fifty wounded men to the medical battalion during the breakthrough of 3 January 1945, and was concussed doing it. She was discharged as a third-group invalid, and in August 1946 was awarded the medal For Military Merit.\n\nShe went back to Kolomyia, where her parents were gone, and worked at the sanitary station. In July 1957 a repatriation office in Poland gave her a travel card; by 1959 the family was living in Givat Herzl, Netanya.",
   "notes": [
    "Two birthdays: 19 December 1924 on the Soviet certificate, 15 June 1924 on the Polish card and the Israeli identity booklet. Only the year is safe.",
-   "The award database's 1945 'combat operations of 2nd Army' entries fall in August 1945, seven months after she was hospitalised. They look like an automatic match by the website to a different 2nd Army, so they are not used here.",
+   "The Red Army files give her service: entered service 3 October 1941 through the Leninsky district military commissariat of Dnipropetrovsk, private, field post 26162, the 139th reserve anti-aircraft artillery regiment under the 2nd Army, and the Carpathian Military District at the time of the award. The medal for combat merit is entered twice, both on 6 August 1946, which is almost certainly one award in two card files. References: TsAMO fond 33, inventory 744807, file 754, sheet 22; the decorations card index, cabinet 35, drawer 4; and for the certificate of illness of 14 January 1945, the TsAMO branch for military medical documents, boxes EG 2552 and EG 2553.",
+   "Her award record gives her unit as the 2nd Army, in the document, so the army is hers. What is not used here is the combat path the website draws from it, which runs to August 1945, seven months after she was hospitalised, and is the site's own reconstruction rather than a record.",
    "The caption 'on the road to Berlin' in the saved chat notes has no record behind it.",
    "The burial register spells her first name Bina. Her grandson Ido confirms (25 Dec 2026) that her name was Dina. With the grave beside Mordechai, the father's name and the year, the entry is hers and the spelling is a slip in the register."
   ],
@@ -313,7 +395,8 @@
   "notes": [
    "His daughter's family and Geni both say he died in Basel in 1946; Geni adds 26 August and a grave number. The 1949 refugee file only says he died during the emigration. No death record has been seen.",
    "The family document places the family in Leopoldstadt. The booklet, and a handwritten family note, both say Westbahnstrasse, in the seventh district.",
-   "A family story says he had a fur shop. In the papers the furs belong to his wife's mother, Olga, and he is a clerk."
+   "A family story says he had a fur shop. In the papers the furs belong to his wife's mother, Olga, and he is a clerk.",
+   "The family also remembers finding him at Westbahnstrasse 54. The papers seen so far, his booklet of March 1938 and Olga's records, all say 41. Number 54 may be an earlier or later flat; its source has not been found."
   ],
   "aka": [
    "Oscar Choment"
@@ -668,7 +751,8 @@
   },
   "story": "Isak was a merchant in Michalcze and married Rifke Gründlinger in 1927. He survived the war, came to Israel, and lived in Kfar Yona as Yitzhak Egozi. His son Avraham died in 1951. Isak died thirty years later and was buried beside him.",
   "notes": [
-   "No paper with the change of name has been seen."
+   "No paper with the change of name has been seen.",
+   "The burial registry gives his grave in the Netanya Military and Civilian cemetery on Ovadya Ben Shalom street, names his father as Yosef Haselnuss, and says Rivka lies in the same grave. It dates his death 14 Iyar 5741, that is 18 May 1981, a day before the date the family keeps."
   ],
   "branch": "gazelnus",
   "spouses": [
@@ -1648,7 +1732,8 @@
   "notes": [
    "Her gravestone reads 'Feine daughter of Yitzhak David', and the first letter of the given name is hard to read.",
    "The California death index gives her birth as 25 July 1866 and her mother's maiden name as Herman.",
-   "Her own birth is not in the Radautz index, which fits a birth in Galicia, in her parents' district."
+   "Her own birth is not in the Radautz index, which fits a birth in Galicia, in her parents' district.",
+   "The burial registry of the Eternal Home cemetery at Colma puts her death at 1335 Guerrero Street in San Francisco, her burial on 24 November 1950, and her grave in section 56, row A, space 13. No photograph of the stone is on file."
   ]
  },
  {

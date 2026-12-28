@@ -1,33 +1,226 @@
 [
-{"id": "vienna", "name": "Vienna", "country": "Austria", "lat": 48.2082, "lon": 16.3738},
-{"id": "basel", "name": "Basel", "country": "Switzerland", "lat": 47.5596, "lon": 7.5886},
-{"id": "ramatgan", "name": "Ramat Gan", "country": "Israel", "lat": 32.0684, "lon": 34.8248},
-{"id": "netanya", "name": "Netanya", "country": "Israel", "lat": 32.3215, "lon": 34.8532},
-{"id": "mazeikiai", "name": "Mažeikiai", "country": "Lithuania", "lat": 56.3092, "lon": 22.3414},
-{"id": "michalcze", "name": "Michalcze (Mykhalche)", "country": "Ukraine, formerly Austrian Galicia", "lat": 48.7814, "lon": 25.5528},
-{"id": "kolomyia", "name": "Kolomyia", "country": "Ukraine, formerly Austrian Galicia and Poland", "lat": 48.5306, "lon": 25.04},
-{"id": "krasnoarmeysk", "name": "Krasnoarmeysk", "country": "Saratov province, Russia", "lat": 51.0231, "lon": 45.6951},
-{"id": "dnipro", "name": "Dnipro (Dnepropetrovsk)", "country": "Ukraine", "lat": 48.4647, "lon": 35.0462},
-{"id": "przemysl", "name": "Przemyśl", "country": "Poland", "lat": 49.7839, "lon": 22.7678},
-{"id": "zgorzelec", "name": "Zgorzelec", "country": "Poland", "lat": 51.1528, "lon": 15.0083},
-{"id": "terezin", "name": "Theresienstadt (Terezín)", "country": "Czech Republic", "lat": 50.511, "lon": 14.1505},
-{"id": "auschwitz", "name": "Auschwitz", "country": "Poland", "lat": 50.0343, "lon": 19.1784},
-{"id": "horodenka", "name": "Horodenka", "country": "Ukraine, formerly Austrian Galicia and Poland", "lat": 48.6675, "lon": 25.5003},
-{"id": "siemakowce", "name": "Siemakowce (Semakivtsi)", "country": "Ukraine, formerly Poland", "lat": 48.7583, "lon": 25.5306},
-{"id": "prague", "name": "Prague", "country": "Czech Republic", "lat": 50.0755, "lon": 14.4378},
-{"id": "tarnow", "name": "Tarnów", "country": "Poland, formerly Austrian Galicia", "lat": 50.0121, "lon": 20.9858},
-{"id": "maglapos", "name": "Magyar Lápos (Târgu Lăpuș)", "country": "Romania, formerly Hungary", "lat": 47.4525, "lon": 23.8631},
-{"id": "neuhaus", "name": "Neuhaus (Jindřichův Hradec)", "country": "Czech Republic, formerly Bohemia", "lat": 49.144, "lon": 15.003},
-{"id": "blato", "name": "Blato, near Uhlířské Janovice", "country": "Czech Republic, formerly Bohemia", "lat": 49.8898, "lon": 15.0294},
-{"id": "pardubice", "name": "Pardubice", "country": "Czech Republic, formerly Bohemia", "lat": 50.0343, "lon": 15.7812},
-{"id": "baden", "name": "Baden near Vienna", "country": "Austria", "lat": 48.0069, "lon": 16.234},
-{"id": "trembowla", "name": "Trembowla (Terebovlia)", "country": "Ukraine, formerly Austrian Galicia", "lat": 49.3017, "lon": 25.6931},
-{"id": "kamenitz", "name": "Kamenitz an der Linde (Kamenice nad Lipou)", "country": "Czech Republic, formerly Bohemia", "lat": 49.303, "lon": 15.075},
-{"id": "boryczowka", "name": "Boryczówka (Borychivka)", "country": "Ukraine, formerly Austrian Galicia", "lat": 49.3289, "lon": 25.7661},
-{"id": "janovice", "name": "Uhlířské Janovice (Kohljanowitz)", "country": "Czech Republic, formerly Bohemia", "lat": 49.8802, "lon": 15.0647},
-{"id": "pacov", "name": "Pacov (Patzau)", "country": "Czech Republic, formerly Bohemia", "lat": 49.4708, "lon": 15.0017},
-{"id": "kfaryona", "name": "Kfar Yona", "country": "Israel", "lat": 32.3171, "lon": 34.9351},
-{"id": "rame", "name": "Rame, Galilee", "country": "Israel", "lat": 32.9386, "lon": 35.3672},
-{"id": "radautz", "name": "Rădăuți (Radautz)", "country": "Romania, formerly Austrian Bukovina", "lat": 47.8456, "lon": 25.9186},
-{"id": "sf", "name": "San Francisco", "country": "United States", "lat": 37.7749, "lon": -122.4194}
+ {
+  "id": "vienna",
+  "name": "Vienna",
+  "country": "Austria",
+  "lat": 48.2082,
+  "lon": 16.3738
+ },
+ {
+  "id": "basel",
+  "name": "Basel",
+  "country": "Switzerland",
+  "lat": 47.5596,
+  "lon": 7.5886
+ },
+ {
+  "id": "ramatgan",
+  "name": "Ramat Gan",
+  "country": "Israel",
+  "lat": 32.0684,
+  "lon": 34.8248
+ },
+ {
+  "id": "netanya",
+  "name": "Netanya",
+  "country": "Israel",
+  "lat": 32.3215,
+  "lon": 34.8532
+ },
+ {
+  "id": "mazeikiai",
+  "name": "Mažeikiai",
+  "country": "Lithuania",
+  "lat": 56.3092,
+  "lon": 22.3414
+ },
+ {
+  "id": "michalcze",
+  "name": "Michalcze (Mykhalche)",
+  "country": "Ukraine, formerly Austrian Galicia",
+  "lat": 48.7814,
+  "lon": 25.5528
+ },
+ {
+  "id": "kolomyia",
+  "name": "Kolomyia",
+  "country": "Ukraine, formerly Austrian Galicia and Poland",
+  "lat": 48.5306,
+  "lon": 25.04
+ },
+ {
+  "id": "krasnoarmeysk",
+  "name": "Krasnoarmeysk",
+  "country": "Saratov province, Russia",
+  "lat": 51.0231,
+  "lon": 45.6951
+ },
+ {
+  "id": "dnipro",
+  "name": "Dnipro (Dnepropetrovsk)",
+  "country": "Ukraine",
+  "lat": 48.4647,
+  "lon": 35.0462
+ },
+ {
+  "id": "przemysl",
+  "name": "Przemyśl",
+  "country": "Poland",
+  "lat": 49.7839,
+  "lon": 22.7678
+ },
+ {
+  "id": "zgorzelec",
+  "name": "Zgorzelec",
+  "country": "Poland",
+  "lat": 51.1528,
+  "lon": 15.0083
+ },
+ {
+  "id": "terezin",
+  "name": "Theresienstadt (Terezín)",
+  "country": "Czech Republic",
+  "lat": 50.511,
+  "lon": 14.1505
+ },
+ {
+  "id": "auschwitz",
+  "name": "Auschwitz",
+  "country": "Poland",
+  "lat": 50.0343,
+  "lon": 19.1784
+ },
+ {
+  "id": "horodenka",
+  "name": "Horodenka",
+  "country": "Ukraine, formerly Austrian Galicia and Poland",
+  "lat": 48.6675,
+  "lon": 25.5003
+ },
+ {
+  "id": "siemakowce",
+  "name": "Siemakowce (Semakivtsi)",
+  "country": "Ukraine, formerly Poland",
+  "lat": 48.7583,
+  "lon": 25.5306
+ },
+ {
+  "id": "prague",
+  "name": "Prague",
+  "country": "Czech Republic",
+  "lat": 50.0755,
+  "lon": 14.4378
+ },
+ {
+  "id": "tarnow",
+  "name": "Tarnów",
+  "country": "Poland, formerly Austrian Galicia",
+  "lat": 50.0121,
+  "lon": 20.9858
+ },
+ {
+  "id": "maglapos",
+  "name": "Magyar Lápos (Târgu Lăpuș)",
+  "country": "Romania, formerly Hungary",
+  "lat": 47.4525,
+  "lon": 23.8631
+ },
+ {
+  "id": "neuhaus",
+  "name": "Neuhaus (Jindřichův Hradec)",
+  "country": "Czech Republic, formerly Bohemia",
+  "lat": 49.144,
+  "lon": 15.003
+ },
+ {
+  "id": "blato",
+  "name": "Blato, near Uhlířské Janovice",
+  "country": "Czech Republic, formerly Bohemia",
+  "lat": 49.8898,
+  "lon": 15.0294
+ },
+ {
+  "id": "pardubice",
+  "name": "Pardubice",
+  "country": "Czech Republic, formerly Bohemia",
+  "lat": 50.0343,
+  "lon": 15.7812
+ },
+ {
+  "id": "baden",
+  "name": "Baden near Vienna",
+  "country": "Austria",
+  "lat": 48.0069,
+  "lon": 16.234
+ },
+ {
+  "id": "trembowla",
+  "name": "Trembowla (Terebovlia)",
+  "country": "Ukraine, formerly Austrian Galicia",
+  "lat": 49.3017,
+  "lon": 25.6931
+ },
+ {
+  "id": "kamenitz",
+  "name": "Kamenitz an der Linde (Kamenice nad Lipou)",
+  "country": "Czech Republic, formerly Bohemia",
+  "lat": 49.303,
+  "lon": 15.075
+ },
+ {
+  "id": "boryczowka",
+  "name": "Boryczówka (Borychivka)",
+  "country": "Ukraine, formerly Austrian Galicia",
+  "lat": 49.3289,
+  "lon": 25.7661
+ },
+ {
+  "id": "janovice",
+  "name": "Uhlířské Janovice (Kohljanowitz)",
+  "country": "Czech Republic, formerly Bohemia",
+  "lat": 49.8802,
+  "lon": 15.0647
+ },
+ {
+  "id": "pacov",
+  "name": "Pacov (Patzau)",
+  "country": "Czech Republic, formerly Bohemia",
+  "lat": 49.4708,
+  "lon": 15.0017
+ },
+ {
+  "id": "kfaryona",
+  "name": "Kfar Yona",
+  "country": "Israel",
+  "lat": 32.3171,
+  "lon": 34.9351
+ },
+ {
+  "id": "rame",
+  "name": "Rame, Galilee",
+  "country": "Israel",
+  "lat": 32.9386,
+  "lon": 35.3672
+ },
+ {
+  "id": "radautz",
+  "name": "Rădăuți (Radautz)",
+  "country": "Romania, formerly Austrian Bukovina",
+  "lat": 47.8456,
+  "lon": 25.9186
+ },
+ {
+  "id": "sf",
+  "name": "San Francisco",
+  "country": "United States",
+  "lat": 37.7749,
+  "lon": -122.4194
+ },
+ {
+  "id": "bauska",
+  "name": "Bauska",
+  "country": "Latvia, formerly Russian Courland",
+  "lat": 56.4079,
+  "lon": 24.1944
+ }
 ]

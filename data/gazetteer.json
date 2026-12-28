@@ -2140,5 +2140,119 @@
   },
   "q": "Minnesota, USA",
   "area": true
+ },
+ {
+  "id": "bauska",
+  "he": [
+   "באוסקה"
+  ],
+  "en": [
+   "Bauska"
+  ],
+  "now": {
+   "he": "באוסקה (Bauska), לטביה",
+   "en": "Bauska, Latvia"
+  },
+  "q": "Bauska, Latvia",
+  "place": "bauska"
+ },
+ {
+  "id": "schoenberg",
+  "he": [
+   "שיינברג"
+  ],
+  "en": [
+   "Schoenberg"
+  ],
+  "now": {
+   "he": "סקאיסטקלנה (Skaistkalne), לטביה",
+   "en": "Skaistkalne, Latvia"
+  },
+  "q": "Skaistkalne, Latvia",
+  "ll": [
+   56.381,
+   24.645
+  ]
+ },
+ {
+  "id": "courland",
+  "he": [
+   "קורלנד"
+  ],
+  "en": [
+   "Courland"
+  ],
+  "now": {
+   "he": "מערב לטביה ודרומה",
+   "en": "Western and southern Latvia"
+  },
+  "q": "Courland, Latvia",
+  "area": true
+ },
+ {
+  "id": "kazakhstan",
+  "he": [
+   "קזחסטן"
+  ],
+  "en": [
+   "Kazakhstan"
+  ],
+  "now": {
+   "he": "קזחסטן",
+   "en": "Kazakhstan"
+  },
+  "q": "Kazakhstan",
+  "area": true
+ },
+ {
+  "id": "uzbekistan",
+  "he": [
+   "אוזבקיסטן"
+  ],
+  "en": [
+   "Uzbekistan"
+  ],
+  "now": {
+   "he": "אוזבקיסטן",
+   "en": "Uzbekistan"
+  },
+  "q": "Uzbekistan",
+  "area": true
+ },
+ {
+  "id": "ramat-tiomkin",
+  "he": [
+   "רמת טיומקין"
+  ],
+  "en": [
+   "Ramat Tiomkin"
+  ],
+  "now": {
+   "he": "שכונת רמת אפרים, נתניה",
+   "en": "Ramat Efraim quarter, Netanya"
+  },
+  "q": "Ramat Efraim, Netanya, Israel",
+  "ll": [
+   32.3219,
+   34.8622
+  ]
+ },
+ {
+  "id": "kreutzburg",
+  "he": [
+   "קרויצבורג"
+  ],
+  "en": [
+   "Kreutzburg"
+  ],
+  "now": {
+   "he": "קרוסטפילס (Krustpils), בתוך יקאבפילס, לטביה",
+   "en": "Krustpils, part of Jekabpils, Latvia"
+  },
+  "q": "Krustpils, Latvia",
+  "ll": [
+   56.507,
+   25.857
+  ]
  }
 ]
