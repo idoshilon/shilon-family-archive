@@ -288,6 +288,7 @@
   "story": "Dina was a medical orderly in the Red Army. By her own account, recorded in an award file after the war, she got about a hundred and fifty wounded men to the medical battalion during the breakthrough of 3 January 1945, and was concussed doing it. She was discharged as a third-group invalid, and in August 1946 was awarded the medal For Military Merit.\n\nShe went back to Kolomyia, where her parents were gone, and worked at the sanitary station. In July 1957 a repatriation office in Poland gave her a travel card; by 1959 the family was living in Givat Herzl, Netanya.",
   "notes": [
    "Two birthdays: 19 December 1924 on the Soviet certificate, 15 June 1924 on the Polish card and the Israeli identity booklet. Only the year is safe.",
+   "Kolomyja as her birthplace rests on her own testimony, not on a register. The Soviet certificate of 1953 is a restored one, issued on her statement; the Polish repatriation card of 1957 and the Israeli booklet of 1960 record what she told the clerk. No register entry anywhere gives Kolomyja, and she is not in the town's birth index, which does cover 1924. Her Red Army file gives no place of birth at all.",
    "The Red Army files give her service: entered service 3 October 1941 through the Leninsky district military commissariat of Dnipropetrovsk, private, field post 26162, the 139th reserve anti-aircraft artillery regiment under the 2nd Army, and the Carpathian Military District at the time of the award. The medal for combat merit is entered twice, both on 6 August 1946, which is almost certainly one award in two card files. References: TsAMO fond 33, inventory 744807, file 754, sheet 22; the decorations card index, cabinet 35, drawer 4; and for the certificate of illness of 14 January 1945, the TsAMO branch for military medical documents, boxes EG 2552 and EG 2553.",
    "Her award record gives her unit as the 2nd Army, in the document, so the army is hers. What is not used here is the combat path the website draws from it, which runs to August 1945, seven months after she was hospitalised, and is the site's own reconstruction rather than a record.",
    "The caption 'on the road to Berlin' in the saved chat notes has no record behind it.",
@@ -800,11 +801,14 @@
    "grade": "Proven",
    "why": "The 1936 marriage register, and a Page of Testimony naming Mordechai Hazelnus as her husband."
   },
-  "story": "Estera came from Siemakowce. She and her daughters Lea and Miriam were murdered at Horodenka.",
+  "story": "Estera came from Siemakowce, where her father Michael farmed. She was one of at least seven children. She and her daughters Lea and Miriam were murdered at Horodenka, and so were her parents and six of her brothers and sisters.",
   "notes": [
-   "The page gives 1941 beside the children only."
+   "The page gives 1941 beside the children only.",
+   "Her year of birth is not settled. The 1936 marriage register says she was 22 and born about 1914; her Page of Testimony says 1916. A brother, Shmuel, is also recorded as born in 1916, so 1914 is the likelier year for her."
   ],
-  "branch": "gazelnus"
+  "branch": "gazelnus",
+  "father": "michael-pr",
+  "mother": "krentza-pr"
  },
  {
   "id": "lea-h",
@@ -1115,14 +1119,20 @@
   "bornPlace": "vienna",
   "link": {
    "grade": "Proven",
-   "why": "Oskar's birth form names her as the child before him, with the same birth date as her own entry (register Q 1894, p. 234)."
+   "why": "Oskar's birth form names her as the child before him, with the same birth date as her own entry (register Q 1894, p. 234). The Austrian victims' list gives Johanna Fintsches, born in Vienna on 17 September 1894: the same day."
   },
-  "story": "Johanna was the child before Oskar. No later record of her has been found yet.",
+  "story": "Johanna was the child before Oskar. On 27 March 1921 she married Emil Fintsches, a bookbinder, and they had a daughter.\n\nBy the war she was living at Glockengasse 8A in Leopoldstadt. On 6 February 1942 she was put on transport 16 from Vienna to the Riga ghetto, number 599 on the list. She did not come back. Emil was deported from France that August and murdered at Auschwitz. Their daughter survived.",
   "notes": [
-   "Geni gives her a married name, Fintsches. No marriage record has been seen."
+   "Geni gave her a married name, Fintsches, with nothing behind it. The Austrian victims' list now carries it, with her exact birth date.",
+   "The transport reached Riga; what happened to her there is not recorded. The date of death is only the date she was deported."
   ],
   "branch": "choment",
   "mother": "regina",
+  "died": "after 6 Feb 1942",
+  "diedPlace": "riga",
+  "spouses": [
+   "emil-f"
+  ],
   "collateral": true
  },
  {
@@ -1753,7 +1763,9 @@
   "story": "Salomon lived with Feige in Radautz in 1894, in a marriage the state did not register. He was alive in 1903, when Harry was born in Bukovina, and Feige was a widow by 1917.",
   "notes": [
    "No death record has been found for him, in Bukovina, in Vienna or in America. The year 1907, which Find a Grave gives, has no record behind it.",
-   "He is plausibly a son of Abraham Graubart of Radautz, who died in 1881, since the boy born in 1894 was named Abraham. That is not proven."
+   "He is plausibly a son of Abraham Graubart of Radautz, who died in 1881, since the boy born in 1894 was named Abraham. That is not proven.",
+   "Two of his children named a son Sylvan in the 1920s: Adolph's boy in February 1922, and a boy in Belle's house in the same decade. A name repeated in two households usually commemorates one person, and an S name points at Salomon himself. It fits a death before 1922 and tells nothing more exact.",
+   "Two of his children named a son Sylvan in the 1920s: Adolph's boy in February 1922 and Belle's in the same decade. A name repeated in two households usually commemorates one person, and an S name points at Salomon himself. It fits a death before 1922 and tells nothing more exact."
   ],
   "relation": "Husband of Fanny, Frima's sister"
  },
@@ -1766,14 +1778,20 @@
   "father": "salomon-g",
   "mother": "feige-h",
   "collateral": true,
-  "born": "1891",
-  "died": "1979",
+  "born": "6 Jan 1891",
+  "died": "29 Oct 1979",
   "link": {
    "grade": "Proven",
    "why": "Named as a child of Fannie Graubart in her death notice of 1 December 1950."
   },
-  "story": "Jennie married Max Lourie in Saint Paul on 4 June 1911. The licence names no parents.",
-  "relation": "First cousin of your grandfather"
+  "story": "Jennie married Max Lourie in Saint Paul on 4 June 1911. The licence names no parents. By 1920 the couple were in San Francisco with two children born in Minnesota, and there they stayed. She was buried at Colma, in the same Eternal Home cemetery as her mother.",
+  "relation": "First cousin of your grandfather",
+  "spouses": [
+   "maurice-l"
+  ],
+  "notes": [
+   "Her Social Security file names her father as Solomon Graubart. It is the only document found so far that writes his given name in America."
+  ]
  },
  {
   "id": "adolph-g",
@@ -1824,14 +1842,22 @@
   "father": "salomon-g",
   "mother": "feige-h",
   "collateral": true,
-  "born": "1900",
-  "died": "1990",
+  "born": "6 May 1901",
+  "died": "26 Nov 1990",
   "link": {
    "grade": "Proven",
    "why": "Named as a child of Fannie Graubart in her death notice of 1 December 1950."
   },
-  "story": "Belle is in her mother's death notice of 1950 and in her brother Harry's obituary of 1981.",
-  "relation": "First cousin of your grandfather"
+  "story": "Belle lived with Louis Diamond across the bay: Berkeley in 1930, Piedmont in 1940, Riverside by 1950. She was buried at Chapel of the Chimes in Hayward, apart from her mother and sister.",
+  "relation": "First cousin of your grandfather",
+  "spouses": [
+   "louis-d"
+  ],
+  "notes": [
+   "The California death index gives her parents as Herman and Graubart, which is what proves she is Fanny's daughter. The 1940 census calls her Minnesota-born, but 1930 and 1950 both say Austria, and the family only reached America about 1909, so Austria is right.",
+   "The 1940 sheet itself, not only the index, writes her birthplace as Minnesota. It cannot be right: she was born in 1901 and the family did not reach America until about 1909. Somebody in the house gave the enumerator the wrong answer, or he wrote down the state the older children were born in.",
+   "Her own marriage to Louis has still not been found, in Alameda county or anywhere else. It no longer matters much: both of her children's marriage entries name her by her maiden name, which is the thing a marriage record would have proved."
+  ]
  },
  {
   "id": "frieda-g",
@@ -1842,14 +1868,22 @@
   "father": "salomon-g",
   "mother": "feige-h",
   "collateral": true,
-  "born": "1902",
-  "died": "1980",
+  "born": "7 Aug 1901",
+  "died": "15 Feb 1980",
   "link": {
    "grade": "Proven",
    "why": "Named as a child of Fannie Graubart in her death notice of 1 December 1950."
   },
-  "story": "Frieda is in her mother's death notice of 1950. The California death index gives her father as Graubart and her mother as Herman.",
-  "relation": "First cousin of your grandfather"
+  "story": "Frieda is in her mother's death notice of 1950. She lived in San Francisco with Ben Farber, an engineer with the telephone company, and had two daughters there.",
+  "relation": "First cousin of your grandfather",
+  "spouses": [
+   "bennett-f"
+  ],
+  "notes": [
+   "A second Freda Farber, born 2 September 1905 and dead in Orange county in 2000, turns up in the same searches and is not her.",
+   "The 1940 sheet calls her Frieda B. and makes her 36, which puts her birth in 1904. The California death index gives 7 August 1901. Three years apart, which is ordinary in a census, but it is the reason her household is graded Probable and not Proven.",
+   "Her obituary names her two daughters under their married names, Sylvia Shreeve and Gloria Ruttenberg, together with their husbands. With the two birth entries that give her maiden name, the household is no longer an inference."
+  ]
  },
  {
   "id": "harry-g",
@@ -1916,7 +1950,10 @@
   "link": {
    "grade": "Probable",
    "why": "A newspaper article and an obituary give the same names. Neither gives the name Graubart, so the identification is not certain."
-  }
+  },
+  "notes": [
+   "The San Francisco county marriage index has a Shirlee Graubart marrying Arthur B Zimmerman. The index gives no year for this entry."
+  ]
  },
  {
   "id": "laura-g",
@@ -1927,12 +1964,14 @@
   "collateral": true,
   "relation": "Your third cousin",
   "father": null,
-  "born": "1955",
-  "died": "2014",
+  "born": "11 Feb 1955",
+  "died": "10 Oct 2014",
   "link": {
-   "grade": "Probable",
-   "why": "Family notices and public indexes. No certificate has been read."
-  }
+   "grade": "Proven",
+   "why": "Her obituary at Skylawn Memorial Park says she \"was born in San Francisco to Caroline Graubart and her husband on February 11, 1955\" and died on 10 October 2014. Read at source."
+  },
+  "story": "Laura was born in San Francisco and died at fifty-nine in her home at Vacaville. She took a Bachelor of Science in Zoology at the University of California, Davis, and worked for over two decades in medical technology at Kaiser Permanente. Her obituary calls her “a devoted mother, caring daughter and loving sister”, and says her daughter was “her pride and joy and the light of her life”.",
+  "spouses": []
  },
  {
   "id": "cameron-g",
@@ -1990,11 +2029,452 @@
   "collateral": true,
   "relation": "Your third cousin",
   "father": null,
-  "born": "1957",
-  "died": "2013",
+  "born": "28 Nov 1957",
+  "died": "7 Jun 2013",
+  "link": {
+   "grade": "Proven",
+   "why": "The 2013 obituary gives his dates, 28 November 1957 to 7 June 2013, and names his parents, who are living. Bruce Stanley Graubart's obituary, San Francisco Chronicle, 11 to 16 June 2013, read at source."
+  }
+ },
+ {
+  "id": "michael-pr",
+  "name": "Michael Prüfer",
+  "he": "מיכאל פריפר",
+  "sex": "m",
+  "spouses": [
+   "krentza-pr"
+  ],
+  "father": "reuven-pr-sr",
+  "mother": "lea-pr-sr",
+  "born": "1885",
+  "bornPlace": "siemakowce",
+  "died": "about 1942",
+  "diedPlace": "horodenka",
+  "relation": "Father of your grandfather's first wife",
+  "link": {
+   "grade": "Proven",
+   "why": "The 1936 marriage register calls Estera the daughter of Mechuel and Kreinci Prüfer of Siemakowce. His own Page of Testimony gives Michael Prifer of Siemakowce, born 1885, an agriculturist, married to Krentza. Name, wife, village and trade all agree."
+  },
+  "story": "Michael farmed at Siemakowce, a village on the Dniester a few miles from Michalcze, where Mordechai farmed. He and Krentza had at least seven children. He was murdered at Horodenka.",
+  "notes": [
+   "His Page of Testimony names his own parents, Reuven and Lea. That is the furthest back this line goes."
+  ],
+  "branch": "gazelnus",
+  "collateral": true
+ },
+ {
+  "id": "krentza-pr",
+  "name": "Krentza Prüfer",
+  "he": "קרנצה פריפר",
+  "sex": "f",
+  "spouses": [
+   "michael-pr"
+  ],
+  "died": "about 1942",
+  "diedPlace": "horodenka",
+  "relation": "Mother of your grandfather's first wife",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as Estera's mother in the 1936 marriage register (Kreinci) and on the Pages of Testimony of her husband and six of her children (Krentza, Kreintze)."
+  },
+  "story": "Krentza's maiden name is not given anywhere I have seen. Six of her children and her husband are each remembered on a page that names her.",
+  "branch": "gazelnus",
+  "collateral": true
+ },
+ {
+  "id": "reuven-pr-sr",
+  "name": "Reuven Prüfer",
+  "he": "ראובן פריפר",
+  "sex": "m",
+  "spouses": [
+   "lea-pr-sr"
+  ],
   "link": {
    "grade": "Probable",
-   "why": "Family notices and public indexes. No certificate has been read."
+   "why": "Named as Michael's father on Michael's Page of Testimony. One source, written from memory after the war."
+  },
+  "story": "Reuven is known from one line on his son's Page of Testimony. A grandson born in 1923 carried his name, so he had probably died by then.",
+  "branch": "gazelnus",
+  "collateral": true
+ },
+ {
+  "id": "lea-pr-sr",
+  "name": "Lea Prüfer",
+  "he": "לאה פריפר",
+  "sex": "f",
+  "spouses": [
+   "reuven-pr-sr"
+  ],
+  "link": {
+   "grade": "Probable",
+   "why": "Named as Michael's mother on Michael's Page of Testimony. One source."
+  },
+  "story": "Lea is known from one line on her son's Page of Testimony. A granddaughter born in 1920 carried her name.",
+  "branch": "gazelnus",
+  "collateral": true
+ },
+ {
+  "id": "shmuel-pr",
+  "name": "Shmuel Prüfer",
+  "he": "שמואל פריפר",
+  "sex": "m",
+  "father": "michael-pr",
+  "mother": "krentza-pr",
+  "born": "1916",
+  "bornPlace": "siemakowce",
+  "died": "about 1942",
+  "diedPlace": "horodenka",
+  "relation": "Brother of your grandfather's first wife",
+  "link": {
+   "grade": "Probable",
+   "why": "A Page of Testimony naming both parents, Michael and Krentza of Siemakowce. The pages were filed by one relative after the war, so the family is consistent but rests on one memory."
+  },
+  "story": "Shmuel farmed at Siemakowce like his father. He was still single when he was murdered at Horodenka.",
+  "branch": "gazelnus",
+  "collateral": true
+ },
+ {
+  "id": "lea-pr",
+  "name": "Lea Prüfer",
+  "he": "לאה פריפר",
+  "sex": "f",
+  "father": "michael-pr",
+  "mother": "krentza-pr",
+  "born": "1920",
+  "bornPlace": "siemakowce",
+  "died": "about 1942",
+  "diedPlace": "horodenka",
+  "relation": "Sister of your grandfather's first wife",
+  "link": {
+   "grade": "Probable",
+   "why": "A Page of Testimony naming both parents, Michael and Krentza of Siemakowce. The pages were filed by one relative after the war, so the family is consistent but rests on one memory."
+  },
+  "story": "Lea was single. She was murdered at Horodenka.",
+  "branch": "gazelnus",
+  "collateral": true
+ },
+ {
+  "id": "reuven-pr",
+  "name": "Reuven Prüfer",
+  "he": "ראובן פריפר",
+  "sex": "m",
+  "father": "michael-pr",
+  "mother": "krentza-pr",
+  "born": "1923",
+  "bornPlace": "siemakowce",
+  "died": "about 1942",
+  "diedPlace": "horodenka",
+  "relation": "Brother of your grandfather's first wife",
+  "link": {
+   "grade": "Probable",
+   "why": "A Page of Testimony naming both parents, Michael and Krentza of Siemakowce. The pages were filed by one relative after the war, so the family is consistent but rests on one memory."
+  },
+  "story": "Reuven is remembered twice: on a Page of Testimony, and in the list of the murdered printed in the Horodenka memorial book of 1963.",
+  "branch": "gazelnus",
+  "collateral": true
+ },
+ {
+  "id": "miriam-pr",
+  "name": "Miriam Prüfer",
+  "he": "מרים פריפר",
+  "sex": "f",
+  "father": "michael-pr",
+  "mother": "krentza-pr",
+  "born": "1924",
+  "bornPlace": "siemakowce",
+  "died": "about 1942",
+  "diedPlace": "horodenka",
+  "relation": "Sister of your grandfather's first wife",
+  "link": {
+   "grade": "Probable",
+   "why": "A Page of Testimony naming both parents, Michael and Krentza of Siemakowce. The pages were filed by one relative after the war, so the family is consistent but rests on one memory."
+  },
+  "story": "Miriam was entered on her page as a child. She was murdered at Horodenka.",
+  "branch": "gazelnus",
+  "collateral": true
+ },
+ {
+  "id": "roza-pr",
+  "name": "Roza Shoshana Prüfer",
+  "he": "רוזה שושנה פריפר",
+  "sex": "f",
+  "father": "michael-pr",
+  "mother": "krentza-pr",
+  "born": "1926",
+  "bornPlace": "siemakowce",
+  "died": "about 1942",
+  "diedPlace": "horodenka",
+  "relation": "Sister of your grandfather's first wife",
+  "link": {
+   "grade": "Probable",
+   "why": "A Page of Testimony naming both parents, Michael and Krentza of Siemakowce. The pages were filed by one relative after the war, so the family is consistent but rests on one memory."
+  },
+  "story": "Roza Shoshana was entered on her page as a child. She was murdered at Horodenka.",
+  "branch": "gazelnus",
+  "collateral": true
+ },
+ {
+  "id": "helena-pr",
+  "name": "Helena Prüfer",
+  "he": "הלנה פריפר",
+  "sex": "f",
+  "father": "michael-pr",
+  "mother": "krentza-pr",
+  "born": "1930",
+  "bornPlace": "siemakowce",
+  "died": "about 1942",
+  "diedPlace": "horodenka",
+  "relation": "Sister of your grandfather's first wife",
+  "link": {
+   "grade": "Probable",
+   "why": "A Page of Testimony naming both parents, Michael and Krentza of Siemakowce. The pages were filed by one relative after the war, so the family is consistent but rests on one memory."
+  },
+  "story": "Helena was eleven or twelve. She was the youngest of the house.",
+  "branch": "gazelnus",
+  "collateral": true
+ },
+ {
+  "id": "emil-f",
+  "name": "Emil Fintsches",
+  "he": "אמיל פינטשס",
+  "sex": "m",
+  "branch": "choment",
+  "collateral": true,
+  "spouses": [
+   "johanna"
+  ],
+  "born": "30 Jul 1890",
+  "bornPlace": "vienna",
+  "died": "26 Aug 1942",
+  "diedPlace": "auschwitz",
+  "relation": "Husband of your grandmother's aunt",
+  "link": {
+   "grade": "Probable",
+   "why": "The FamilySearch tree gives his marriage to Johanna Choment in Vienna on 27 March 1921. The Austrian victims' list gives Emil Fintsches, born 30 July 1890 in Vienna, and a Page of Testimony names his wife as Hansi, a pet form of Johanna. No marriage certificate has been seen."
+  },
+  "story": "Emil was a bookbinder in Vienna. He and Johanna were parted in the war. She was deported east from Vienna; he got as far as France, and was living at Ruffieux in Savoie, in the Vichy zone. From there he was taken to the camp at Drancy, and on 26 August 1942 put on transport 24 to Auschwitz. He was fifty-two.",
+  "notes": [
+   "A Page of Testimony for him was filed by a niece. It calls him a bookbinder and gives his wife as Hansi."
+  ]
+ },
+ {
+  "id": "caroline-g",
+  "name": "Caroline Graubart",
+  "he": "קרולין גראובארט",
+  "sex": "f",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Married into the Graubart family",
+  "spouses": [],
+  "link": {
+   "grade": "Proven",
+   "why": "Laura’s obituary says she \"was born in San Francisco to Caroline Graubart and her husband\". Read at source."
   }
+ },
+ {
+  "id": "maurice-l",
+  "name": "Maurice (Max) Laurie",
+  "he": "מוריס (מקס) לורי",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "spouses": [
+   "jenny-g"
+  ],
+  "relation": "Jennie's husband",
+  "link": {
+   "grade": "Probable",
+   "why": "The Saint Paul licence of 4 June 1911 calls him Max Lourie; the 1920 census of San Francisco gives the head of the house as M Laurie, born Russia about 1884; the censuses of 1940 and 1950 give Maurice Laurie beside Jennie. One man under three forms of the name, but no document ties the forms together."
+  }
+ },
+ {
+  "id": "charles-l",
+  "name": "Charles Maurice Laurie",
+  "he": "צ׳ארלס מוריס לורי",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "father": "maurice-l",
+  "mother": "jenny-g",
+  "born": "9 May 1912",
+  "relation": "First cousin of your mother",
+  "link": {
+   "grade": "Proven",
+   "why": "The 1920 census of San Francisco, household 74, read at source, gives Chas Laurie, son, 7, born Minnesota. His draft registration at San Francisco on 16 October 1940 gives Charles Maurice Laurie, born 9 May 1912 at Minneapolis, and the 1940 census has him in the house of Maurice and Jennie. His sister Rose’s obituary names him Charles M Laurie."
+  },
+  "spouses": [
+   "minnie-l"
+  ],
+  "story": "Charles was named for his father. He registered for the draft in San Francisco in October 1940 and enlisted in the Army at the Presidio of Monterey on 23 February 1944. By 1950 he was back in San Francisco with his wife Minnie and their son."
+ },
+ {
+  "id": "rose-l",
+  "name": "Rose Laurie Spindel",
+  "he": "רוז לורי ספינדל",
+  "sex": "f",
+  "branch": "gazelnus",
+  "collateral": true,
+  "father": "maurice-l",
+  "mother": "jenny-g",
+  "born": "about September 1918",
+  "relation": "First cousin of your mother",
+  "link": {
+   "grade": "Proven",
+   "why": "The 1920 census of San Francisco, household 74, read at source, gives Rose Laurie, daughter, 1 year 4 months, born Minnesota, in the house of M Laurie and Jennie. Her obituary in the San Francisco Chronicle of 7 July 2009 names her parents as Maurice Laurie and Jennie Laurie, gives her birth at Saint Paul, Minnesota, and says she died two months short of her ninety-first birthday, which puts her birth in about September 1918 and agrees with the census to the month."
+  },
+  "died": "3 Jul 2009",
+  "spouses": [
+   "nathan-s"
+  ],
+  "story": "Rose was born in Saint Paul and came to San Francisco as an infant. She married Nathan Spindel in San Francisco in March 1939, and their daughters were born in Los Angeles and San Francisco. She died in July 2009 at the Rhoda Goldman Plaza in San Francisco, two months short of ninety-one, and Rabbi Martin Weiner of Congregation Sherith Israel conducted the service. She was the last of Jennie's children."
+ },
+ {
+  "id": "louis-d",
+  "name": "Louis Diamond",
+  "he": "לואיס דיימונד",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "spouses": [
+   "belle-g"
+  ],
+  "relation": "Belle's husband",
+  "link": {
+   "grade": "Proven",
+   "why": "Named as the father in both his children’s marriage entries, beside Belle under her maiden name: Ohio in 1946 and California in 1953."
+  },
+  "story": "Louis sold insurance and owned a house in Piedmont worth seven thousand five hundred dollars in 1940. He was born in Pennsylvania about 1899."
+ },
+ {
+  "id": "bennett-f",
+  "name": "Bennett (Ben) Farber",
+  "he": "בנט (בן) פארבר",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "spouses": [
+   "frieda-g"
+  ],
+  "relation": "Frieda's husband",
+  "link": {
+   "grade": "Probable",
+   "why": "The 1940 census sheet of San Francisco, read at source: enumeration district 38-576, household 635 and family 280, lines 72 to 75. Farber, Ben, head, 42, born Ohio, engineer with the telephone company; Frieda B., wife, 36, born Austria; the elder daughter, 13, born California; Gloria, daughter, 5, born California."
+  },
+  "story": "Ben was an engineer with the telephone company in San Francisco, born in Ohio about 1898."
+ },
+ {
+  "id": "gloria-f",
+  "name": "Gloria Mildred Ruttenberg, born Farber",
+  "he": "גלוריה מילדרד רוטנברג לבית פארבר",
+  "sex": "f",
+  "branch": "gazelnus",
+  "collateral": true,
+  "father": "bennett-f",
+  "mother": "frieda-g",
+  "relation": "First cousin of your mother",
+  "link": {
+   "grade": "Proven",
+   "why": "The California birth index records her birth at San Francisco to a mother whose maiden name is given as Graubart. Her mother’s obituary names her among the children, under her married name. She married Robert M. Ruttenberg at San Francisco on 30 August 1958, and was buried at the Eternal Home cemetery in Colma on her death in 2015."
+  },
+  "born": "29 Apr 1934",
+  "died": "11 Oct 2015",
+  "story": "Gloria was born in San Francisco and buried at Colma in the Eternal Home cemetery, the same ground as her grandmother Fanny and her aunt Jennie.",
+  "spouses": [
+   "robert-r"
+  ]
+ },
+ {
+  "id": "erich-j",
+  "name": "Erich Jagoda",
+  "he": "אריך יגודה",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "spouses": [],
+  "relation": "Married into the Diamond family",
+  "link": {
+   "grade": "Proven",
+   "why": "Ohio county marriages: a daughter of Louis and Belle, 24, married Erich Jagoda, 27, in Mahoning county on 28 July 1946. The entry names her father as Louis Diamond and her mother as Belle R Grausbart, a clerk’s spelling of Graubart. His own parents are given as Leo Jagoda and Theda Karasek."
+  }
+ },
+ {
+  "id": "virgil-s",
+  "name": "Virgil L. Shreeve",
+  "he": "וירג׳יל ל. שריב",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "spouses": [],
+  "relation": "Married into the Farber family",
+  "link": {
+   "grade": "Proven",
+   "why": "The San Francisco county marriage index has him marrying a daughter of Frieda on 10 October 1954, and Frieda’s obituary names him among the family."
+  }
+ },
+ {
+  "id": "robert-r",
+  "name": "Robert M. Ruttenberg",
+  "he": "רוברט מ. רוטנברג",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "spouses": [
+   "gloria-f"
+  ],
+  "relation": "Gloria's husband",
+  "link": {
+   "grade": "Proven",
+   "why": "The San Francisco county marriage index has him marrying Gloria M Farber on 30 August 1958, and Frieda’s obituary names him among the family."
+  }
+ },
+ {
+  "id": "paul-j",
+  "name": "Paul Alfred Jagoda",
+  "he": "פול אלפרד יגודה",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "mother": null,
+  "father": "erich-j",
+  "relation": "Second cousin of your mother",
+  "link": {
+   "grade": "Probable",
+   "why": "The California birth index records a Paul Alfred Jagoda born at Riverside on 10 April 1947 to a mother whose maiden name is Diamond. The burial record of the Sacramento Valley National Cemetery gives the same full name and the same day of birth. The index still does not name his father, so his place in this house is likely and not read."
+  },
+  "born": "10 Apr 1947",
+  "died": "29 Apr 2009",
+  "story": "Paul served in the Navy, the Army and the Air Force, rising from seaman to staff sergeant, and his record carries Vietnam and an Army Commendation Medal. He died in 2009 and lies in the Sacramento Valley National Cemetery at Dixon, section 14, site 456."
+ },
+ {
+  "id": "nathan-s",
+  "name": "Nathan S Spindel",
+  "he": "נתן ס. ספינדל",
+  "sex": "m",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Rose's husband",
+  "link": {
+   "grade": "Proven",
+   "why": "The San Francisco county records give the marriage of Rose Laurie and Nathan S Spindel on 19 March 1939. He is named again in her obituary of 2009."
+  },
+  "spouses": [
+   "rose-l"
+  ]
+ },
+ {
+  "id": "minnie-l",
+  "name": "Minnie Laurie",
+  "he": "מיני לורי",
+  "sex": "f",
+  "branch": "gazelnus",
+  "collateral": true,
+  "relation": "Charles's wife",
+  "link": {
+   "grade": "Probable",
+   "why": "The 1950 census of San Francisco gives Charles Laurie, born Minnesota about 1913, with his wife Minni Laurie and a son. Her maiden name is not in the census and no marriage record has been found."
+  },
+  "spouses": [
+   "charles-l"
+  ]
  }
 ]

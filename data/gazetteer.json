@@ -1701,10 +1701,7 @@
    "en": "Riga, Latvia"
   },
   "q": "Rīga, Latvia",
-  "ll": [
-   56.9494,
-   24.1052
-  ]
+  "place": "riga"
  },
  {
   "id": "galicia",

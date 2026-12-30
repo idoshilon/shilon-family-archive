@@ -2623,5 +2623,148 @@
    "renee.died",
    "yitzhak-ardon.died"
   ]
+ },
+ {
+  "id": "testimony-michael-prufer",
+  "title": "Estera's father, and his own parents",
+  "date": "undated",
+  "year": 1956,
+  "undated": true,
+  "kind": "Page of Testimony",
+  "image": "",
+  "ref": "Yad Vashem, Hall of Names, Page of Testimony, item ID 1029742. Submitted by Etel Prifer, who gives herself as a sister-in-law. The part with the submitter’s details is left out",
+  "url": "https://collections.yadvashem.org/en/names/1029742",
+  "people": [
+   "michael-pr",
+   "krentza-pr",
+   "reuven-pr-sr",
+   "lea-pr-sr"
+  ],
+  "place": "siemakowce",
+  "branch": "gazelnus",
+  "summary": "The page that turns a name in a marriage register into a man, and adds the generation above him.",
+  "facts": [
+   "Michael Prifer, born Siemakowce 1885",
+   "Father: Reuven. Mother: Lea",
+   "Agriculturist, married to Krentza",
+   "Lived at Siemakowce; during the war at Horodenka",
+   "Murdered at Horodenka",
+   "Submitted by Etel Prifer, sister-in-law"
+  ],
+  "lang": "Hebrew",
+  "text": "פריפר, מיכאל. 1885, סיאמקובצה. שם האב: ראובן. שם האם: לאה. חקלאי. אשתו: קרנצה. הורודנקה",
+  "translation": "Prifer, Michael. 1885, Siemakowce. Father: Reuven. Mother: Lea. Agriculturist. Wife: Krentza. Horodenka",
+  "related": [
+   "marriage-1936",
+   "testimony-estera",
+   "testimony-prufer-children"
+  ]
+ },
+ {
+  "id": "testimony-prufer-children",
+  "title": "Six brothers and sisters",
+  "date": "undated",
+  "year": 1956,
+  "undated": true,
+  "kind": "Pages of Testimony",
+  "image": "",
+  "ref": "Yad Vashem, Hall of Names, Pages of Testimony, item IDs 1008581 (Shmuel), 1029738 (Lea), 16063195 (Reuven, with the Horodenka memorial book), 8191479 (Miriam), 8191480 (Roza Shoshana), 8191481 (Helena). Read 29 Dec 2026",
+  "url": "https://collections.yadvashem.org/en/names/1029738",
+  "people": [
+   "shmuel-pr",
+   "lea-pr",
+   "reuven-pr",
+   "miriam-pr",
+   "roza-pr",
+   "helena-pr",
+   "michael-pr",
+   "krentza-pr"
+  ],
+  "place": "siemakowce",
+  "branch": "gazelnus",
+  "summary": "Six separate pages, each naming the same two parents. Together they give Estera's brothers and sisters.",
+  "facts": [
+   "Shmuel, 1916, agriculturist, single",
+   "Lea, 1920, single",
+   "Reuven, 1923",
+   "Miriam, 1924",
+   "Roza Shoshana, 1926",
+   "Helena, 1930",
+   "Each page gives the parents as Michael (Mikhael) and Krentza (Kreintze) of Siemakowce",
+   "Reuven also stands in the list of the murdered in Sefer Horodenka, Tel Aviv 1963",
+   "Eleven of the household were murdered: the parents, six children, and Estera with Lea and Miriam"
+  ],
+  "lang": "Hebrew",
+  "text": "פריפר. שם האב: מיכאל. שם האם: קרנצה. סיאמקובצה. הורודנקה",
+  "translation": "Prifer. Father: Michael. Mother: Krentza. Siemakowce. Horodenka",
+  "related": [
+   "testimony-michael-prufer",
+   "testimony-estera",
+   "marriage-1936"
+  ]
+ },
+ {
+  "id": "doew-johanna",
+  "title": "Transport 16 to Riga",
+  "date": "6 Feb 1942",
+  "year": 1942,
+  "kind": "Deportation list",
+  "image": "",
+  "ref": "Namentliche Erfassung der österreichischen Holocaustopfer, Dokumentationsarchiv des österreichischen Widerstandes (DÖW), through Yad Vashem, item ID 13690748. Read 29 Dec 2026",
+  "url": "https://collections.yadvashem.org/en/names/13690748",
+  "people": [
+   "johanna",
+   "emil-f"
+  ],
+  "place": "riga",
+  "branch": "choment",
+  "summary": "Oskar's sister, under her married name. The birth date is the one on his own birth form.",
+  "facts": [
+   "Johanna Fintsches, born 17 September 1894 in Vienna",
+   "Wartime address: Vienna 2, Glockengasse 8A/17",
+   "Transport 16, Vienna to the Riga ghetto, 6 February 1942",
+   "Number 599 on the transport",
+   "Murdered"
+  ],
+  "lang": "German",
+  "text": "Fintsches Johanna, 17.09.1894, Wien 2, Glockengasse 8A/17. Transport 16, Wien–Riga, 06.02.1942, Nr. 599",
+  "translation": "Fintsches, Johanna, 17 September 1894, Vienna 2, Glockengasse 8A/17. Transport 16, Vienna to Riga, 6 February 1942, no. 599",
+  "related": [
+   "oskar-notice-1897",
+   "doew-emil"
+  ]
+ },
+ {
+  "id": "doew-emil",
+  "title": "From Vienna to Savoie to Drancy",
+  "date": "26 Aug 1942",
+  "year": 1942,
+  "kind": "Deportation list",
+  "image": "",
+  "ref": "Yad Vashem, item IDs 13690743 (Austrian victims’ list and the list of deportations from France) and 1823027 (Page of Testimony; the submitter’s details are left out). Read 29 Dec 2026",
+  "url": "https://collections.yadvashem.org/en/names/13690743",
+  "people": [
+   "emil-f",
+   "johanna"
+  ],
+  "place": "auschwitz",
+  "branch": "choment",
+  "summary": "Her husband took another road and reached the same end. He got out to France and was caught there.",
+  "facts": [
+   "Emil Fintsches, born 30 July 1890 in Vienna",
+   "A bookbinder",
+   "During the war at Ruffieux, Savoie, in Vichy France",
+   "Interned at Drancy",
+   "Transport 24, train 901-19, Drancy to Auschwitz-Birkenau, 26 August 1942",
+   "Aged 52",
+   "His Page of Testimony gives his wife as Hansi"
+  ],
+  "lang": "French, German",
+  "text": "Fintsches Emil, 30.07.1890, Vienne. Ruffieux (Savoie). Drancy. Convoi 24, 26.08.1942, Auschwitz",
+  "translation": "Fintsches, Emil, 30 July 1890, Vienna. Ruffieux, Savoie. Drancy. Transport 24, 26 August 1942, Auschwitz",
+  "related": [
+   "doew-johanna",
+   "oskar-notice-1897"
+  ]
  }
 ]

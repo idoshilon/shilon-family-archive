@@ -222,5 +222,12 @@
   "country": "Latvia, formerly Russian Courland",
   "lat": 56.4079,
   "lon": 24.1944
+ },
+ {
+  "id": "riga",
+  "name": "Riga",
+  "country": "Latvia",
+  "lat": 56.9496,
+  "lon": 24.1052
  }
 ]
