@@ -74,7 +74,7 @@ const fsBtn=`<div class="pill"><button id="fs" aria-label="${t('Full screen')}" 
 const zoomPill=`<div class="pill"><button id="zo" aria-label="${t('Zoom out')}">−</button><span class="num" id="zn">100%</span><button id="zi" aria-label="${t('Zoom in')}">+</button></div>`;
 document.addEventListener('click',e=>{const n=e.target.closest('[data-p],[data-a],[data-pl],#fs,#brand,[data-m]');
  if(!e.target.closest('#brandmenu,#brand'))$('#brandmenu').hidden=true;if(!n)return;
- if(n.dataset.p){closeViewer();closePal();person(n.dataset.p)}
+ if(n.dataset.p){closeViewer();closePal();person(n.dataset.p,pTab==='Family'&&n.closest('#pb')?'Family':'Story')}
  else if(n.dataset.a){closePal();openArt(n.dataset.a,n.dataset.set)}
  else if(n.dataset.pl){closePal();closeViewer();if(cur!=='places'){pendingPlace=n.dataset.pl;go('places')}else mapGo(n.dataset.pl)}
  else if(n.id==='fs'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()}
@@ -83,10 +83,10 @@ document.addEventListener('click',e=>{const n=e.target.closest('[data-p],[data-a
 $('#brandmenu').innerHTML=[['proofs','Proof briefs','Why each proven link is proven']].map(([k,n,s])=>`<button data-m="${k}">${t(n)}<small>${t(s)}</small></button>`).join('');
 
 /* ---- panel ---- */
-const panel=$('#panel');let lastFocus;
+const panel=$('#panel');let lastFocus,pTab='Story';
 function show(html){if(panel.hidden)lastFocus=document.activeElement;panel.innerHTML=`<button class="x" aria-label="${t('Close')}" id="px">✕</button>`+html;panel.hidden=false;panel.scrollTop=0;$('#px').onclick=closePanel;$('#px').focus({preventScroll:true})}
 function closePanel(){panel.hidden=true;d3.selectAll('.seg.on,.mk.on').classed('on',false);lastFocus?.focus?.({preventScroll:true})}
-function person(id,tab='Story'){const p=P[id];stamp(id);
+function person(id,tab='Story'){const p=P[id];stamp(id);pTab=tab;
  const arts=ARTS.filter(a=>a.people.includes(id)),ev=events.filter(e=>e.people.includes(id));
  const kids=D.people.filter(x=>x.father===id||x.mother===id),sibs=D.people.filter(x=>x.id!==id&&((x.father&&x.father===p.father)||(x.mother&&x.mother===p.mother)));
  const row=x=>`<button class="row" data-p="${x.id}">${ava(x)}<span><b>${esc(x.name)}</b><span class="meta">${rel(x)}${yrs(x)?' · '+yrs(x):''}</span></span></button>`;
@@ -101,7 +101,7 @@ function person(id,tab='Story'){const p=P[id];stamp(id);
   Notes:()=>`${p.aka?`<p>${t('Also written')}: <bdi>${p.aka.map(esc).join('; ')}</bdi></p>`:''}${(p.notes||[]).map(n=>`<div class="note"><p>${esc(n)}</p></div>`).join('')}${mine.map(leadHtml).join('')}${!(p.notes||p.aka||mine.length)?`<p>${t('No notes yet.')}</p>`:''}`};
  show(`<div class="head">${ava(p)}<div><h2>${esc(p.name)}</h2><div class="meta">${rel(p)}${life(p)?' · '+esc(life(p)):''}</div>${he?`<div class="meta"><bdi>${esc(p.en)}</bdi></div>`:p.he?`<div class="meta"><bdi>${esc(p.he)}</bdi></div>`:''}</div></div>
  ${p.n?`<button class="act" id="sit">${t('Show in tree')}</button>`:''}${p.geni?`<p>${gLink(p)}</p>`:''}<div class="tabs" role="tablist">${Object.keys(body).map(k=>`<button role="tab" aria-selected="${k===tab}" data-t="${k}">${t(k)}</button>`).join('')}</div><div id="pb">${body[tab]()}</div>`);
- panel.querySelector('.tabs').onclick=e=>{const k=e.target.dataset.t;if(!k)return;panel.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b===e.target));$('#pb').innerHTML=body[k]()};
+ panel.querySelector('.tabs').onclick=e=>{const k=e.target.dataset.t;if(!k)return;pTab=k;panel.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b===e.target));$('#pb').innerHTML=body[k]()};
  if(p.n)$('#sit').onclick=()=>{focusN=p.n;if(cur==='tree')tree.focus(p.n);else go('tree')};
  d3.selectAll('.seg').classed('on',d=>d?.n===p.n&&!!p.n)}
 const gLink=p=>p.geni?`<a class="src" href="https://www.geni.com/people/x/${esc(p.geni)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(short(p))}, ${t('Page on Geni')}">${t('Page on Geni')}</a>`:'';
