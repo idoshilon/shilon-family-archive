@@ -229,5 +229,19 @@
   "country": "Latvia",
   "lat": 56.9496,
   "lon": 24.1052
+ },
+ {
+  "id": "walbrzych",
+  "name": "Wałbrzych",
+  "country": "Poland",
+  "lat": 50.7714,
+  "lon": 16.2845
+ },
+ {
+  "id": "haifa",
+  "name": "Haifa",
+  "country": "Israel",
+  "lat": 32.8191,
+  "lon": 34.9983
  }
 ]

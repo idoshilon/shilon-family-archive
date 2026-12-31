@@ -925,5 +925,23 @@
    "accident-1951",
    "burials-isak"
   ]
+ },
+ {
+  "y": 1959,
+  "date": "8 Apr 1959",
+  "title": "Ashore at Haifa",
+  "type": "Emigration",
+  "text": "Mordechai, Dina and their two daughters land at Haifa from Poland, off the Zim ship Artza. A clerk of the Jewish Agency writes them into the sick fund the same day and sends them on to Netanya. Six months later the family takes a Hebrew surname.",
+  "people": [
+   "mordechai",
+   "dina",
+   "batya"
+  ],
+  "place": "haifa",
+  "sources": [
+   "aliyah-1959",
+   "name-change-1959"
+  ],
+  "grade": "Proven"
  }
 ]

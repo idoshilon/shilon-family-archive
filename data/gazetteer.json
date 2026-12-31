@@ -1995,10 +1995,7 @@
    "en": "Haifa, Israel"
   },
   "q": "חיפה, ישראל",
-  "ll": [
-   32.8191,
-   34.9984
-  ]
+  "place": "haifa"
  },
  {
   "id": "tiberias",
@@ -2251,5 +2248,22 @@
    56.507,
    25.857
   ]
+ },
+ {
+  "id": "walbrzych",
+  "he": [
+   "ולבז׳יך",
+   "ולדנבורג"
+  ],
+  "en": [
+   "Wałbrzych",
+   "Waldenburg"
+  ],
+  "now": {
+   "he": "ולבז׳יך (Wałbrzych), פולין",
+   "en": "Wałbrzych, Poland"
+  },
+  "q": "Wałbrzych, Poland",
+  "place": "walbrzych"
  }
 ]
