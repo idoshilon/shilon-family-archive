@@ -2265,5 +2265,36 @@
   },
   "q": "Wałbrzych, Poland",
   "place": "walbrzych"
+ },
+ {
+  "id": "klagenfurt",
+  "he": [
+   "קלאגנפורט"
+  ],
+  "en": [
+   "Klagenfurt",
+   "Klagenfurt am Wörthersee"
+  ],
+  "now": {
+   "he": "קלאגנפורט, קרנטן, אוסטריה",
+   "en": "Klagenfurt, Carinthia, Austria"
+  },
+  "q": "Klagenfurt, Austria",
+  "place": "klagenfurt"
+ },
+ {
+  "id": "weitra",
+  "he": [
+   "וויטרה"
+  ],
+  "en": [
+   "Weitra"
+  ],
+  "now": {
+   "he": "וויטרה, אוסטריה התחתית",
+   "en": "Weitra, Lower Austria"
+  },
+  "q": "Weitra, Austria",
+  "place": "weitra"
  }
 ]

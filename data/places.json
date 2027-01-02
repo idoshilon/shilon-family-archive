@@ -243,5 +243,19 @@
   "country": "Israel",
   "lat": 32.8191,
   "lon": 34.9983
+ },
+ {
+  "id": "klagenfurt",
+  "name": "Klagenfurt",
+  "country": "Austria",
+  "lat": 46.6247,
+  "lon": 14.305
+ },
+ {
+  "id": "weitra",
+  "name": "Weitra",
+  "country": "Austria",
+  "lat": 48.7003,
+  "lon": 14.8903
  }
 ]
